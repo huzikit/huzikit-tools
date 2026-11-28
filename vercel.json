@@ -1,0 +1,56 @@
+{
+  "redirects": [
+    {
+      "source": "/texttools/loremipsumgenerator",
+      "destination": "/texttools/loremipsumgenerator.html",
+      "permanent": true
+    },
+    {
+      "source": "/calculator/gpa-calculator",
+      "destination": "/calculator/gpa-calculator.html",
+      "permanent": true
+    },
+    {
+      "source": "/calculator/agecalculator",
+      "destination": "/calculator/agecalculator.html",
+      "permanent": true
+    },
+    {
+      "source": "/calculator/savings&goalcalculator",
+      "destination": "/calculator/saving-goal-calculator.html",
+      "permanent": true
+    },
+    {
+      "source": "/calculator/saving&goalcalculator.html",
+      "destination": "/calculator/saving-goal-calculator.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-policies.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy-policies.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact-us.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact-us.html",
+      "permanent": true
+    },
+    { "source": "/about", "destination": "/about.html", "permanent": true },
+    { "source": "/about/", "destination": "/about.html", "permanent": true },
+    {
+      "source": "/image&pdf/:path*",
+      "destination": "/image-pdf/:path*",
+      "permanent": true
+    }
+  ]
+}
