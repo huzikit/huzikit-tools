@@ -15,6 +15,65 @@
         <priority>0.8</priority>
     </url>
 
+    <!-- Blog -->
+    <url>
+        <loc>https://www.huzikit.com/blog/index.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/unix-timestamp-guide.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/lorem-ipsum-guide.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/markdown-to-html-guide.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/gpa-calculator-guide.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/reverse-text-guide.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/how-to-compress-images.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/common-json-errors.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/what-is-base64.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/how-to-calculate-bmi.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.huzikit.com/blog/how-to-create-strong-password.html</loc>
+        <lastmod>2026-12-08</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <!-- 11th Blog Article: neechay apna exact slug/filename likhein -->
+
     <!-- Text Tools -->
     <url>
         <loc>https://www.huzikit.com/texttools/word-counter.html</loc>

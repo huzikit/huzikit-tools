@@ -1,793 +1,879 @@
---ink: #15132B;
---ink-soft: #4D4A6B;
---ink-faint: #8985A8;
-
---bg: #FCFBFF;
---bg-soft: #F4F2FF;
-
---line: #E7E4F6;
---line-soft: #F0EEFB;
-
---primary: #4F46E5;
---primary-dark: #3B33C4;
---primary-light: #EEEBFF;
-
---accent: #7C3AED;
-
---white: #FFFFFF;
-Look & Feel: Modern, minimal, light theme, generous whitespace, soft shadows, rounded corners (12px–20px), comparable in polish to Linear or Stripe while staying fast and lightweight.
-
-REUSE EXISTING NAVBAR & FOOTER (CRITICAL)
-Reuse the Navbar and Footer markup below verbatim (same structure, classes, and behavior), without redesigning them.
-Adjustments required:
-
-Convert relative/page links where needed to the exact https://www.huzikit.com/... URLs listed below, and include a "Blog" link (https://www.huzikit.com/blog/) in the navigation marked with aria-current="page".
-
-Ensure dropdowns work on hover, touch tap, and keyboard (Enter/Space to toggle, Escape to close, arrow keys to move), and keep the mobile menu accessible (aria-expanded, aria-controls).
-
-Keep the dark footer layout, brand tagline, social link (https://x.com/huzikitoffical), tool links, company/legal links, and copyright (© 2026 HuziKit.com. All rights reserved.).
-
-Navbar HTML:
-
-HTML
-<header class="site-header" id="navbar">
-  <div class="nav-container">
-    <a href="index.html" class="brand-logo" aria-label="HuziKit Home">
-      <span class="brand-name">HuziKit</span>
-    </a>
-
-    <nav class="nav-menu" aria-label="Main Navigation">
-      <ul class="nav-list">
-        <li class="nav-item dropdown">
-          <button class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
-            Text Tools
-            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-          </button>
-          <div class="dropdown-menu">
-            <a href="/texttools/word-counter.html" class="dropdown-item">Word Counter</a>
-            <a href="/texttools/character-counter.html" class="dropdown-item">Character Counter</a>
-            <a href="/texttools/case-converter.html" class="dropdown-item">Case Converter</a>
-            <a href="/texttools/remove-duplicate-lines.html" class="dropdown-item">Remove Duplicate Lines</a>
-            <a href="/texttools/loremipsumgenerator.html" class="dropdown-item">Lorem Ipsum Generator</a>
-            <a href="/texttools/passwordgenerator.html" class="dropdown-item">Password Generator</a>
-            <a href="/texttools/text-reverser.html" class="dropdown-item">Text Reverser</a>
-            <a href="/texttools/onlinenotepad.html" class="dropdown-item">Online Notepad</a>
-          </div>
-        </li>
-
-        <li class="nav-item dropdown">
-          <button class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
-            Calculators
-            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-          </button>
-          <div class="dropdown-menu">
-            <a href="/calculator/agecalculator.html" class="dropdown-item">Age Calculator</a>
-            <a href="/calculator/bmi-calculator.html" class="dropdown-item">BMI Calculator</a>
-            <a href="/calculator/percentage-calculator.html" class="dropdown-item">Percentage Calculator</a>
-            <a href="/calculator/Calorie-Calculator.html" class="dropdown-item">Calorie Calculator</a>
-            <a href="/calculator/discount-calculator.html" class="dropdown-item">Discount Calculator</a>
-            <a href="/calculator/saving-goal-calculator.html" class="dropdown-item">Savings&Goal Calculator</a>
-            <a href="/calculator/tip-calculator.html" class="dropdown-item">Tip Calculator</a>
-            <a href="/calculator/gpa-calculator.html" class="dropdown-item">GPA Calculator</a>
-          </div>
-        </li>
-
-        <li class="nav-item dropdown">
-          <button class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
-            Image & PDF
-            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-          </button>
-          <div class="dropdown-menu">
-            <a href="/image-pdf/image-compressor.html" class="dropdown-item">Image Compressor</a>
-            <a href="/image-pdf/image-resizer.html" class="dropdown-item">Image Resizer</a>
-            <a href="/image-pdf/pdftowordconverter.html" class="dropdown-item">PDF to Word</a>
-            <a href="/image-pdf/jpg-to-png.html" class="dropdown-item">JPG to PNG</a>
-            <a href="/image-pdf/colorpicker.html" class="dropdown-item">Color Picker / HEX</a>
-            <a href="/image-pdf/QRGenrator.html" class="dropdown-item">QR Code Generator</a>
-          </div>
-        </li>
-
-        <li class="nav-item dropdown">
-          <button class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
-            Developer
-            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-          </button>
-          <div class="dropdown-menu">
-            <a href="/developertools/JSONFORMATTER.html" class="dropdown-item">JSON Formatter</a>
-            <a href="/developertools/base64encoderdecoder.html" class="dropdown-item">Base64 Encoder/Decoder</a>
-            <a href="/developertools/urlencoderdecoder.html" class="dropdown-item">URL Encoder/Decoder</a>
-            <a href="/developertools/meta-tag-generator.html" class="dropdown-item">Meta Tag Generator</a>
-            <a href="/developertools/regextester.html" class="dropdown-item">Regex Tester</a>
-            <a href="/developertools/markdownhtml.html" class="dropdown-item">Markdown to HTML</a>
-            <a href="/developertools/cssminifier.html" class="dropdown-item">CSS Minifier</a>
-            <a href="/developertools/unixtimestamp.html" class="dropdown-item">Unix Timestamp</a>
-          </div>
-        </li>
-
-        <li class="nav-item">
-          <a href="about.html" class="nav-link">About</a>
-        </li>
-      </ul>
-    </nav>
-
-    <div class="nav-actions">
-      <button class="search-trigger-btn" id="searchTrigger" aria-label="Quick Search">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="11" cy="11" r="8" />
-          <path d="M21 21l-4.35-4.35" />
-        </svg>
-        <span class="search-kbd"><abbr title="Control">Ctrl</abbr> K</span>
-      </button>
-      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-  </div>
-</header>
-Footer HTML:
-
-HTML
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-col brand-col">
-        <a href="index.html" class="brand-logo footer-logo" aria-label="HuziKit Home">
-          <span class="brand-name">HuziKit</span>
-        </a>
-        <p class="footer-tagline">
-          The ultimate modern suite of lightning-fast, secure online web utilities, calculators, and developer tools.
-        </p>
-        <div class="social-links">
-          <a href="[https://x.com/huzikitoffical](https://x.com/huzikitoffical)" aria-label="Twitter" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-            </svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="footer-col">
-        <h4>Text & Dev Tools</h4>
-        <ul class="footer-links">
-          <li><a href="/texttools/word-counter.html">Word Counter</a></li>
-          <li><a href="/texttools/case-converter.html">Case Converter</a></li>
-          <li><a href="/developertools/JSONFORMATTER.html">JSON Formatter</a></li>
-          <li><a href="/developertools/base64encoderdecoder.html">Base64 Utility</a></li>
-          <li><a href="/developertools/regextester.html">Regex Tester</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4>Calculators & Image</h4>
-        <ul class="footer-links">
-          <li><a href="/calculator/agecalculator.html">Age Calculator</a></li>
-          <li><a href="/calculator/bmi-calculator.html">BMI Calculator</a></li>
-          <li><a href="/image-pdf/image-compressor.html">Image Compressor</a></li>
-          <li><a href="/image-pdf/QRGenrator.html">QR Code Generator</a></li>
-          <li><a href="/image-pdf/colorpicker.html">Color Picker</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4>Company & Legal</h4>
-        <ul class="footer-links">
-          <li><a href="/about.html">About HuziKit</a></li>
-          <li><a href="/disclamier.html">Disclaimer</a></li>
-          <li><a href="/privacy-policies.html">Privacy Policy</a></li>
-          <li><a href="/Termsofservices.html">Terms of Service</a></li>
-          <li><a href="/contact-us.html">Contact Support</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <p>
-        &copy; 2026 HuziKit.com. All rights reserved. Built with speed, security, and precision.
-      </p>
-    </div>
-  </div>
-</footer>
-NAVBAR & FOOTER STYLING + SEARCH MODAL
-
-Incorporate the navbar and footer styles cleanly using the -- CSS variables above (plus --font-heading, --font-body, --radius-sm, --radius-md, --shadow-lg, --transition) and ensure no horizontal overflow across 320px, 375px, 425px, 768px, 992px, 1200px, and 1440px.
-
-Navbar Search (Ctrl+K / Cmd+K and #searchTrigger button): Opens an accessible modal overlay (role="dialog", aria-modal="true", focus trap, Escape closes, returns focus to trigger). Searches the 32 tools below as the user types (case-insensitive, matching name and category), supports arrow keys and Enter to open, and displays a "No results" state when nothing matches. Data array lives inside blog/script.js.
-
-EXACT 32 TOOLS FOR SEARCH DATA ARRAY:
-
-Text Tools:
-
-Word Counter: https://www.huzikit.com/texttools/word-counter.html
-
-Character Counter: https://www.huzikit.com/texttools/character-counter.html
-
-Case Converter: https://www.huzikit.com/texttools/case-converter.html
-
-Remove Duplicate Lines: https://www.huzikit.com/texttools/remove-duplicate-lines.html
-
-Lorem Ipsum Generator: https://www.huzikit.com/texttools/loremipsumgenerator.html
-
-Password Generator: https://www.huzikit.com/texttools/passwordgenerator.html
-
-Text Reverser: https://www.huzikit.com/texttools/text-reverser.html
-
-Online Notepad: https://www.huzikit.com/texttools/onlinenotepad.html
-
-Calculators:
-
-Age Calculator: https://www.huzikit.com/calculator/agecalculator.html
-
-BMI Calculator: https://www.huzikit.com/calculator/bmi-calculator.html
-
-Percentage Calculator: https://www.huzikit.com/calculator/percentage-calculator.html
-
-Calorie Calculator: https://www.huzikit.com/calculator/Calorie-Calculator.html
-
-Discount Calculator: https://www.huzikit.com/calculator/discount-calculator.html
-
-Savings & Goal Calculator: https://www.huzikit.com/calculator/saving-goal-calculator.html
-
-Tip Calculator: https://www.huzikit.com/calculator/tip-calculator.html
-
-GPA Calculator: https://www.huzikit.com/calculator/gpa-calculator.html
-
-Image & PDF:
-
-Image Compressor: https://www.huzikit.com/image-pdf/image-compressor.html
-
-Image Resizer: https://www.huzikit.com/image-pdf/image-resizer.html
-
-PDF to Word: https://www.huzikit.com/image-pdf/pdftowordconverter.html
-
-JPG to PNG: https://www.huzikit.com/image-pdf/jpg-to-png.html
-
-Color Picker / HEX: https://www.huzikit.com/image-pdf/colorpicker.html
-
-QR Code Generator: https://www.huzikit.com/image-pdf/QRGenrator.html
-
-Developer:
-
-JSON Formatter: https://www.huzikit.com/developertools/JSONFORMATTER.html
-
-Base64 Encoder/Decoder: https://www.huzikit.com/developertools/base64encoderdecoder.html
-
-URL Encoder/Decoder: https://www.huzikit.com/developertools/urlencoderdecoder.html
-
-Meta Tag Generator: https://www.huzikit.com/developertools/meta-tag-generator.html
-
-Regex Tester: https://www.huzikit.com/developertools/regextester.html
-
-Markdown to HTML: https://www.huzikit.com/developertools/markdownhtml.html
-
-CSS Minifier: https://www.huzikit.com/developertools/cssminifier.html
-
-Unix Timestamp: https://www.huzikit.com/developertools/unixtimestamp.html
-
-PAGE SECTIONS (in this exact order)
-
-Hero: <h1>HuziKit Blog</h1>, one-sentence subtitle ("Practical guides that explain how our tools work, with real examples."), small badge, subtle CSS grid, and soft animated gradient blobs (CSS transform only). No stock claims.
-
-Breadcrumb: Home > Blog (<nav aria-label="Breadcrumb">, last item aria-current="page").
-
-Category Filter Bar: Chips for All, Text Tools, Calculators, Image & PDF, Developer. Progressive enhancement: all 10 cards render in HTML and are visible without JS; JS filters by data-category, updates aria-pressed, and announces result count in an aria-live="polite" region.
-
-Featured Article: First article (Unix Timestamp Explained: How to Convert It to a Date) rendered as a large horizontal card (image left, text right on desktop; stacked on mobile).
-
-Article Grid: Remaining 9 articles in a responsive grid (1 column <640px, 2 columns >=640px, 3 columns >=1024px), preceded by a visually hidden <h2>All articles</h2> so card headings can be <h2> with valid heading hierarchy.
-
-"Browse by category": <h2>Browse by category</h2> with 4 compact cards (Text Tools, Calculators, Image & PDF, Developer), each with a concise one-line description and a link to https://www.huzikit.com/toolpage.html.
-
-"About this blog": <h2>About this blog</h2> with 120–180 words of original text explaining that articles explain the reasoning behind each tool, are checked against real examples, and are updated when something changes. Do not invent author names or credentials.
-
-CTA Section: Heading "Looking for a tool?" with a button/link to https://www.huzikit.com/toolpage.html.
-
-Footer.
-
-Keep visible unique text on the page (excluding navbar and footer) around 450–650 words without padding.
-
-ARTICLE CARD MARKUP & DATA
-Each card is a semantic <article data-category="..."> with:
-
-Image container with CSS gradient + subtle visual/icon fallback so missing images never show a broken-image icon without relying on onerror JS.
-
-Category label.
-
-Heading (<h2>) wrapped in the single <a> linking to https://www.huzikit.com/blog/SLUG.html, with a stretched ::after pseudo-element covering the card. No nested links inside cards.
-
-1–2 sentence excerpt.
-
-"Read article" text.
-
-No dates, read times, author names, or view counts.
-
-Wrap every card in clear HTML comments (<!-- Article Card: SLUG --> ... <!-- /Article Card: SLUG -->) so cards can be easily added or removed.
-
-Use these exact 10 articles in this order:
-
-Title: Unix Timestamp Explained: How to Convert It to a Date | slug: unix-timestamp-guide | category: Developer | excerpt: What a Unix timestamp actually counts, how to convert it to a readable date, and working examples in JavaScript, Python and SQL.
-
-Title: What Is Lorem Ipsum and When Should You Use It? | slug: lorem-ipsum-guide | category: Text Tools | excerpt: Where placeholder text comes from, why designers still use it, and when real copy is the better choice.
-
-Title: Markdown to HTML: A Practical Syntax Guide | slug: markdown-to-html-guide | category: Developer | excerpt: A clear Markdown cheat sheet and how each element turns into HTML.
-
-Title: How to Calculate GPA, Step by Step | slug: how-to-calculate-gpa | category: Calculators | excerpt: The GPA formula with worked examples for the 4.0 scale and other common grading systems.
-
-Title: How to Reverse Text, Words and Sentences | slug: reverse-text-guide | category: Text Tools | excerpt: Five ways to reverse text and the situations where it is actually useful.
-
-Title: How to Compress Images Without Losing Quality | slug: how-to-compress-images | category: Image & PDF | excerpt: Shrink image file size for websites, forms and messaging apps without visible quality loss.
-
-Title: 10 Common JSON Errors and How to Fix Them | slug: common-json-errors | category: Developer | excerpt: Ten mistakes that break JSON parsers, shown with broken and fixed examples.
-
-Title: What Is Base64 Encoding and When Is It Used? | slug: what-is-base64 | category: Developer | excerpt: What Base64 is, why it exists and where you will run into it.
-
-Title: How BMI Is Calculated and What It Does Not Tell You | slug: how-to-calculate-bmi | category: Calculators | excerpt: How BMI is worked out, what the ranges mean and where the number falls short.
-
-Title: How to Create and Store a Strong Password | slug: how-to-create-strong-password | category: Text Tools | excerpt: What makes a password hard to crack and how to create and manage strong ones.
-
-IMAGE RULES
-
-For the Lorem Ipsum article (lorem-ipsum-guide), use the image path /blog/blog-images/lorem-ipsum-guide.png with explicit width="1200" and height="675", CSS aspect-ratio: 16 / 9, object-fit: cover, and descriptive alt text.
-
-For the other articles, use /blog/images/SLUG.webp (or clean gradient/icon card visuals backed by container backgrounds) with explicit width="1200" and height="675", CSS aspect-ratio: 16 / 9, and object-fit: cover.
-
-Featured card image (Card 1) uses loading="eager" and fetchpriority="high"; all other images use loading="lazy" decoding="async".
-
-Every image container must have a CSS gradient + fallback visual in the container background so missing images never show a broken icon. Do not hotlink external images.
-
-SEO & HEAD
-
+<!doctype html>
 <html lang="en">
-
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>HuziKit Blog: Practical Guides for Online Tools</title>
-
-<meta name="description" content="Practical guides and tutorials on text tools, calculators, image utilities and developer tools. Learn how each one works, with real examples.">
-
-<link rel="canonical" href="https://www.huzikit.com/blog/">
-
-<meta name="robots" content="index, follow, max-image-preview:large">
-
-Include <meta name="google-site-verification" content="QCUwF6tT14-xxCw4G8NV7h68SvP7uYxu_jXj3GHEI28" />
-
-Open Graph (type="website", title, description, url="https://www.huzikit.com/blog/", site_name="HuziKit", image="https://www.huzikit.com/blog/images/blog-og.webp" with dimensions 1200x630) and Twitter summary_large_image tags.
-
-No <meta name="keywords"> and no keyword stuffing.
-
-One valid JSON-LD <script type="application/ld+json"> containing CollectionPage, BreadcrumbList (Home > Blog), and ItemList of the 10 articles (position, name, url). Do NOT include FAQPage or WebApplication.
-
-ACCESSIBILITY, ANIMATION & JS STRUCTURE
-
-Skip link as the first element in <body>.
-
-Semantic landmarks (<header>, <nav>, <main>, <footer>), visible focus rings, AA contrast, minimum 44px touch targets, aria-label on icon buttons.
-
-Animations: blob float, card hover lift/shadow, subtle border glow, button hover lift, and IntersectionObserver fade-up reveal (opacity and transform only). Optional light mouse parallax on hero blobs for desktop pointer devices only, single requestAnimationFrame loop, passive listeners, disabled on touch/coarse pointer devices.
-
-No particles, cursor-follow glow, 3D tilt on every card, canvas, WebGL, or layout-shifting animations.
-
-Wrap motion in @media (prefers-reduced-motion: no-preference); with reduced motion, keep everything static and visible. Content must stay visible if JS is disabled.
-
-blog/script.js must be one IIFE with "use strict";, no globals, and clearly commented sections for:
-
-navbar dropdowns + mobile menu
-
-search modal (32-item data array)
-
-category filter
-
-reveal-on-scroll
-
-optional hero parallax
-
-OUTPUT FORMAT
-Return ONLY three code blocks labeled blog/index.html, blog/style.css, and blog/script.js. No explanation before or after, no skipping, no ... or placeholders.  </div>
-                    <pre><code>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</code></pre>
-                  </figure>
-
-                  <p>
-                    Following that opening line, standard generators assemble
-                    sentences and paragraphs of varied lengths so a wireframe or
-                    template resembles a finished page during early design
-                    reviews.
-                  </p>
-                </section>
-
-                <section aria-labelledby="where-does-lorem-ipsum-come-from">
-                  <h2 id="where-does-lorem-ipsum-come-from">
-                    Where does Lorem Ipsum come from?
-                  </h2>
-                  <p>
-                    Although Lorem Ipsum reads like nonsense at first sight, it
-                    has roots in classical Latin literature. The passage is
-                    commonly traced to a work by the Roman writer Cicero,
-                    <em>De finibus bonorum et malorum</em>, written in 45 BC.
-                  </p>
-                  <p>
-                    The version used in modern layouts is not a faithful quote
-                    from that text. Over time, the familiar passage has been
-                    scrambled and altered, so it is not meaningful Latin. Even
-                    the opening word has been trimmed down:
-                    <code>Lorem</code> is widely described as a clipped form of
-                    the Latin word <code>dolorem</code>, while surrounding words
-                    have been shifted, shortened, or rearranged.
-                  </p>
-                  <p>
-                    In modern design practice, the passage became associated
-                    with typesetting through Letraset dry-transfer sheets in the
-                    1960s, which let layout artists rub sample blocks of type
-                    onto boards to preview print compositions. It later spread
-                    into desktop publishing software such as Aldus PageMaker,
-                    carrying the same placeholder convention from print mockups
-                    into digital templates and web design tools.
-                  </p>
-                </section>
-
-                <section aria-labelledby="why-designers-use-placeholder-text">
-                  <h2 id="why-designers-use-placeholder-text">
-                    Why designers use placeholder text
-                  </h2>
-                  <p>
-                    Using dummy copy is not just an old habit from print shops;
-                    it solves several practical workflow problems when a team is
-                    still shaping the visual structure of a page.
-                  </p>
-                  <ul>
-                    <li>
-                      <strong>Keeps attention on layout and spacing:</strong>
-                      When reviewing a wireframe or early prototype, teams need
-                      to check grid alignment, whitespace, and contrast. Neutral
-                      dummy text puts the focus squarely on typography and
-                      structure rather than wording.
-                    </li>
-                    <li>
-                      <strong>Provides realistic text shape:</strong> Repeating
-                      the same three words creates unnatural stripes and uniform
-                      line breaks. Lorem Ipsum mixes short and long words so
-                      paragraphs wrap and fill containers in a way that feels
-                      closer to finished prose.
-                    </li>
-                    <li>
-                      <strong>Avoids distraction from meaning:</strong> If you
-                      put rough, humorous, or opinionated placeholder sentences
-                      into a client mockup, stakeholders often spend the whole
-                      meeting editing those sentences instead of evaluating the
-                      design.
-                    </li>
-                    <li>
-                      <strong>Lets design start before copy exists:</strong> On
-                      many projects, visual templates and page components are
-                      built while writers are still researching or drafting.
-                      Placeholder paragraphs allow front-end developers and
-                      designers to test responsive grids without waiting for
-                      final approval on every paragraph.
-                    </li>
-                  </ul>
-                </section>
-
-                <section aria-labelledby="when-lorem-ipsum-is-the-wrong-choice">
-                  <h2 id="when-lorem-ipsum-is-the-wrong-choice">
-                    When Lorem Ipsum is the wrong choice
-                  </h2>
-                  <p>
-                    Placeholder text becomes harmful the moment a project moves
-                    past pure visual exploration. Treating dummy paragraphs as
-                    an accurate stand-in for real writing creates predictable
-                    blind spots.
-                  </p>
-
-                  <h3>It hides how real copy changes the layout</h3>
-                  <p>
-                    Real product descriptions, legal notices, and translated
-                    strings rarely match the tidy length of a Lorem Ipsum block.
-                    A three-column feature grid that looks balanced with evenly
-                    sized Latin-style blurbs can break awkwardly when one real
-                    feature needs two extra lines and another fits on a single
-                    line. Designing around artificial text lengths often forces
-                    painful layout fixes late in development.
-                  </p>
-
-                  <h3>It hides accessibility and reading-level problems</h3>
-                  <p>
-                    Good typography depends on how easy real people find the
-                    words to scan and understand. Dummy text cannot tell you if
-                    a line length feels tiring on dense technical prose, whether
-                    headings clearly separate ideas, or how a screen reader
-                    announces a page. Accessibility and readability only become
-                    measurable once real language is in place.
-                  </p>
-
-                  <h3>User testing needs real content</h3>
-                  <p>
-                    If you ask test participants to complete a task on a
-                    prototype filled with Lorem Ipsum, they cannot tell whether
-                    a page answers their question, builds trust, or guides them
-                    to the right action. Usability sessions evaluate words and
-                    interface together, so testing with placeholder text hides
-                    confusion until after launch.
-                  </p>
-
-                  <h3>Headlines, buttons, and UI labels need real wording</h3>
-                  <p>
-                    Short interface elements carry strict meaning and tight
-                    space limits. A button label, form hint, error message, or
-                    navigation link must tell the user what will happen next.
-                    Replacing a button with dummy words makes it impossible to
-                    judge whether the label is clear or fits comfortably on
-                    narrow mobile screens.
-                  </p>
-
-                  <h3>Never publish placeholder text on a live page</h3>
-                  <p>
-                    Leaving Lorem Ipsum on a published website gives human
-                    visitors no useful information and signals to search engines
-                    that the page is unfinished. Even a single forgotten card or
-                    footer blurb undermines credibility. Always search the page
-                    and your codebase for placeholder text before launch so
-                    nothing slips into production.
-                  </p>
-                </section>
-
-                <section aria-labelledby="how-to-use-placeholder-text-well">
-                  <h2 id="how-to-use-placeholder-text-well">
-                    How to use placeholder text well
-                  </h2>
-                  <p>
-                    When you do need Lorem Ipsum for an early mockup or layout
-                    check, a few simple habits keep it helpful without letting
-                    it mask layout problems later.
-                  </p>
-                  <p>
-                    Start by matching the expected length of the real content.
-                    If an article card will hold a six-word title and a two-line
-                    summary, generate roughly six words for the heading and two
-                    sentences for the summary—not a five-line paragraph. Use
-                    realistic amounts of text per block across every component,
-                    and mix short and long paragraphs in longer layouts so you
-                    can see how uneven blocks affect vertical rhythm and
-                    margins.
-                  </p>
-                  <p>
-                    Whenever you insert dummy text into a template or staging
-                    branch, mark it clearly with a consistent label or comment
-                    so teammates recognize immediately that it is temporary.
-                    Plan a firm cutoff point in the project to replace every
-                    placeholder string with real copy before launch.
-                  </p>
-                  <p>
-                    Before publishing any page, run through this quick check:
-                  </p>
-                  <ul>
-                    <li>
-                      Search the page source, templates, and CMS fields for
-                      words such as <code>lorem</code>, <code>ipsum</code>, and
-                      <code>dolor</code>.
-                    </li>
-                    <li>
-                      Inspect hidden or secondary areas, including modals, empty
-                      states, tooltips, meta descriptions, and image alt text.
-                    </li>
-                    <li>
-                      Check responsive views on mobile and desktop after real
-                      copy is inserted to catch overflowing titles or uneven
-                      cards.
-                    </li>
-                    <li>
-                      Have someone unfamiliar with the draft read the page from
-                      top to bottom to confirm every section is complete.
-                    </li>
-                  </ul>
-                </section>
-
-                <section aria-labelledby="placeholder-options-compared">
-                  <h2 id="placeholder-options-compared">
-                    Placeholder options compared
-                  </h2>
-                  <p>
-                    Lorem Ipsum is only one way to populate a design in
-                    progress. Depending on what stage your project is in,
-                    another option may give your team much better feedback.
-                  </p>
-                  <div class="table-wrap">
-                    <table>
-                      <caption>
-                        Comparison of common placeholder text options for design
-                        and development
-                      </caption>
-                      <thead>
-                        <tr>
-                          <th scope="col">Option</th>
-                          <th scope="col">Best for</th>
-                          <th scope="col">Limitation</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>Lorem Ipsum</td>
-                          <td>Quick layout mockups and typography tests</td>
-                          <td>
-                            Does not show how real copy affects the layout; must
-                            be replaced before launch
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>Draft copy</td>
-                          <td>Judging layout, tone and length together</td>
-                          <td>Needs some writing done first</td>
-                        </tr>
-                        <tr>
-                          <td>Realistic sample data</td>
-                          <td>Tables, forms and dashboards</td>
-                          <td>Takes more effort to prepare</td>
-                        </tr>
-                        <tr>
-                          <td>Short descriptive labels</td>
-                          <td>Navigation, buttons and interface text</td>
-                          <td>Not suited to long blocks of text</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </section>
-
-                <section aria-labelledby="from-the-huzikit-team">
-                  <h2 id="from-the-huzikit-team">From the HuziKit team</h2>
-                  <p class="author-note">
-                    [[ADD_YOUR_OWN_EXPERIENCE: 80-120 words from the site owner
-                    about a real situation where placeholder text helped or
-                    caused a problem in a project]]
-                  </p>
-                </section>
-
-                <section aria-labelledby="faq">
-                  <h2 id="faq">FAQ</h2>
-                  <div class="faq-list">
-                    <details class="faq-item">
-                      <summary>Is Lorem Ipsum real Latin?</summary>
-                      <div class="faq-answer">
-                        <p>
-                          Not quite. While the passage is commonly traced to
-                          Cicero's 45 BC work
-                          <em>De finibus bonorum et malorum</em>, the standard
-                          placeholder text has been scrambled and altered over
-                          time. As a result, it uses Latin-looking words rather
-                          than grammatically meaningful Latin sentences.
-                        </p>
-                      </div>
-                    </details>
-                    <details class="faq-item">
-                      <summary>Is Lorem Ipsum free to use?</summary>
-                      <div class="faq-answer">
-                        <p>
-                          Yes, you can generate and use standard Lorem Ipsum
-                          placeholder text freely in personal or commercial
-                          mockups, wireframes, and templates. Just remember to
-                          replace it with your own finished copy before
-                          publishing a site or handing off a live product.
-                        </p>
-                      </div>
-                    </details>
-                    <details class="faq-item">
-                      <summary>Does Lorem Ipsum hurt SEO?</summary>
-                      <div class="faq-answer">
-                        <p>
-                          If placeholder text is left on a live, indexable web
-                          page, it gives search engines and visitors no useful
-                          information about your topic. Pages with dummy copy
-                          cannot rank well for real queries and make a site look
-                          unfinished, so always remove all Lorem Ipsum before
-                          going live.
-                        </p>
-                      </div>
-                    </details>
-                    <details class="faq-item">
-                      <summary>How much placeholder text should I use?</summary>
-                      <div class="faq-answer">
-                        <p>
-                          Match the amount of placeholder text as closely as
-                          possible to the length of the real copy you expect in
-                          that slot. Use short phrases for headings or cards,
-                          and mix shorter and longer paragraphs for articles so
-                          you can spot spacing issues early.
-                        </p>
-                      </div>
-                    </details>
-                    <details class="faq-item">
-                      <summary>
-                        Why does Lorem Ipsum start with "Lorem ipsum dolor sit
-                        amet"?
-                      </summary>
-                      <div class="faq-answer">
-                        <p>
-                          The opening phrase comes from an altered passage
-                          commonly traced to Cicero's
-                          <em>De finibus bonorum et malorum</em>. In that
-                          scrambled version, "Lorem" is widely described as a
-                          clipped form of the Latin word "dolorem", and the
-                          familiar opening stuck as typesetting and publishing
-                          tools adopted the sample text.
-                        </p>
-                      </div>
-                    </details>
-                  </div>
-                </section>
-              </article>
-
-              <section class="article-cta" aria-label="Try it yourself">
-                <p class="cta-title">Try it yourself</p>
-                <p class="cta-text">
-                  Generate custom paragraphs, sentences, or words of Lorem Ipsum
-                  right in your browser when you need quick placeholder text for
-                  a layout mockup or typography check.
-                </p>
-                <a
-                  class="cta-btn"
-                  href="https://www.huzikit.com/texttools/loremipsumgenerator.html"
-                  >Open the Lorem Ipsum Generator</a
-                >
-              </section>
-
-              <p class="back-to-blog">
-                <a href="https://www.huzikit.com/blog/"
-                  >&larr; Back to all articles</a
-                >
-              </p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="google-site-verification"
+      content="QCUwF6tT14-xxCw4G8NV7h68SvP7uYxu_jXj3GHEI28"
+    />
+    <title>What Is Lorem Ipsum and When Should You Use It? | HuziKit</title>
+    <meta
+      name="description"
+      content="Learn where Lorem Ipsum comes from, why designers use placeholder text, and when real content is the better choice for your layout or website."
+    />
+    <link
+      rel="canonical"
+      href="https://www.huzikit.com/blog/index.htmllorem-ipsum-guide.html"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:title"
+      content="What Is Lorem Ipsum and When Should You Use It?"
+    />
+    <meta
+      property="og:description"
+      content="Learn where Lorem Ipsum comes from, why designers use placeholder text, and when real content is the better choice for your layout or website."
+    />
+    <meta
+      property="og:url"
+      content="https://www.huzikit.com/blog/index.htmllorem-ipsum-guide.html"
+    />
+    <meta property="og:site_name" content="HuziKit" />
+    <meta
+      property="og:image"
+      content="https://www.huzikit.com/blog/index.htmlimages/lorem-ipsum-guide.webp"
+    />
+    <meta property="article:published_time" content="2026-12-07" />
+    <meta property="article:section" content="Text Tools" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="What Is Lorem Ipsum and When Should You Use It?"
+    />
+    <meta
+      name="twitter:description"
+      content="Learn where Lorem Ipsum comes from, why designers use placeholder text, and when real content is the better choice for your layout or website."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.huzikit.com/blog/index.htmlimages/lorem-ipsum-guide.webp"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/blog/lorem-ipsum-guide.css" />
+    <link rel="shortcut icon" href="/images/logo.png" type="image/x-icon" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "headline": "What Is Lorem Ipsum and When Should You Use It?",
+            "description": "Learn where Lorem Ipsum comes from, why designers use placeholder text, and when real content is the better choice for your layout or website.",
+            "image": "https://www.huzikit.com/blog/index.htmlimages/lorem-ipsum-guide.webp",
+            "datePublished": "2026-12-07",
+            "dateModified": "2026-12-07",
+            "author": {
+              "@type": "Organization",
+              "name": "HuziKit",
+              "url": "https://www.huzikit.com/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "HuziKit",
+              "url": "https://www.huzikit.com/"
+            },
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://www.huzikit.com/blog/index.htmllorem-ipsum-guide.html"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.huzikit.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://www.huzikit.com/blog/index.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "What Is Lorem Ipsum?",
+                "item": "https://www.huzikit.com/blog/index.htmllorem-ipsum-guide.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="nav-container">
+        <a
+          class="brand-logo"
+          href="https://www.huzikit.com/"
+          aria-label="HuziKit Home"
+          ><span class="brand-name">HuziKit</span></a
+        >
+        <ul class="nav-list" id="nav-list">
+          <li class="nav-item dropdown">
+            <button
+              class="dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="menu-text"
+            >
+              Text Tools<svg
+                class="chevron-icon"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="dropdown-menu" id="menu-text">
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/texttools/word-counter.html"
+                >Word Counter</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/texttools/character-counter.html"
+                >Character Counter</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/texttools/case-converter.html"
+                >Case Converter</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/texttools/remove-duplicate-lines.html"
+                >Remove Duplicate Lines</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/texttools/loremipsumgenerator.html"
+                >Lorem Ipsum Generator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/texttools/passwordgenerator.html"
+                >Password Generator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/texttools/text-reverser.html"
+                >Text Reverser</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/texttools/onlinenotepad.html"
+                >Online Notepad</a
+              >
             </div>
-
-            <aside class="toc-sidebar" aria-label="Table of contents">
-              <p class="toc-title">On this page</p>
-              <nav aria-label="Article sections">
-                <ul class="toc-list">
-                  <li>
-                    <a href="#what-is-lorem-ipsum">What is Lorem Ipsum?</a>
-                  </li>
-                  <li>
-                    <a href="#where-does-lorem-ipsum-come-from"
-                      >Where does Lorem Ipsum come from?</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#why-designers-use-placeholder-text"
-                      >Why designers use placeholder text</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#when-lorem-ipsum-is-the-wrong-choice"
-                      >When Lorem Ipsum is the wrong choice</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#how-to-use-placeholder-text-well"
-                      >How to use placeholder text well</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#placeholder-options-compared"
-                      >Placeholder options compared</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#from-the-huzikit-team">From the HuziKit team</a>
-                  </li>
-                  <li><a href="#faq">FAQ</a></li>
-                </ul>
-              </nav>
-            </aside>
-          </div>
+          </li>
+          <li class="nav-item dropdown">
+            <button
+              class="dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="menu-calc"
+            >
+              Calculators<svg
+                class="chevron-icon"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="dropdown-menu" id="menu-calc">
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/calculator/agecalculator.html"
+                >Age Calculator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/calculator/bmi-calculator.html"
+                >BMI Calculator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/calculator/percentage-calculator.html"
+                >Percentage Calculator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/calculator/Calorie-Calculator.html"
+                >Calorie Calculator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/calculator/discount-calculator.html"
+                >Discount Calculator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/calculator/saving-goal-calculator.html"
+                >Savings &amp; Goal Calculator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/calculator/tip-calculator.html"
+                >Tip Calculator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/calculator/gpa-calculator.html"
+                >GPA Calculator</a
+              >
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+            <button
+              class="dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="menu-image"
+            >
+              Image &amp; PDF<svg
+                class="chevron-icon"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="dropdown-menu" id="menu-image">
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/image-pdf/image-compressor.html"
+                >Image Compressor</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/image-pdf/image-resizer.html"
+                >Image Resizer</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/image-pdf/pdftowordconverter.html"
+                >PDF to Word</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/image-pdf/jpg-to-png.html"
+                >JPG to PNG</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/image-pdf/colorpicker.html"
+                >Color Picker / HEX</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/image-pdf/QRGenrator.html"
+                >QR Code Generator</a
+              >
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+            <button
+              class="dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="menu-dev"
+            >
+              Developer<svg
+                class="chevron-icon"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="dropdown-menu" id="menu-dev">
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/developertools/JSONFORMATTER.html"
+                >JSON Formatter</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/developertools/base64encoderdecoder.html"
+                >Base64 Encoder/Decoder</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/developertools/urlencoderdecoder.html"
+                >URL Encoder/Decoder</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/developertools/meta-tag-generator.html"
+                >Meta Tag Generator</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/developertools/regextester.html"
+                >Regex Tester</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/developertools/markdownhtml.html"
+                >Markdown to HTML</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/developertools/cssminifier.html"
+                >CSS Minifier</a
+              >
+              <a
+                class="dropdown-item"
+                href="https://www.huzikit.com/developertools/unixtimestamp.html"
+                >Unix Timestamp</a
+              >
+            </div>
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="https://www.huzikit.com/blog/index.html"
+              aria-current="page"
+              >Blog</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://www.huzikit.com/about.html"
+              >About</a
+            >
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <button
+            class="search-trigger-btn"
+            type="button"
+            aria-label="Open search"
+            aria-haspopup="dialog"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg
+            ><span class="search-label">Search</span
+            ><span class="search-kbd">Ctrl K</span>
+          </button>
+          <button
+            class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav-list"
+          >
+            <span></span><span></span><span></span>
+          </button>
         </div>
+      </div>
+    </header>
+    <main id="main">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="https://www.huzikit.com/">Home</a></li>
+            <li><a href="https://www.huzikit.com/blog/index.html">Blog</a></li>
+            <li aria-current="page">What Is Lorem Ipsum?</li>
+          </ol>
+        </nav>
+        <header class="article-header">
+          <span class="category-label">Text Tools</span>
+          <h1>What Is Lorem Ipsum and When Should You Use It?</h1>
+          <p>
+            Lorem Ipsum is the placeholder text designers use to fill layouts
+            before the real words exist. Here is where it comes from, why it
+            works, and when you should leave it out.
+          </p>
+          <p class="article-meta">
+            By the HuziKit team ·
+            <time datetime="2026-12-07">Last updated: 7 December 2026</time>
+          </p>
+        </header>
+        <figure class="article-hero">
+          <img
+            src="/blog/blog-images/lorem-ipsum-guide.png"
+            alt="Floating web page mockup with grey placeholder text lines, a pencil and a ruler, illustrating Lorem Ipsum placeholder text in design"
+            width="1200"
+            height="675"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </figure>
+        <div class="summary-box">
+          <p><strong>In short</strong></p>
+          <ul>
+            <li>
+              Lorem Ipsum is scrambled Latin-style text used to show how a
+              layout looks before real copy is ready.
+            </li>
+            <li>
+              It keeps attention on typography and spacing, but it hides how
+              real content will behave.
+            </li>
+            <li>
+              Replace it with real content before launch, and never leave it on
+              a live page.
+            </li>
+          </ul>
+        </div>
+        <details class="toc-mobile">
+          <summary>On this page</summary>
+          <nav id="toc-mobile" aria-label="Table of contents">
+            <ul>
+              <li><a href="#what-is-lorem-ipsum">What is Lorem Ipsum?</a></li>
+              <li>
+                <a href="#where-does-it-come-from">Where it comes from</a>
+              </li>
+              <li>
+                <a href="#why-designers-use-placeholder-text"
+                  >Why designers use it</a
+                >
+              </li>
+              <li>
+                <a href="#when-lorem-ipsum-is-the-wrong-choice"
+                  >When it is the wrong choice</a
+                >
+              </li>
+              <li>
+                <a href="#how-to-use-placeholder-text-well"
+                  >How to use it well</a
+                >
+              </li>
+              <li>
+                <a href="#placeholder-options-compared">Options compared</a>
+              </li>
+              <li>
+                <a href="#from-the-huzikit-team">From the HuziKit team</a>
+              </li>
+              <li><a href="#faq">Questions and answers</a></li>
+            </ul>
+          </nav>
+        </details>
+        <div class="article-layout">
+          <article class="article-main">
+            <section>
+              <h2 id="what-is-lorem-ipsum">What is Lorem Ipsum?</h2>
+              <p>
+                Lorem Ipsum is dummy text that looks like a real paragraph. The
+                words have the shape and rhythm of Latin, but they are scrambled
+                and do not form a meaningful sentence. Drop a block of it into a
+                layout and you get text that fills space the way real writing
+                does.
+              </p>
+              <p>
+                That is the point. A block of Lorem Ipsum has realistic word
+                lengths, punctuation and line breaks, so it behaves like copy a
+                writer might deliver. Designers use it to see how a page feels
+                before the final words exist. Instead of staring at an empty
+                rectangle, they can check how a heading sits above a paragraph,
+                how long lines affect reading, and whether the spacing feels
+                tight or generous.
+              </p>
+              <figure class="code-block">
+                <div class="code-head"><span>Text</span></div>
+                <pre><code>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</code></pre>
+              </figure>
+              <p>
+                Because the text carries no useful meaning, most readers skip
+                it. That keeps attention on the structure of the page — the
+                parts a designer is still shaping — rather than on the message
+                inside it.
+              </p>
+            </section>
+            <section>
+              <h2 id="where-does-it-come-from">
+                Where does Lorem Ipsum come from?
+              </h2>
+              <p>
+                The passage is commonly traced to Cicero's
+                <em>De finibus bonorum et malorum</em>, written in 45 BC. The
+                familiar text is scrambled and altered, so it is not meaningful
+                Latin. The opening word, <em>lorem</em>, is widely described as
+                a clipped form of <em>dolorem</em>, the Latin word for pain or
+                sorrow.
+              </p>
+              <p>
+                It became associated with typesetting through Letraset
+                dry-transfer sheets in the 1960s and later with desktop
+                publishing software such as Aldus PageMaker. Both needed filler
+                text that looked natural at a glance, and the scrambled passage
+                fitted the job.
+              </p>
+              <p>
+                Accounts of its exact origin vary, and the version used today
+                does not match any single source word for word. For a designer,
+                the Latin itself matters less than the effect: text that reads
+                like a paragraph without asking anyone to actually read it.
+              </p>
+            </section>
+            <section>
+              <h2 id="why-designers-use-placeholder-text">
+                Why designers use placeholder text
+              </h2>
+              <p>
+                Placeholder text does one job well: it lets a layout be judged
+                before the content is ready. A few practical reasons keep it in
+                the workflow.
+              </p>
+              <ul>
+                <li>
+                  <strong>It keeps attention on layout.</strong> With no meaning
+                  to follow, the eye goes to spacing, alignment and hierarchy
+                  instead of the words.
+                </li>
+                <li>
+                  <strong>It has the shape of real text.</strong> Repeating a
+                  phrase like "text here" makes every line the same length and
+                  looks obviously fake; Lorem Ipsum varies the way a sentence
+                  does.
+                </li>
+                <li>
+                  <strong>It does not distract reviewers.</strong> During a
+                  design review, a page of readable English invites opinions
+                  about the copy. Neutral filler keeps the conversation on
+                  structure.
+                </li>
+                <li>
+                  <strong>It lets work start earlier.</strong> Layouts,
+                  components and design systems can be built while the writers
+                  are still drafting.
+                </li>
+                <li>
+                  <strong>It helps test different lengths.</strong> Add a few
+                  sentences or trim them back to see how the page holds up when
+                  the final copy runs longer or shorter.
+                </li>
+              </ul>
+              <p>
+                None of this makes the design final. Placeholder text is a
+                stand-in, and it is only useful while everyone knows that.
+              </p>
+            </section>
+            <section>
+              <h2 id="when-lorem-ipsum-is-the-wrong-choice">
+                When Lorem Ipsum is the wrong choice
+              </h2>
+              <p>
+                Placeholder text hides problems. That is its main weakness, and
+                it shows up in a handful of common situations.
+              </p>
+              <ul>
+                <li>
+                  <strong>Real copy changes the layout.</strong> A two-word
+                  heading might become a full sentence that wraps to three
+                  lines. A short paragraph can leave a large gap where a longer
+                  one was planned. Placeholder text never reveals that.
+                </li>
+                <li>
+                  <strong
+                    >It hides readability and accessibility issues.</strong
+                  >
+                  Contrast, line length, font size and heading structure are
+                  easier to judge, and easier to get wrong, once real words are
+                  in place.
+                </li>
+                <li>
+                  <strong>User testing needs real content.</strong> People react
+                  to meaning. Ask someone to find a price, a date or a sign-up
+                  button, and the result depends on the words shown.
+                </li>
+                <li>
+                  <strong
+                    >Reviews and approvals need something to approve.</strong
+                  >
+                  Stakeholders cannot sign off on copy they have not seen.
+                </li>
+                <li>
+                  <strong>It is tempting to ship.</strong> A page that looks
+                  finished with placeholder text can slip through unnoticed.
+                </li>
+              </ul>
+              <p>
+                If any of these apply, replace the filler with real or
+                close-to-real content before you go further.
+              </p>
+            </section>
+            <section>
+              <h2 id="how-to-use-placeholder-text-well">
+                How to use placeholder text well
+              </h2>
+              <p>
+                Used carefully, placeholder text speeds up layout work. A few
+                habits keep it from causing trouble later.
+              </p>
+              <ul>
+                <li>
+                  <strong>Mark it clearly.</strong> Give it a colour, a label or
+                  a comment so no one mistakes it for finished copy.
+                </li>
+                <li>
+                  <strong>Match real lengths.</strong> Use the longest heading
+                  and the longest paragraph you expect, not the shortest.
+                </li>
+                <li>
+                  <strong>Write real headings when you can.</strong> Titles and
+                  buttons are short, so filling those in early costs little and
+                  prevents surprises.
+                </li>
+                <li>
+                  <strong>Test the extremes.</strong> Check a very long word, a
+                  very short label and a paragraph that runs to five lines.
+                </li>
+                <li>
+                  <strong>Set a deadline.</strong> Decide when placeholder text
+                  leaves the page, and treat that date as part of the build.
+                </li>
+                <li>
+                  <strong>Never leave it on a live page.</strong> Filler text on
+                  a published site looks careless and tells visitors the page is
+                  not ready.
+                </li>
+              </ul>
+              <p>
+                The rule is simple: placeholder text is scaffolding. It holds
+                the shape while you build, and it comes down before anyone moves
+                in.
+              </p>
+            </section>
+            <section>
+              <h2 id="placeholder-options-compared">
+                Placeholder options compared
+              </h2>
+              <p>
+                Lorem Ipsum is not the only way to fill a layout. The table
+                below compares the options most teams reach for.
+              </p>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Option</th>
+                      <th scope="col">Good for</th>
+                      <th scope="col">Watch out for</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Lorem Ipsum</td>
+                      <td>
+                        Quick layout and type tests; neutral filler that reads
+                        like a paragraph
+                      </td>
+                      <td>
+                        Hides how real copy changes length and line breaks
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Repeated filler ("text here")</td>
+                      <td>Very rough wireframes and quick sketches</td>
+                      <td>
+                        Obvious pattern; every line ends up the same length
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Real draft copy</td>
+                      <td>Usability tests, reviews and final checks</td>
+                      <td>Slower to write and likely to change later</td>
+                    </tr>
+                    <tr>
+                      <td>Sample content about the product</td>
+                      <td>Early builds that need believable text</td>
+                      <td>
+                        Easy to mistake for final copy if it is not labelled
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                Most projects use more than one of these. A wireframe may only
+                need rough filler, while a prototype that people will click
+                through usually needs real words.
+              </p>
+            </section>
+            <section>
+              <h2 id="from-the-huzikit-team">From the HuziKit team</h2>
+              <div class="author-note">
+                <p>
+                  We build small browser tools that do one thing without getting
+                  in the way. The Lorem Ipsum Generator is one of them: choose a
+                  paragraph count, then copy plain text for your layout. It runs
+                  in the browser, needs no account, and stores nothing.
+                </p>
+                <p>
+                  This guide follows the same idea. If you only need filler to
+                  check a grid, that is fine. If you are about to launch, use
+                  real words, and keep the generator for the time when the real
+                  ones are still being written.
+                </p>
+              </div>
+            </section>
+            <section>
+              <h2 id="faq">Frequently asked questions</h2>
+              <div class="faq-list">
+                <details class="faq-item">
+                  <summary>Is Lorem Ipsum free to use?</summary>
+                  <div class="faq-answer">
+                    <p>
+                      Yes. It is just scrambled text, and it carries no licence
+                      that restricts normal use. You can paste it into any
+                      layout or document.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq-item">
+                  <summary>Does Lorem Ipsum mean anything?</summary>
+                  <div class="faq-answer">
+                    <p>
+                      Not in any practical sense. It is drawn from a scrambled
+                      Latin passage, so the words do not form a meaningful
+                      sentence.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq-item">
+                  <summary>How much Lorem Ipsum should I use?</summary>
+                  <div class="faq-answer">
+                    <p>
+                      Enough to match the longest text you expect. A single
+                      sentence rarely shows how a page behaves, so a full
+                      paragraph is usually a better test.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq-item">
+                  <summary>When should I replace it?</summary>
+                  <div class="faq-answer">
+                    <p>
+                      Before the page is shared for feedback or published.
+                      Reviews, tests and approvals all depend on the real words
+                      being in place.
+                    </p>
+                  </div>
+                </details>
+                <details class="faq-item">
+                  <summary>Is Lorem Ipsum bad for SEO?</summary>
+                  <div class="faq-answer">
+                    <p>
+                      A live page full of filler text gives search engines
+                      nothing useful to index and reads poorly to visitors. Use
+                      it during design, then replace it before launch.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+          </article>
+          <aside class="toc">
+            <nav id="toc-desktop" aria-label="Table of contents on this page">
+              <p>On this page</p>
+              <ul>
+                <li><a href="#what-is-lorem-ipsum">What is Lorem Ipsum?</a></li>
+                <li>
+                  <a href="#where-does-it-come-from">Where it comes from</a>
+                </li>
+                <li>
+                  <a href="#why-designers-use-placeholder-text"
+                    >Why designers use it</a
+                  >
+                </li>
+                <li>
+                  <a href="#when-lorem-ipsum-is-the-wrong-choice"
+                    >When it is the wrong choice</a
+                  >
+                </li>
+                <li>
+                  <a href="#how-to-use-placeholder-text-well"
+                    >How to use it well</a
+                  >
+                </li>
+                <li>
+                  <a href="#placeholder-options-compared">Options compared</a>
+                </li>
+                <li>
+                  <a href="#from-the-huzikit-team">From the HuziKit team</a>
+                </li>
+                <li><a href="#faq">Questions and answers</a></li>
+              </ul>
+            </nav>
+          </aside>
+        </div>
+        <section class="cta-card">
+          <p class="cta-title">Try it yourself</p>
+          <p>
+            Need filler text for a layout right now? Generate a few paragraphs
+            in the browser and copy them in one click.
+          </p>
+          <a
+            class="btn btn-primary"
+            href="https://www.huzikit.com/texttools/loremipsumgenerator.html"
+            >Open the Lorem Ipsum Generator</a
+          >
+        </section>
+        <a class="back-link" href="https://www.huzikit.com/blog/index.html"
+          >← Back to all articles</a
+        >
       </div>
     </main>
-
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
@@ -920,7 +1006,6 @@ Return ONLY three code blocks labeled blog/index.html, blog/style.css, and blog/
         </div>
       </div>
     </footer>
-
-    <script src="/blog/lorem-ipsum-guide.js" defer></script>
+    <script defer src="/blog/lorem-ipsum-guide.js"></script>
   </body>
 </html>
