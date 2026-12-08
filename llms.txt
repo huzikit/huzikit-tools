@@ -1,0 +1,67 @@
+# HuziKit
+
+> Online web utilities, calculators, image & PDF tools, developer tools, and practical how-to guides on HuziKit.com.
+
+HuziKit (`https://www.huzikit.com/`) provides browser-based utilities for text processing, everyday calculations, image and PDF tasks, and developer formatting or encoding workflows, alongside editorial guides on the HuziKit Blog.
+
+## Core Pages
+- [Homepage](https://www.huzikit.com/): Main entry point for HuziKit web utilities and guides.
+- [All Tools](https://www.huzikit.com/toolpage.html): Complete directory of HuziKit tools.
+- [Blog](https://www.huzikit.com/blog/Index.html): Practical guides and reference articles covering text tools, calculators, image workflows, and developer topics.
+- [About HuziKit](https://www.huzikit.com/about.html): Information about HuziKit and its utilities.
+- [Contact Support](https://www.huzikit.com/contact-us.html): Contact page for questions and support.
+
+## Text Tools
+- [Word Counter](https://www.huzikit.com/texttools/word-counter.html): Count words and text length online.
+- [Character Counter](https://www.huzikit.com/texttools/character-counter.html): Count characters in text inputs.
+- [Case Converter](https://www.huzikit.com/texttools/case-converter.html): Convert text between letter cases.
+- [Remove Duplicate Lines](https://www.huzikit.com/texttools/remove-duplicate-lines.html): Remove repeated lines from multi-line text.
+- [Lorem Ipsum Generator](https://www.huzikit.com/texttools/loremipsumgenerator.html): Generate placeholder text for layouts and drafts.
+- [Password Generator](https://www.huzikit.com/texttools/passwordgenerator.html): Generate strong passwords.
+- [Text Reverser](https://www.huzikit.com/texttools/text-reverser.html): Reverse characters, words, sentences, or lines of text.
+- [Online Notepad](https://www.huzikit.com/texttools/onlinenotepad.html): Quick browser notepad for drafting text.
+
+## Calculators
+- [Age Calculator](https://www.huzikit.com/calculator/agecalculator.html): Calculate age from birth date.
+- [BMI Calculator](https://www.huzikit.com/calculator/bmi-calculator.html): Calculate Body Mass Index using height and weight.
+- [Percentage Calculator](https://www.huzikit.com/calculator/percentage-calculator.html): Calculate percentages and percentage changes.
+- [Calorie Calculator](https://www.huzikit.com/calculator/Calorie-Calculator.html): Estimate daily calorie needs.
+- [Discount Calculator](https://www.huzikit.com/calculator/discount-calculator.html): Calculate discounted prices and savings.
+- [Savings & Goal Calculator](https://www.huzikit.com/calculator/saving-goal-calculator.html): Plan savings toward a target amount.
+- [Tip Calculator](https://www.huzikit.com/calculator/tip-calculator.html): Calculate tips and split bills.
+- [GPA Calculator](https://www.huzikit.com/calculator/gpa-calculator.html): Calculate grade point average from courses, grades, and credits.
+
+## Image & PDF Tools
+- [Image Compressor](https://www.huzikit.com/image-pdf/image-compressor.html): Reduce image file sizes for web and sharing.
+- [Image Resizer](https://www.huzikit.com/image-pdf/image-resizer.html): Resize image dimensions.
+- [PDF to Word](https://www.huzikit.com/image-pdf/pdftowordconverter.html): Convert PDF documents into Word format.
+- [JPG to PNG](https://www.huzikit.com/image-pdf/jpg-to-png.html): Convert JPG images to PNG format.
+- [Color Picker / HEX](https://www.huzikit.com/image-pdf/colorpicker.html): Pick colors and inspect HEX values.
+- [QR Code Generator](https://www.huzikit.com/image-pdf/QRGenrator.html): Generate QR codes online.
+
+## Developer Tools
+- [JSON Formatter](https://www.huzikit.com/developertools/JSONFORMATTER.html): Format, validate, and inspect JSON data.
+- [Base64 Encoder/Decoder](https://www.huzikit.com/developertools/base64encoderdecoder.html): Encode and decode Base64 strings.
+- [URL Encoder/Decoder](https://www.huzikit.com/developertools/urlencoderdecoder.html): Encode and decode URL-safe strings.
+- [Meta Tag Generator](https://www.huzikit.com/developertools/meta-tag-generator.html): Generate HTML meta tags.
+- [Regex Tester](https://www.huzikit.com/developertools/regextester.html): Test regular expressions against sample text.
+- [Markdown to HTML](https://www.huzikit.com/developertools/markdownhtml.html): Convert Markdown syntax into HTML markup.
+- [CSS Minifier](https://www.huzikit.com/developertools/cssminifier.html): Minify CSS stylesheets.
+- [Unix Timestamp](https://www.huzikit.com/developertools/unixtimestamp.html): Convert between Unix timestamps and human-readable dates.
+
+## Blog Guides
+- [Unix Timestamp Guide](https://www.huzikit.com/blog/unix-timestamp-guide.html): Guide to Unix timestamps and date conversions.
+- [What Is Lorem Ipsum and When Should You Use It?](https://www.huzikit.com/blog/lorem-ipsum-guide.html): Placeholder text origins, layout use cases, and when real copy is better.
+- [Markdown to HTML: A Practical Syntax Guide](https://www.huzikit.com/blog/markdown-to-html-guide.html): Markdown syntax and HTML conversion examples.
+- [How to Calculate GPA, Step by Step](https://www.huzikit.com/blog/blog/gpa-calculator-guide.html): Step-by-step guide to credit-weighted GPA calculation.
+- [How to Reverse Text, Words and Sentences](https://www.huzikit.com/blog/reverse-text-guide.html): Ways to reverse characters, words, sentences, and lines.
+- [How to Compress Images Without Losing Quality](https://www.huzikit.com/blog/how-to-compress-images.html): Balancing file size, dimensions, formats, and visual clarity.
+- [10 Common JSON Errors and How to Fix Them](https://www.huzikit.com/blog/common-json-errors.html): Common JSON syntax mistakes and how to fix them.
+- [What Is Base64 Encoding and When Is It Used?](https://www.huzikit.com/blog/what-is-base64.html): How Base64 works, trade-offs, and practical use cases.
+- [How BMI Is Calculated and What It Does Not Tell You](https://www.huzikit.com/blog/how-to-calculate-bmi.html): BMI formulas, categories, and limitations.
+- [How to Create and Store a Strong Password](https://www.huzikit.com/blog/how-to-create-strong-password.html): Creating strong passwords and storing them safely.
+
+## Legal & Policies
+- [Privacy Policy](https://www.huzikit.com/privacy-policies.html): Privacy practices for HuziKit.com.
+- [Terms of Service](https://www.huzikit.com/Termsofservices.html): Terms governing use of HuziKit.com.
+- [Disclaimer](https://www.huzikit.com/disclamier.html): Site disclaimer and usage notes.
