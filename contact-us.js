@@ -20,158 +20,158 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Word Counter",
       category: "Text Tools",
-      url: "https://huzikit.com/texttools/word-counter.html",
+      url: "https://www.huzikit.com/texttools/word-counter.html",
     },
     {
       name: "Character Counter",
       category: "Text Tools",
-      url: "https://huzikit.com/texttools/character-counter.html",
+      url: "https://www.huzikit.com/texttools/character-counter.html",
     },
     {
       name: "Case Converter",
       category: "Text Tools",
-      url: "https://huzikit.com/texttools/case-converter.html",
+      url: "https://www.huzikit.com/texttools/case-converter.html",
     },
     {
       name: "Remove Duplicate Lines",
       category: "Text Tools",
-      url: "https://huzikit.com/texttools/remove-duplicate-lines.html",
+      url: "https://www.huzikit.com/texttools/remove-duplicate-lines.html",
     },
     {
       name: "Lorem Ipsum Generator",
       category: "Text Tools",
-      url: "https://huzikit.com/texttools/loremipsumgenerator.html",
+      url: "https://www.huzikit.com/texttools/loremipsumgenerator.html",
     },
     {
       name: "Password Generator",
       category: "Text Tools",
-      url: "https://huzikit.com/texttools/passwordgenerator.html",
+      url: "https://www.huzikit.com/texttools/passwordgenerator.html",
     },
     {
       name: "Text Reverser",
       category: "Text Tools",
-      url: "https://huzikit.com/texttools/text-reverser.html",
+      url: "https://www.huzikit.com/texttools/text-reverser.html",
     },
     {
       name: "Online Notepad",
       category: "Text Tools",
-      url: "https://huzikit.com/texttools/onlinenotepad.html",
+      url: "https://www.huzikit.com/texttools/onlinenotepad.html",
     },
 
     // Calculators (8)
     {
       name: "Age Calculator",
       category: "Calculators",
-      url: "https://huzikit.com/calculator/agecalculator.html",
+      url: "https://www.huzikit.com/calculator/agecalculator.html",
     },
     {
       name: "BMI Calculator",
       category: "Calculators",
-      url: "https://huzikit.com/calculator/bmi-calculator.html",
+      url: "https://www.huzikit.com/calculator/bmi-calculator.html",
     },
     {
       name: "Percentage Calculator",
       category: "Calculators",
-      url: "https://huzikit.com/calculator/percentage-calculator.html",
+      url: "https://www.huzikit.com/calculator/percentage-calculator.html",
     },
     {
       name: "Calorie Calculator",
       category: "Calculators",
-      url: "https://huzikit.com/calculator/Calorie-Calculator.html",
+      url: "https://www.huzikit.com/calculator/Calorie-Calculator.html",
     },
     {
       name: "Discount Calculator",
       category: "Calculators",
-      url: "https://huzikit.com/calculator/discount-calculator.html",
+      url: "https://www.huzikit.com/calculator/discount-calculator.html",
     },
     {
       name: "Savings & Goal Calculator",
       category: "Calculators",
-      url: "https://huzikit.com/calculator/saving-goal-calculator.html",
+      url: "https://www.huzikit.com/calculator/saving-goal-calculator.html",
     },
     {
       name: "Tip Calculator",
       category: "Calculators",
-      url: "https://huzikit.com/calculator/tip-calculator.html",
+      url: "https://www.huzikit.com/calculator/tip-calculator.html",
     },
     {
       name: "GPA Calculator",
       category: "Calculators",
-      url: "https://huzikit.com/calculator/gpa-calculator.html",
+      url: "https://www.huzikit.com/calculator/gpa-calculator.html",
     },
 
     // Image & PDF (6)
     {
       name: "Image Compressor",
       category: "Image & PDF",
-      url: "https://huzikit.com/image-pdf/image-compressor.html",
+      url: "https://www.huzikit.com/image-pdf/image-compressor.html",
     },
     {
       name: "Image Resizer",
       category: "Image & PDF",
-      url: "https://huzikit.com/image-pdf/image-resizer.html",
+      url: "https://www.huzikit.com/image-pdf/image-resizer.html",
     },
     {
       name: "PDF to Word",
       category: "Image & PDF",
-      url: "https://huzikit.com/image-pdf/pdftowordconverter.html",
+      url: "https://www.huzikit.com/image-pdf/pdftowordconverter.html",
     },
     {
       name: "JPG to PNG",
       category: "Image & PDF",
-      url: "https://huzikit.com/image-pdf/jpg-to-png.html",
+      url: "https://www.huzikit.com/image-pdf/jpg-to-png.html",
     },
     {
       name: "Color Picker / HEX",
       category: "Image & PDF",
-      url: "https://huzikit.com/image-pdf/colorpicker.html",
+      url: "https://www.huzikit.com/image-pdf/colorpicker.html",
     },
     {
       name: "QR Code Generator",
       category: "Image & PDF",
-      url: "https://huzikit.com/image-pdf/QRGenrator.html",
+      url: "https://www.huzikit.com/image-pdf/QRGenrator.html",
     },
 
     // Developer (8)
     {
       name: "JSON Formatter",
       category: "Developer",
-      url: "https://huzikit.com/developertools/JSONFORMATTER.html",
+      url: "https://www.huzikit.com/developertools/JSONFORMATTER.html",
     },
     {
       name: "Base64 Encoder/Decoder",
       category: "Developer",
-      url: "https://huzikit.com/developertools/base64encoderdecoder.html",
+      url: "https://www.huzikit.com/developertools/base64encoderdecoder.html",
     },
     {
       name: "URL Encoder/Decoder",
       category: "Developer",
-      url: "https://huzikit.com/developertools/urlencoderdecoder.html",
+      url: "https://www.huzikit.com/developertools/urlencoderdecoder.html",
     },
     {
       name: "Meta Tag Generator",
       category: "Developer",
-      url: "https://huzikit.com/developertools/meta-tag-generator.html",
+      url: "https://www.huzikit.com/developertools/meta-tag-generator.html",
     },
     {
       name: "Regex Tester",
       category: "Developer",
-      url: "https://huzikit.com/developertools/regextester.html",
+      url: "https://www.huzikit.com/developertools/regextester.html",
     },
     {
       name: "Markdown to HTML",
       category: "Developer",
-      url: "https://huzikit.com/developertools/markdownhtml.html",
+      url: "https://www.huzikit.com/developertools/markdownhtml.html",
     },
     {
       name: "CSS Minifier",
       category: "Developer",
-      url: "https://huzikit.com/developertools/cssminifier.html",
+      url: "https://www.huzikit.com/developertools/cssminifier.html",
     },
     {
       name: "Unix Timestamp",
       category: "Developer",
-      url: "https://huzikit.com/developertools/unixtimestamp.html",
+      url: "https://www.huzikit.com/developertools/unixtimestamp.html",
     },
   ];
 

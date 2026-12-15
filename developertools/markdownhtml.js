@@ -229,7 +229,7 @@ console.log("Ready for production!");
 
 ### External Resources & Quick Links
 
-Check out [Huzikit Developer Suite](https://huzikit.com/developertools/JSONFORMATTER.html) for more utilities, or test inline formatting like \`const isReady = true;\` whenever you build.
+Check out [Huzikit Developer Suite](https://www.huzikit.com/developertools/JSONFORMATTER.html) for more utilities, or test inline formatting like \`const isReady = true;\` whenever you build.
 
 ![Huzikit Secure Banner](https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80)
 `;

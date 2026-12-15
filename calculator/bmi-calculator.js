@@ -284,7 +284,7 @@
         const bmiNum = document.getElementById("bmiResultNumber").textContent;
         const category =
           document.getElementById("bmiCategoryBadge").textContent;
-        const textToCopy = `Huzikit BMI Calculator\nBMI: ${bmiNum}\nCategory: ${category}\nCalculated at https://huzikit.com/bmi-calculator/`;
+        const textToCopy = `Huzikit BMI Calculator\nBMI: ${bmiNum}\nCategory: ${category}\nCalculated at https://www.huzikit.com/bmi-calculator/`;
 
         navigator.clipboard.writeText(textToCopy).then(() => {
           showToast("BMI result copied successfully");

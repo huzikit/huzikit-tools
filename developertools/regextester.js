@@ -220,7 +220,7 @@
         "https?:\\/\\/(?:www\\.)?[-a-zA-Z0-9@:%._+~#=]{1,256}\\.[a-zA-Z0-9()]{1,6}\\b[-a-zA-Z0-9()@:%_+.~#?&/=]*",
       flags: "gim",
       sample:
-        "Visit https://huzikit.com/developertools/regextester.html or http://sub.domain.org/path?q=regex&page=1#intro for docs.",
+        "Visit https://www.huzikit.com/developertools/regextester.html or http://sub.domain.org/path?q=regex&page=1#intro for docs.",
       desc: "Matches standard HTTP and HTTPS URLs with query params and anchors.",
     },
     {

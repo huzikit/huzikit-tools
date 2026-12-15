@@ -307,7 +307,7 @@
       },
     ],
     devConfig: {
-      $schema: "https://huzikit.com/schemas/tool-config.json",
+      $schema: "https://www.huzikit.com/schemas/tool-config.json",
       compilerOptions: {
         target: "ES2024",
         module: "NodeNext",

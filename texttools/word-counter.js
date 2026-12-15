@@ -1661,7 +1661,7 @@
     const instant = calculateInstantStats(text);
     return `HUZIKIT WORD COUNTER — WRITING ANALYTICS SUMMARY
 Generated: ${new Date().toLocaleString()}
-Domain: https://huzikit.com/texttools/word-counter.html
+Domain: https://www.huzikit.com/texttools/word-counter.html
 
 --- KEY METRICS ---
 Words: ${instant.wordCount.toLocaleString()}

@@ -211,7 +211,7 @@
     unicode_asian: "https://example.com/search?q=你好世界&city=東京&emoji=🚀✨",
     special_chars: "user=admin&token=a%2B/=?#:@$!*&callback=jsonp_func",
     complex_api:
-      'https://api.huzikit.com/v1/data?filter={"status":"active","tags":["fast","secure"]}&redirect=https://huzikit.com/auth',
+      'https://api.huzikit.com/v1/data?filter={"status":"active","tags":["fast","secure"]}&redirect=https://www.huzikit.com/auth',
   };
 
   // ---------------------------------------------------------------------------
@@ -1811,7 +1811,7 @@
     // Initialize with a default clean demo if empty
     if (DOM.mainInput && !DOM.mainInput.value) {
       DOM.mainInput.value =
-        "https://huzikit.com/search?q=developer tools&category=URL Encoder & Decoder&safe=true";
+        "https://www.huzikit.com/search?q=developer tools&category=URL Encoder & Decoder&safe=true";
       runTransformation(false);
     }
   }
