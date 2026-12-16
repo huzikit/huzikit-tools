@@ -88,7 +88,7 @@
     },
     {
       title: "Lorem Ipsum Generator",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       category: "Text Tools",
       keywords: "lorem ipsum dummy placeholder text generate",
     },

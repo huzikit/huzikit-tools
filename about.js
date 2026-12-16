@@ -49,7 +49,7 @@
       name: "Lorem Ipsum Generator",
       category: "text",
       categoryLabel: "Text Tools",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       description:
         "Generate standard dummy placeholder text by words, sentences, or paragraphs.",
       keywords: "dummy placeholder latin text mock paragraphs",

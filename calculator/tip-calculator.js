@@ -38,7 +38,7 @@ const HUZIHUB_TOOLS = [
     category: "Text Tools",
     description: "Generate placeholder text for web design mockups.",
     keywords: ["lorem", "ipsum", "placeholder", "dummy"],
-    url: "/texttools/loremipsumgenerator.html",
+    url: "/texttools/lorem-ipsum-genrator.html",
   },
   {
     name: "Password Generator",

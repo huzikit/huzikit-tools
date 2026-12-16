@@ -275,7 +275,7 @@ const toolsIndex = [
     description:
       "Generate placeholder filler text for web designs and layouts.",
     keywords: ["lorem ipsum", "dummy text", "placeholder"],
-    url: "/texttools/loremipsumgenerator.html",
+    url: "/texttools/lorem-ipsum-genrator.html",
   },
   {
     name: "Password Generator",

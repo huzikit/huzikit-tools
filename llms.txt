@@ -16,7 +16,7 @@ HuziKit (`https://www.huzikit.com/`) provides browser-based utilities for text p
 - [Character Counter](https://www.huzikit.com/texttools/character-counter.html): Count characters in text inputs.
 - [Case Converter](https://www.huzikit.com/texttools/case-converter.html): Convert text between letter cases.
 - [Remove Duplicate Lines](https://www.huzikit.com/texttools/remove-duplicate-lines.html): Remove repeated lines from multi-line text.
-- [Lorem Ipsum Generator](https://www.huzikit.com/texttools/loremipsumgenerator.html): Generate placeholder text for layouts and drafts.
+- [Lorem Ipsum Generator](https://www.huzikit.com/texttools/lorem-ipsum-genrator.html): Generate placeholder text for layouts and drafts.
 - [Password Generator](https://www.huzikit.com/texttools/passwordgenerator.html): Generate strong passwords.
 - [Text Reverser](https://www.huzikit.com/texttools/text-reverser.html): Reverse characters, words, sentences, or lines of text.
 - [Online Notepad](https://www.huzikit.com/texttools/onlinenotepad.html): Quick browser notepad for drafting text.

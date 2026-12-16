@@ -162,7 +162,7 @@
     {
       name: "Lorem Ipsum Generator",
       category: "Text Tools",
-      url: "https://www.huzikit.com/texttools/loremipsumgenerator.html",
+      url: "https://www.huzikit.com/texttools/lorem-ipsum-genrator.html",
     },
     {
       name: "Password Generator",

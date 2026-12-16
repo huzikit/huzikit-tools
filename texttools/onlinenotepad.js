@@ -124,7 +124,7 @@
     {
       title: "Lorem Ipsum Generator",
       cat: "Text Tools",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
     },
     {
       title: "Password Generator",

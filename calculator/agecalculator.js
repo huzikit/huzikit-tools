@@ -53,7 +53,7 @@
       category: "Text Tools",
       description:
         "Generate placeholder filler text for your web designs and mockups.",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       keywords: ["lorem", "ipsum", "placeholder", "dummy text"],
     },
     {

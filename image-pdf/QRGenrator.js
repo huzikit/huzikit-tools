@@ -39,7 +39,7 @@
     {
       name: "Lorem Ipsum Generator",
       cat: "Text Tools",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       keywords: "dummy text placeholder filler paragraphs",
     },
     {

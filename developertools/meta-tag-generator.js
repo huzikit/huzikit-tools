@@ -38,7 +38,7 @@
     },
     {
       name: "Lorem Ipsum Generator",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       category: "Text Tools",
       keywords: "dummy text placeholder dummy paragraphs",
     },

@@ -43,7 +43,7 @@
     {
       name: "Lorem Ipsum Generator",
       category: "Text Tools",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       desc: "Generate placeholder dummy text paragraphs, sentences, and words for design layouts.",
       keywords: ["lorem", "ipsum", "dummy", "text", "placeholder"],
     },

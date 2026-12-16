@@ -3,7 +3,7 @@
     { "source": "/index.html", "destination": "/", "permanent": true },
     {
       "source": "/texttools/loremipsumgenerator",
-      "destination": "/texttools/loremipsumgenerator.html",
+      "destination": "/texttools/lorem-ipsum-genrator.html",
       "permanent": true
     },
     {

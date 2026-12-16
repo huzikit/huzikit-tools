@@ -85,7 +85,7 @@
     {
       name: "Lorem Ipsum Generator",
       category: "Text Tools",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       description:
         "Generate placeholder dummy copy by paragraphs, sentences, or words.",
       keywords: [

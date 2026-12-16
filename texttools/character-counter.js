@@ -35,7 +35,7 @@
       name: "Lorem Ipsum Generator",
       category: "Text Tools",
       description: "Generate placeholder dummy text for design mockups.",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
     },
     {
       name: "Password Generator",

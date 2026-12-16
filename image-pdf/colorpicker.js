@@ -1683,7 +1683,7 @@
     {
       name: "Lorem Ipsum Generator",
       cat: "Text Tools",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       keys: "dummy text placeholder filler dummy copy latin",
     },
     {

@@ -98,7 +98,7 @@
       name: "Lorem Ipsum Generator",
       category: "text",
       categoryLabel: "Text Tools",
-      url: "/texttools/loremipsumgenerator.html",
+      url: "/texttools/lorem-ipsum-genrator.html",
       description:
         "Generate customizable placeholder text for websites and designs.",
       keywords: [
