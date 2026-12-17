@@ -3,12 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Discount Calculator – Calculate Sale Price & Savings | Huzikit
-    </title>
+    <title>Discount Calculator – Sale Price, % Off & Tax | HuziKit</title>
     <meta
       name="description"
-      content="Use Huzikit's free online Discount Calculator to instantly calculate sale prices, discount amounts, and total savings. Fast, accurate, and 100% free with no signup."
+      content="Find the final sale price and total savings after a percentage discount, stackable extra % off, and sales tax. Fast, free, and works on any device."
     />
     <link
       rel="canonical"
@@ -73,9 +71,9 @@
       {
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        "name": "Huzikit Discount Calculator",
-        "url": "https://www.huzikit.com/calculator/discount-calculator",
-        "applicationCategory": "CalculatorApplication",
+        "name": "HuziKit Discount Calculator",
+        "url": "https://www.huzikit.com/calculator/discount-calculator.html",
+        "applicationCategory": "FinanceApplication",
         "operatingSystem": "All",
         "browserRequirements": "Requires JavaScript. Requires HTML5.",
         "offers": {
@@ -83,7 +81,12 @@
           "price": "0",
           "priceCurrency": "USD"
         },
-        "description": "Calculate discounts, sale prices, and total savings instantly with Huzikit's free online discount calculator."
+        "publisher": {
+          "@type": "Organization",
+          "name": "HuziKit",
+          "url": "https://www.huzikit.com/"
+        },
+        "description": "Calculate discounts, final sale prices, and total savings instantly with HuziKit's free online discount calculator."
       }
     </script>
     <script type="application/ld+json">
@@ -101,13 +104,13 @@
             "@type": "ListItem",
             "position": 2,
             "name": "Calculators",
-            "item": "https://www.huzikit.com/toolpage/"
+            "item": "https://www.huzikit.com/toolpage.html"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Discount Calculator",
-            "item": "https://www.huzikit.com/calculator/discount-calculator"
+            "item": "https://www.huzikit.com/calculator/discount-calculator.html"
           }
         ]
       }
@@ -151,10 +154,10 @@
           },
           {
             "@type": "Question",
-            "name": "Is Huzikit's Discount Calculator free?",
+            "name": "Is HuziKit's Discount Calculator free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, Huzikit's Discount Calculator is 100% free to use with no registration, login, or subscriptions required."
+              "text": "Yes, HuziKit's Discount Calculator is 100% free to use with no registration, login, or subscriptions required."
             }
           }
         ]
@@ -651,7 +654,7 @@
             <div class="badge-pill">
               <span class="pulse-dot"></span> 100% Free & Instant
             </div>
-            <h1>Free Discount Calculator</h1>
+            <h1>Free Discount & Sale Price Calculator</h1>
             <p class="hero-subtitle">
               Instantly calculate discounted sale prices, exact savings amounts,
               and optional sales tax with precision. Designed for smart
@@ -1217,7 +1220,7 @@
               <!-- FAQ Item 6 -->
               <div class="faq-item">
                 <button class="faq-question" aria-expanded="false">
-                  <span>Can I calculate decimal prices?</span>
+                  <span>How do stackable (double) discounts work?</span>
                   <svg
                     class="faq-chevron"
                     width="18"
@@ -1232,8 +1235,12 @@
                 </button>
                 <div class="faq-answer">
                   <p>
-                    Yes! The calculator fully supports decimal values such as
-                    $99.99, $49.50, and precise percentage rates like 15.5%.
+                    Stackable (double) discounts are applied sequentially, not
+                    added together. The first discount is deducted from the
+                    original price to create a new subtotal, and the second
+                    discount is then calculated as a percentage of that reduced
+                    price so a 20% discount plus an extra 10% off equals a 28%
+                    total discount, not 30%.
                   </p>
                 </div>
               </div>
@@ -1363,7 +1370,7 @@
               <!-- FAQ Item 12 -->
               <div class="faq-item">
                 <button class="faq-question" aria-expanded="false">
-                  <span>Does it work on mobile?</span>
+                  <span>How do you calculate a 20% discount?</span>
                   <svg
                     class="faq-chevron"
                     width="18"
@@ -1378,8 +1385,12 @@
                 </button>
                 <div class="faq-answer">
                   <p>
-                    Yes, the web application is fully responsive and optimized
-                    for smartphones, tablets, and desktop computers.
+                    To calculate a 20% discount, multiply the original price by
+                    0.20 to find the discount amount, then subtract it from the
+                    original price—or simply multiply the original price by 0.80
+                    to get the final sale price directly. For example, on a $100
+                    item, a 20% discount saves you $20, leaving a final price of
+                    $80.
                   </p>
                 </div>
               </div>

@@ -77,101 +77,101 @@
     <link rel="stylesheet" href="/developertools/regextester.css" />
 
     <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Huzikit Regex Tester",
-        "url": "https://www.huzikit.com/developertools/regextester.html",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "All",
-        "description": "Free online regular expression tester and debugger with real-time match highlighting, capture group analysis, code generation, and presets.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "author": {
-          "@type": "Organization",
-          "name": "Huzikit",
-          "url": "https://huzikit.com"
-        }
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "HuziKit Regex Tester",
+  "url": "https://www.huzikit.com/developertools/regextester.html",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "All",
+  "description": "Free online regular expression tester and debugger with real-time match highlighting, capture group analysis, code generation, and presets.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "HuziKit",
+    "url": "https://www.huzikit.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.huzikit.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Developer Tools",
+      "item": "https://www.huzikit.com/toolpage.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Regex Tester",
+      "item": "https://www.huzikit.com/developertools/regextester.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a regular expression (regex)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A regular expression is a sequence of characters that specifies a search pattern in text. It is used in software development for validation, parsing, string replacement, and data extraction."
       }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://huzikit.com"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Developer Tools",
-            "item": "https://www.huzikit.com/toolpage.html/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Regex Tester",
-            "item": "https://www.huzikit.com/developertools/regextester.html"
-          }
-        ]
+    },
+    {
+      "@type": "Question",
+      "name": "Which regex engine does HuziKit Regex Tester use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HuziKit Regex Tester uses the native JavaScript (ECMAScript) RegExp engine running in your web browser. This ensures 100% native execution speed, complete privacy, and zero server round-trips."
       }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is a regular expression (regex)?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A regular expression is a sequence of characters that specifies a search pattern in text. It is used in software development for validation, parsing, string replacement, and data extraction."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which regex engine does Huzikit Regex Tester use?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Huzikit Regex Tester uses the native JavaScript (ECMAScript) RegExp engine running in your web browser. This ensures 100% native execution speed, complete privacy, and zero server round-trips."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What do the regex flags g, i, m, s, u, y, and d do?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "g enables global matching to find all matches rather than stopping at the first; i ignores character casing; m treats start (^) and end ($) anchors on each line; s allows dot (.) to match newlines; u enables full Unicode code point support; y enables sticky searching from lastIndex; and d generates start/end match indices."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is Catastrophic Backtracking or ReDoS?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Regular Expression Denial of Service (ReDoS) occurs when an ambiguous pattern with nested quantifiers (such as (a+)+) requires exponential combinations to evaluate non-matching strings, causing browser or server execution to freeze."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does Huzikit prevent infinite loops with zero-length matches?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "When a pattern matches an empty string (such as ^ or \\b), Huzikit automatically advances the lastIndex pointer by one character to prevent infinite loops, guaranteeing responsive execution."
-            }
-          }
-        ]
+    },
+    {
+      "@type": "Question",
+      "name": "What do the regex flags g, i, m, s, u, y, and d do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "g enables global matching to find all matches rather than stopping at the first; i ignores character casing; m treats start (^) and end ($) anchors on each line; s allows dot (.) to match newlines; u enables full Unicode code point support; y enables sticky searching from lastIndex; and d generates start/end match indices."
       }
-    </script>
+    },
+    {
+      "@type": "Question",
+      "name": "What is Catastrophic Backtracking or ReDoS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Regular Expression Denial of Service (ReDoS) occurs when an ambiguous pattern with nested quantifiers (such as (a+)+) requires exponential combinations to evaluate non-matching strings, causing browser or server execution to freeze."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does HuziKit prevent infinite loops with zero-length matches?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When a pattern matches an empty string (such as ^ or \\b), HuziKit automatically advances the lastIndex pointer by one character to prevent infinite loops, guaranteeing responsive execution."
+      }
+    }
+  ]
+}
+</script>
   </head>
   <body>
     <!-- Accessible Skip Link -->
