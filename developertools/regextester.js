@@ -20,7 +20,7 @@
     },
     {
       title: "JSON Formatter",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
       category: "Developer",
       keywords: "json format validate prettify minify beautifier",
     },
@@ -44,7 +44,7 @@
     },
     {
       title: "Markdown to HTML",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
       category: "Developer",
       keywords: "markdown md html convert compile",
     },
@@ -56,7 +56,7 @@
     },
     {
       title: "Unix Timestamp Converter",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
       category: "Developer",
       keywords: "unix time timestamp epoch date convert",
     },

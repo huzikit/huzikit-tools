@@ -146,7 +146,7 @@
       name: "JSON Formatter",
       category: "Developer",
       description: "Format, validate, and minify JSON data structures.",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
     },
     {
       name: "Base64 Utility",
@@ -176,7 +176,7 @@
       name: "Markdown to HTML",
       category: "Developer",
       description: "Convert Markdown syntax into clean HTML code.",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
     },
     {
       name: "CSS Minifier",
@@ -188,7 +188,7 @@
       name: "Unix Timestamp",
       category: "Developer",
       description: "Convert between Unix timestamps and human dates.",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
     },
   ];
 

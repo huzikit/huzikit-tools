@@ -149,7 +149,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "JSON Formatter",
       category: "Developer",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
       desc: "Validate & beautify JSON",
     },
     {
@@ -179,7 +179,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Markdown to HTML",
       category: "Developer",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
       desc: "Compile markdown syntax",
     },
     {
@@ -191,7 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Unix Timestamp",
       category: "Developer",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
       desc: "Convert epoch time formats",
     },
 

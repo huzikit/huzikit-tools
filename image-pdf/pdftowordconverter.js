@@ -337,7 +337,7 @@
     {
       name: "JSON Formatter",
       category: "Developer",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
       description:
         "Validate, beautify, indent, and minify complex JSON data structures.",
       keywords: [
@@ -406,7 +406,7 @@
     {
       name: "Markdown to HTML",
       category: "Developer",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
       description:
         "Convert Markdown syntax into clean, formatted HTML markup with live preview.",
       keywords: [
@@ -432,7 +432,7 @@
     {
       name: "Unix Timestamp",
       category: "Developer",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
       description:
         "Convert epoch seconds and milliseconds to human-readable dates and back.",
       keywords: [

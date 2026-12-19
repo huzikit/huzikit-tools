@@ -40,14 +40,14 @@ HuziKit (`https://www.huzikit.com/`) provides browser-based utilities for text p
 - [QR Code Generator](https://www.huzikit.com/image-pdf/QRGenrator.html): Generate QR codes online.
 
 ## Developer Tools
-- [JSON Formatter](https://www.huzikit.com/developertools/JSONFORMATTER.html): Format, validate, and inspect JSON data.
+- [JSON Formatter](https://www.huzikit.com/developertools/json-formatter.html): Format, validate, and inspect JSON data.
 - [Base64 Encoder/Decoder](https://www.huzikit.com/developertools/base64encoderdecoder.html): Encode and decode Base64 strings.
 - [URL Encoder/Decoder](https://www.huzikit.com/developertools/urlencoderdecoder.html): Encode and decode URL-safe strings.
 - [Meta Tag Generator](https://www.huzikit.com/developertools/meta-tag-generator.html): Generate HTML meta tags.
 - [Regex Tester](https://www.huzikit.com/developertools/regextester.html): Test regular expressions against sample text.
-- [Markdown to HTML](https://www.huzikit.com/developertools/markdownhtml.html): Convert Markdown syntax into HTML markup.
+- [Markdown to HTML](https://www.huzikit.com/developertools/markdown-to-html.html): Convert Markdown syntax into HTML markup.
 - [CSS Minifier](https://www.huzikit.com/developertools/cssminifier.html): Minify CSS stylesheets.
-- [Unix Timestamp](https://www.huzikit.com/developertools/unixtimestamp.html): Convert between Unix timestamps and human-readable dates.
+- [Unix Timestamp](https://www.huzikit.com/developertools/unix-timestamp-converter.html): Convert between Unix timestamps and human-readable dates.
 
 ## Blog Guides
 - [Unix Timestamp Guide](https://www.huzikit.com/blog/unix-timestamp-guide.html): Guide to Unix timestamps and date conversions.

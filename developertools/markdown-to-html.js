@@ -131,7 +131,7 @@
     {
       name: "JSON Formatter",
       category: "Developer",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
     },
     {
       name: "Base64 Encoder/Decoder",
@@ -156,7 +156,7 @@
     {
       name: "Markdown to HTML",
       category: "Developer",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
     },
     {
       name: "CSS Minifier",
@@ -166,7 +166,7 @@
     {
       name: "Unix Timestamp",
       category: "Developer",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
     },
   ];
 
@@ -229,7 +229,7 @@ console.log("Ready for production!");
 
 ### External Resources & Quick Links
 
-Check out [Huzikit Developer Suite](https://www.huzikit.com/developertools/JSONFORMATTER.html) for more utilities, or test inline formatting like \`const isReady = true;\` whenever you build.
+Check out [Huzikit Developer Suite](https://www.huzikit.com/developertools/json-formatter.html) for more utilities, or test inline formatting like \`const isReady = true;\` whenever you build.
 
 ![Huzikit Secure Banner](https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80)
 `;

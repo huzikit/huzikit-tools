@@ -1,9 +1,54 @@
 {
   "redirects": [
-    { "source": "/index.html", "destination": "/", "permanent": true },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "huzikit-tools.vercel.app"
+        }
+      ],
+      "destination": "https://www.huzikit.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/texttools/lorem-ipsum-genrator",
+      "destination": "/texttools/lorem-ipsum-genrator.html",
+      "permanent": true
+    },
+    {
+      "source": "/texttools/loremipsumgenerator.html",
+      "destination": "/texttools/lorem-ipsum-genrator.html",
+      "permanent": true
+    },
     {
       "source": "/texttools/loremipsumgenerator",
       "destination": "/texttools/lorem-ipsum-genrator.html",
+      "permanent": true
+    },
+    {
+      "source": "/developertools/unixtimestamp.html",
+      "destination": "/developertools/unix-timestamp-converter.html",
+      "permanent": true
+    },
+    {
+      "source": "/developertools/unixtimestamp",
+      "destination": "/developertools/unix-timestamp-converter.html",
+      "permanent": true
+    },
+    {
+      "source": "/developertools/markdownhtml.html",
+      "destination": "/developertools/markdown-to-html.html",
+      "permanent": true
+    },
+    {
+      "source": "/developertools/markdownhtml",
+      "destination": "/developertools/markdown-to-html.html",
       "permanent": true
     },
     {
@@ -46,8 +91,16 @@
       "destination": "/contact-us.html",
       "permanent": true
     },
-    { "source": "/about", "destination": "/about.html", "permanent": true },
-    { "source": "/about/", "destination": "/about.html", "permanent": true },
+    {
+      "source": "/about",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/about.html",
+      "permanent": true
+    },
     {
       "source": "/image&pdf/:path*",
       "destination": "/image-pdf/:path*",

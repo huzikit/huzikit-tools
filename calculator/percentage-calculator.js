@@ -511,7 +511,7 @@ function initSearch() {
     {
       name: "JSON Formatter & Validator",
       category: "Developer",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
       tag: "dev",
     },
     {
@@ -541,7 +541,7 @@ function initSearch() {
     {
       name: "Markdown to HTML Converter",
       category: "Developer",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
       tag: "dev",
     },
     {
@@ -553,7 +553,7 @@ function initSearch() {
     {
       name: "Unix Timestamp Converter",
       category: "Developer",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
       tag: "dev",
     },
   ];

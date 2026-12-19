@@ -1797,7 +1797,7 @@
     {
       name: "JSON Formatter",
       cat: "Developer Tools",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
       keys: "json format prettify validate minify parser syntax tree",
     },
     {
@@ -1827,7 +1827,7 @@
     {
       name: "Markdown to HTML",
       cat: "Developer Tools",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
       keys: "markdown md html convert live preview parser markup",
     },
     {
@@ -1839,7 +1839,7 @@
     {
       name: "Unix Timestamp Converter",
       cat: "Developer Tools",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
       keys: "unix epoch timestamp date time milliseconds convert seconds",
     },
   ];

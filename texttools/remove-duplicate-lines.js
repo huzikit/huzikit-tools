@@ -216,7 +216,7 @@
     {
       title: "JSON Formatter",
       cat: "Developer",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
     },
     {
       title: "Base64 Encoder / Decoder",
@@ -241,7 +241,7 @@
     {
       title: "Markdown to HTML",
       cat: "Developer",
-      rl: "/developertools/markdownhtml.html",
+      rl: "/developertools/markdown-to-html.html",
     },
     {
       title: "CSS Minifier",
@@ -251,7 +251,7 @@
     {
       title: "Unix Timestamp Converter",
       cat: "Developer",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
       url: "/tools/unix-timestamp",
     },
   ];

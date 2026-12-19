@@ -144,7 +144,7 @@ const huzikitTools = [
   {
     name: "JSON Formatter",
     category: "Developer",
-    url: "/developertools/JSONFORMATTER.html",
+    url: "/developertools/json-formatter.html",
     keywords: ["json", "format", "validate"],
   },
   {
@@ -174,7 +174,7 @@ const huzikitTools = [
   {
     name: "Markdown to HTML",
     category: "Developer",
-    url: "/developertools/markdownhtml.html",
+    url: "/developertools/markdown-to-html.html",
     keywords: ["markdown", "html", "convert"],
   },
   {
@@ -186,7 +186,7 @@ const huzikitTools = [
   {
     name: "Unix Timestamp",
     category: "Developer",
-    url: "/developertools/unixtimestamp.html",
+    url: "/developertools/unix-timestamp-converter.html",
     keywords: ["unix", "timestamp", "time"],
   },
 ];

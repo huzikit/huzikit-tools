@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "JSON Formatter",
       category: "Developer",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
     },
     {
       name: "Base64 Encoder/Decoder",
@@ -149,7 +149,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Markdown to HTML",
       category: "Developer",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
     },
     {
       name: "CSS Minifier",
@@ -159,7 +159,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Unix Timestamp",
       category: "Developer",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
     },
   ];
 

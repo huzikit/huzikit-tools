@@ -410,7 +410,7 @@ const toolsIndex = [
     category: "Developer",
     description: "Format, validate, and beautify JSON payloads.",
     keywords: ["json formatter", "json beautifier", "lint json"],
-    url: "/developertools/JSONFORMATTER.html",
+    url: "/developertools/json-formatter.html",
   },
   {
     name: "Base64 Encoder/Decoder",
@@ -445,7 +445,7 @@ const toolsIndex = [
     category: "Developer",
     description: "Convert Markdown syntax into clean HTML code.",
     keywords: ["markdown to html", "md parser"],
-    url: "/developertools/markdownhtml.html",
+    url: "/developertools/markdown-to-html.html",
   },
   {
     name: "CSS Minifier",
@@ -459,7 +459,7 @@ const toolsIndex = [
     category: "Developer",
     description: "Convert between Unix timestamps and human dates.",
     keywords: ["unix timestamp", "epoch", "date converter"],
-    url: "/developertools/unixtimestamp.html",
+    url: "/developertools/unix-timestamp-converter.html",
   },
 ];
 

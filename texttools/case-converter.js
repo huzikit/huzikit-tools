@@ -216,7 +216,7 @@
     {
       title: "JSON Formatter",
       cat: "Developer",
-      url: "/developertools/JSONFORMATTER.html",
+      url: "/developertools/json-formatter.html",
       tag: "dev",
     },
     {
@@ -242,7 +242,7 @@
     {
       title: "Markdown to HTML",
       cat: "Developer",
-      url: "/developertools/markdownhtml.html",
+      url: "/developertools/markdown-to-html.html",
     },
     {
       title: "CSS Minifier",
@@ -252,7 +252,7 @@
     {
       title: "Unix Timestamp Converter",
       cat: "Developer",
-      url: "/developertools/unixtimestamp.html",
+      url: "/developertools/unix-timestamp-converter.html",
     },
   ];
 

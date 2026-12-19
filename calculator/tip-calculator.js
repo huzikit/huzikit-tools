@@ -175,7 +175,7 @@ const HUZIHUB_TOOLS = [
     category: "Developer",
     description: "Format, validate, and beautify raw JSON data.",
     keywords: ["json", "format", "beautify", "developer"],
-    url: "/developertools/JSONFORMATTER.html",
+    url: "/developertools/json-formatter.html",
   },
   {
     name: "Base64 Encoder/Decoder",
@@ -210,7 +210,7 @@ const HUZIHUB_TOOLS = [
     category: "Developer",
     description: "Convert raw Markdown content into formatted HTML.",
     keywords: ["markdown", "html", "convert"],
-    url: "/developertools/markdownhtml.html",
+    url: "/developertools/markdown-to-html.html",
   },
   {
     name: "CSS Minifier",
@@ -224,7 +224,7 @@ const HUZIHUB_TOOLS = [
     category: "Developer",
     description: "Convert epoch timestamps into human-readable dates.",
     keywords: ["unix", "timestamp", "epoch", "time", "date"],
-    url: "/developertools/unixtimestamp.html",
+    url: "/developertools/unix-timestamp-converter.html",
   },
 ];
 

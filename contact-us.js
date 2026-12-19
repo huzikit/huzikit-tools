@@ -136,7 +136,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "JSON Formatter",
       category: "Developer",
-      url: "https://www.huzikit.com/developertools/JSONFORMATTER.html",
+      url: "https://www.huzikit.com/developertools/json-formatter.html",
     },
     {
       name: "Base64 Encoder/Decoder",
@@ -161,7 +161,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Markdown to HTML",
       category: "Developer",
-      url: "https://www.huzikit.com/developertools/markdownhtml.html",
+      url: "https://www.huzikit.com/developertools/markdown-to-html.html",
     },
     {
       name: "CSS Minifier",
@@ -171,7 +171,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Unix Timestamp",
       category: "Developer",
-      url: "https://www.huzikit.com/developertools/unixtimestamp.html",
+      url: "https://www.huzikit.com/developertools/unix-timestamp-converter.html",
     },
   ];
 

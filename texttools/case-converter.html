@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Free Online Case Converter – Change Text Case | HuziKit</title>
+    <title>Online Case Converter – UPPER, lower, Title & camelCase | HuziKit</title>
     <meta
       name="description"
-      content="Convert text to uppercase, lowercase, title case, sentence case, and more with HuziKit’s free Case Converter. Quickly format text for documents, websites, emails, and everyday writing."
+      content="Convert text between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, and snake_case instantly. Private, fast, and free with one-click copy."
     />
     <link rel="canonical" href="https://www.huzikit.com/texttools/case-converter.html" />
     <meta name="robots" content="index, follow" />
@@ -51,122 +51,128 @@
     <link rel="icon" type="image/png" sizes="48x48" href="https://www.huzikit.com/images/logo.png">
 
     <!-- JSON-LD: WebApplication -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Case Converter",
-        "url": "https://www.huzikit.com/texttools/case-converter",
-        "applicationCategory": "Utility",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires JavaScript",
-        "description": "Free online tool to convert text between uppercase, lowercase, title case, sentence case, capitalized case and alternating case.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.huzikit.com/texttools/case-converter.html#webapp",
+      "name": "HuziKit Case Converter",
+      "url": "https://www.huzikit.com/texttools/case-converter.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "description": "Free online case converter to transform text between UPPERCASE, lowercase, Title Case, Sentence case, Capitalized Case, and aLtErNaTiNg cAsE instantly in your browser.",
+      "featureList": [
+        "UPPERCASE converter",
+        "lowercase converter",
+        "Title Case converter",
+        "Sentence case converter",
+        "Capitalized Case converter",
+        "Alternating case converter",
+        "Real-time word and character count",
+        "100% client-side local processing"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HuziKit",
+        "url": "https://www.huzikit.com/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "HuziKit",
+        "url": "https://www.huzikit.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.huzikit.com/texttools/case-converter.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.huzikit.com/"
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "ratingCount": "1240"
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Text Tools",
+          "item": "https://www.huzikit.com/toolpage.html"
         },
-        "publisher": {
-          "@type": "Organization",
-          "name": "HuziKit"
-        },
-        "author": {
-          "@type": "Organization",
-          "name": "HuziKit"
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Case Converter",
+          "item": "https://www.huzikit.com/texttools/case-converter.html"
         }
-      }
-    </script>
-
-    <!-- JSON-LD: BreadcrumbList -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.huzikit.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Text Tools",
-            "item": "https://www.huzikit.com/toolpage"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Case Converter",
-            "item": "https://www.huzikit.com/texttools/case-converter"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.huzikit.com/texttools/case-converter.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the HuziKit Case Converter free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Case Converter is completely free, with no sign-up and no usage limits."
           }
-        ]
-      }
-    </script>
-
-    <!-- JSON-LD: FAQPage -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is the HuziKit Case Converter free to use?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The Case Converter is completely free, with no sign-up and no usage limits."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does my text get uploaded to a server?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. All conversion happens locally in your browser, so your text never leaves your device."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What case styles can I convert to?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can convert text to uppercase, lowercase, title case, sentence case, capitalized case and alternating case."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I convert large blocks of text?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The tool handles long documents and updates word and character counts in real time."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the tool work on mobile devices?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The Case Converter is fully responsive and works on phones, tablets and desktops."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I undo a conversion?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Use the Clear button to reset the input, or simply retype and reapply a different case style at any time."
-            }
+        },
+        {
+          "@type": "Question",
+          "name": "Does my text get uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All conversion happens locally in your browser, so your text never leaves your device."
           }
-        ]
-      }
-    </script>
+        },
+        {
+          "@type": "Question",
+          "name": "What case styles can I convert to?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can convert text to uppercase, lowercase, title case, sentence case, capitalized case and alternating case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert large blocks of text?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The tool handles long documents and updates word and character counts in real time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the tool work on mobile devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Case Converter is fully responsive and works on phones, tablets and desktops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I undo a conversion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Use the Clear button to reset the input, or simply retype and reapply a different case style at any time."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   </head>
   <body>
     <!-- ============ NAVBAR ============ -->
@@ -358,7 +364,7 @@
                   <p>Developer productivity tools.</p>
                 </div>
                 <div class="dropdown-grid">
-                  <a href="/developertools/JSONFORMATTER.html"
+                  <a href="/developertools/json-formatter.html"
                     >JSON Formatter</a
                   >
                   <a href="/developertools/base64encoderdecoder.html"
@@ -371,11 +377,11 @@
                     >Meta Tag Generator</a
                   >
                   <a href="/developertools/regextester.html">Regex Tester</a>
-                  <a href="/developertools/markdownhtml.html"
+                  <a href="/developertools/markdown-to-html.html"
                     >Markdown to HTML</a
                   >
                   <a href="/developertools/cssminifier.html">CSS Minifier</a>
-                  <a href="/developertools/unixtimestamp.html"
+                  <a href="/developertools/unix-timestamp-converter.html"
                     >Unix Timestamp Converter</a
                   >
                 </div>
@@ -488,7 +494,7 @@
           Developer
         </button>
         <div class="accordion-panel">
-          <a href="/developertools/JSONFORMATTER.html">JSON Formatter</a>
+          <a href="/developertools/json-formatter.html">JSON Formatter</a>
           <a href="/developertools/base64encoderdecoder.html"
             >Base64 Encoder / Decoder</a
           >
@@ -499,9 +505,9 @@
             >Meta Tag Generator</a
           >
           <a href="/developertools/regextester.html">Regex Tester</a>
-          <a href="/developertools/markdownhtml.html">Markdown to HTML</a>
+          <a href="/developertools/markdown-to-html.html">Markdown to HTML</a>
           <a href="/developertools/cssminifier.html">CSS Minifier</a>
-          <a href="/developertools/unixtimestamp.html"
+          <a href="/developertools/unix-timestamp-converter.html"
             >Unix Timestamp Converter</a
           >
         </div>
@@ -592,8 +598,8 @@
             </span>
 
             <h1>
-              Transform your text's case
-              <span class="hero-highlight">in an instant.</span>
+              Free Online Text
+              <span class="hero-highlight">Case Converter</span>
             </h1>
 
             <p class="hero-desc">
@@ -919,16 +925,15 @@
               </p>
             </details>
             <details>
-              <summary>Does the tool work on mobile devices?</summary>
+              <summary>How do I fix accidental Caps Lock text?</summary>
               <p>
-                Yes. The Case Converter is fully responsive and works on phones,
-                tablets and desktops.
+                Paste your accidental uppercase text into HuziKit's free browser-based Case Converter and click Sentence case or lowercase to restore proper capitalization instantly without retyping. Because conversion runs 100% locally in your browser with zero server uploads, your drafts, emails, and private notes remain completely secure.
               </p>
             </details>
             <details>
-              <summary>Can I undo a conversion?</summary>
+              <summary>What is the difference between Title Case and Sentence case?</summary>
               <p>
-                <p>The tool does not have a built-in undo button. However, your original text is not lost until you press Clear, so you can reapply a different case style at any time. You can also press Ctrl + Z (Cmd + Z on Mac) inside the text box to undo your last edit.</p>
+                <p>Title Case capitalizes the first letter of major words, making it ideal for headlines, book titles, and navigation labels. Sentence case capitalizes only the first word and proper nouns, creating cleaner readability for body text, buttons, and modern UI—easily formatted with HuziKit's free browser-based Case Converter.</p>
               </p>
             </details>
           </div>
@@ -1049,7 +1054,7 @@
             <ul class="footer-links">
               <li><a href="/texttools/word-counter.html">Word Counter</a></li>
               <li><a href="/texttools/case-converter.html">Case Converter</a></li>
-              <li><a href="/developertools/JSONFORMATTER.html">JSON Formatter</a></li>
+              <li><a href="/developertools/json-formatter.html">JSON Formatter</a></li>
               <li><a href="/developertools/base64encoderdecoder.html">Base64 Utility</a></li>
               <li><a href="/developertools/regextester.html">Regex Tester</a></li>
             </ul>
