@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Free Online Notepad – Write & Save Notes | HuziKit</title>
-    <meta
-      name="description"
-      content="Write, edit, and organize your notes online with HuziKit’s free Online Notepad. Quickly jot down ideas, manage text, and keep your notes handy with a simple, easy-to-use notepad."
-    />
-   <link rel="canonical" href="https://www.huzikit.com/texttools/onlinenotepad.html" />
+  <title>Online Notepad Editor – Free Auto-Save Notepad (No Login) | HuziKit</title>
+  <meta
+    name="description"
+    content="Write and edit notes instantly in this free online notepad editor. Auto-saves locally in your browser with zero login, distraction-free UI, and TXT download."
+  />
+   <link rel="canonical" href="https://www.huzikit.com/texttools/online-note-pad.html" />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="HuziKit" />
     <meta name="theme-color" content="#4F46E5" />
@@ -16,15 +16,16 @@
     <!-- Open Graph -->
     <meta
       property="og:title"
-      content="Online Notepad – Free Private Notepad Online | HuziKit"
+      content="Online Notepad Editor – Free Auto-Save Notepad (No Login) | HuziKit"
     />
     <meta
       property="og:description"
-      content="Write and save notes instantly with HuziKit free Online Notepad. Auto-saves locally in your browser and never uploads your notes."
+      content="Free browser-based online notepad editor with automatic local saving. No account required, 100% private."
     />
     <meta property="og:image" content="https://www.huzikit.com/assets/og-image.png">
-    <meta property="og:url" content="https://www.huzikit.com/texttools/onlinenotepad.html" />
+    <meta property="og:url" content="https://www.huzikit.com/texttools/online-note-pad.html" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HuziKit" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -51,162 +52,110 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="/texttools/onlinenotepad.css">
+    <link rel="stylesheet" href="/texttools/online-note-pad.css">
     <link rel="stylesheet" href="/style.css">
     <link rel="icon" type="image/png" sizes="48x48" href="https://www.huzikit.com/images/logo.png">
     <link rel="icon" type="image/png" sizes="48x48" href="https://www.huzikit.com/images/logo.png">
 
     <!-- JSON-LD: WebApplication -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Online Notepad",
-        "url": "https://www.huzikit.com/texttools/onlinenotepad",
-        "applicationCategory": "Utility",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires JavaScript",
-        "description": "Free online notepad that saves notes locally in your browser, with word count, find in note, import/export and fullscreen distraction-free writing.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "2130"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.huzikit.com/texttools/onlinenotepad.html#webapp",
+      "name": "HuziKit Online Notepad Editor",
+      "url": "https://www.huzikit.com/texttools/onlinenotepad.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "description": "Free online notepad editor with automatic local browser saving. Write, edit, and download plain text notes without creating an account.",
+      "featureList": [
+        "Distraction-free online notepad editor",
+        "Automatic local storage saving in browser",
+        "No sign-up or login required",
+        "Instant TXT file download",
+        "100% client-side privacy"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HuziKit",
+        "url": "https://www.huzikit.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.huzikit.com/texttools/onlinenotepad.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.huzikit.com/"
         },
-        "publisher": {
-          "@type": "Organization",
-          "name": "HuziKit",
-          "logo": "https://www.huzikit.com/assets/og-image.png"
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Text Tools",
+          "item": "https://www.huzikit.com/toolpage.html"
         },
-        "author": { "@type": "Organization", "name": "Huzikit" }
-      }
-    </script>
-
-    <!-- JSON-LD: BreadcrumbList -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.huzikit.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Text Tools",
-            "item": "https://www.huzikit.com/toolpage"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Online Notepad",
-            "item": "https://www.huzikit.com/texttools/onlinenotepad"
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Online Notepad",
+          "item": "https://www.huzikit.com/texttools/onlinenotepad.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.huzikit.com/texttools/onlinenotepad.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this online notepad auto-save my notes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Your notes are saved automatically in your web browser's local storage so they stay available when you refresh or reopen the page on the same device."
           }
-        ]
-      }
-    </script>
-
-    <!-- JSON-LD: FAQPage -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is an online notepad?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "An online notepad is a simple text editor that runs in your browser, letting you write and keep notes without installing any software."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the Huzikit Online Notepad free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. It is completely free to use with no sign-up and no limits on how much you write."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are my notes saved online?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Your notes are saved locally in your browser and are not sent to Huzikit servers by this tool."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does HuziKit store my notes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Note content stays in your browser's local storage on your own device and is never transmitted anywhere."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I use the notepad without an account?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. There is no sign-up or account required — just open the page and start writing."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I download my notes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. You can download your note as a .txt file at any time using the Download button."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I import a TXT file?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Use the Import button to load a .txt file from your device directly into the editor. The file is processed locally and never uploaded."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the online notepad work on mobile?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The notepad is fully responsive and works on phones, tablets and desktops."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I use it for study notes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Many students use it for quick study notes, lecture notes, and drafts thanks to auto-save and instant word counts."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is this online notepad private?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your notes are saved locally in your browser and are not sent to HuziKit servers by this tool, so only you have access to them on your device."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does local browser storage work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The notepad uses your browser's localStorage to keep a copy of your note on your device, so it's still there the next time you open the page in the same browser."
-            }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an account or login to use this notepad online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. HuziKit Online Notepad works instantly with zero registration, sign-up, or subscription."
           }
-        ]
-      }
-    </script>
+        },
+        {
+          "@type": "Question",
+          "name": "Are my notes private or uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your notes are completely private. Everything is stored locally on your own device and is never uploaded to any external server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will clearing my browser data delete my saved notes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Because notes are stored in browser local storage for privacy, clearing site data or browser cache will remove them. Download important notes as a .txt file for backup."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   </head>
   <body>
     <!-- ============ NAVBAR ============ -->
@@ -262,7 +211,7 @@
                     >Password Generator</a
                   >
                   <a href="/texttools/text-reverser.html">Text Reverser</a>
-                  <a href="/texttools/onlinenotepad.html" class="active"
+                  <a href="/texttools/online-note-pad.html" class="active"
                     >Online Notepad</a
                   >
                 </div>
@@ -400,7 +349,7 @@
                   <a href="/developertools/json-formatter.html"
                     >JSON Formatter</a
                   >
-                  <a href="/developertools/base64encoderdecoder.html"
+                  <a href="/developertools/base64-encoder-decoder.html"
                     >Base64 Encoder / Decoder</a
                   >
                   <a href="/developertools/urlencoderdecoder.html"
@@ -493,7 +442,7 @@
           >
           <a href="/texttools/passwordgenerator.html">Password Generator</a>
           <a href="/texttools/text-reverser.html">Text Reverser</a>
-          <a href="/texttools/onlinenotepad.html">Online Notepad</a>
+          <a href="/texttools/online-note-pad.html">Online Notepad</a>
         </div>
         <button class="accordion-trigger" aria-expanded="false">
           calculator
@@ -528,7 +477,7 @@
         </button>
         <div class="accordion-panel">
           <a href="/developertools/json-formatter.html">JSON Formatter</a>
-          <a href="/developertools/base64encoderdecoder.html"
+          <a href="/developertools/base64-encoder-decoder.html"
             >Base64 Encoder / Decoder</a
           >
           <a href="/developertools/urlencoderdecoder.html"
@@ -629,8 +578,8 @@
             </span>
 
             <h1>
-              A clean notepad
-              <span class="hero-highlight">that just works.</span>
+              Free Online Notepad
+              <span class="hero-highlight">Editor (Auto-Save, No Login)</span>
             </h1>
 
             <p class="hero-desc">
@@ -1537,7 +1486,7 @@
               <li><a href="/texttools/word-counter.html">Word Counter</a></li>
               <li><a href="/texttools/case-converter.html">Case Converter</a></li>
               <li><a href="/developertools/json-formatter.html">JSON Formatter</a></li>
-              <li><a href="/developertools/base64encoderdecoder.html">Base64 Utility</a></li>
+              <li><a href="/developertools/base64-encoder-decoder.html">Base64 Utility</a></li>
               <li><a href="/developertools/regextester.html">Regex Tester</a></li>
             </ul>
           </div>
@@ -1611,6 +1560,6 @@
     </div>
 
     <!-- JavaScript File -->
-    <script src="/texttools/onlinenotepad.js"></script>
+    <script src="/texttools/online-note-pad.js"></script>
   </body>
 </html>

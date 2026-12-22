@@ -75,7 +75,7 @@
       name: "Online Notepad",
       category: "Text Tools",
       description: "A fast, private browser-based notepad with auto-save.",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       keywords: ["notepad", "notes", "write", "pad"],
     },
     {
@@ -182,7 +182,7 @@
       name: "Base64 Utility",
       category: "Developer",
       description: "Encode and decode Base64 strings securely in your browser.",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       keywords: ["base64", "encode", "decode", "developer"],
     },
     {

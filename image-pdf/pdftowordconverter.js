@@ -122,7 +122,7 @@
     {
       name: "Online Notepad",
       category: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       description:
         "Simple web scratchpad with instant auto-save in your local browser storage.",
       keywords: [
@@ -351,7 +351,7 @@
     {
       name: "Base64 Encoder/Decoder",
       category: "Developer",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       description:
         "Encode text and binary to Base64 strings, or decode Base64 back to plaintext.",
       keywords: [

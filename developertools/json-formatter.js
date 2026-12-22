@@ -78,7 +78,7 @@
     {
       name: "Online Notepad",
       category: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       keywords: "notes scratchpad autosave write editor text",
     },
 
@@ -180,7 +180,7 @@
     {
       name: "Base64 Encoder/Decoder",
       category: "Developer",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       keywords: "base64 encode decode binary string",
     },
     {

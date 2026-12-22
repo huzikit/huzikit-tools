@@ -296,7 +296,7 @@ const toolsIndex = [
     category: "Text Tools",
     description: "Save notes securely right in your browser storage.",
     keywords: ["online notepad", "notepad", "notes"],
-    url: "/texttools/onlinenotepad.html",
+    url: "/texttools/online-note-pad.html",
   },
 
   {
@@ -417,7 +417,7 @@ const toolsIndex = [
     category: "Developer",
     description: "Encode and decode Base64 strings securely.",
     keywords: ["base64", "encoder", "decoder"],
-    url: "/developertools/base64encoderdecoder.html",
+    url: "/developertools/base64-encoder-decoder.html",
   },
   {
     name: "URL Encoder/Decoder",

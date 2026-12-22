@@ -1701,7 +1701,7 @@
     {
       name: "Online Notepad",
       cat: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       keys: "notes scratchpad memo text editor autosave write",
     },
 
@@ -1803,7 +1803,7 @@
     {
       name: "Base64 Encoder / Decoder",
       cat: "Developer Tools",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       keys: "base64 encode decode binary string ascii data uri",
     },
     {

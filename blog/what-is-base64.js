@@ -48,7 +48,7 @@
     {
       name: "Online Notepad",
       category: "Text Tools",
-      url: "https://www.huzikit.com/texttools/onlinenotepad.html",
+      url: "https://www.huzikit.com/texttools/online-note-pad.html",
     },
 
     /* Calculators */
@@ -134,7 +134,7 @@
     {
       name: "Base64 Encoder/Decoder",
       category: "Developer",
-      url: "https://www.huzikit.com/developertools/base64encoderdecoder.html",
+      url: "https://www.huzikit.com/developertools/base64-encoder-decoder.html",
     },
     {
       name: "URL Encoder/Decoder",

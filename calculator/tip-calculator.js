@@ -59,7 +59,7 @@ const HUZIHUB_TOOLS = [
     category: "Text Tools",
     description: "A simple, clean online text editor with auto-save.",
     keywords: ["notes", "pad", "editor", "memo"],
-    url: "/texttools/onlinenotepad.html",
+    url: "/texttools/online-note-pad.html",
   },
 
   {
@@ -182,7 +182,7 @@ const HUZIHUB_TOOLS = [
     category: "Developer",
     description: "Encode and decode strings or binary to Base64 format.",
     keywords: ["base64", "encode", "decode", "binary"],
-    url: "/developertools/base64encoderdecoder.html",
+    url: "/developertools/base64-encoder-decoder.html",
   },
   {
     name: "URL Encoder/Decoder",

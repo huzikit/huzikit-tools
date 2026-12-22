@@ -19,7 +19,7 @@ HuziKit (`https://www.huzikit.com/`) provides browser-based utilities for text p
 - [Lorem Ipsum Generator](https://www.huzikit.com/texttools/lorem-ipsum-genrator.html): Generate placeholder text for layouts and drafts.
 - [Password Generator](https://www.huzikit.com/texttools/passwordgenerator.html): Generate strong passwords.
 - [Text Reverser](https://www.huzikit.com/texttools/text-reverser.html): Reverse characters, words, sentences, or lines of text.
-- [Online Notepad](https://www.huzikit.com/texttools/onlinenotepad.html): Quick browser notepad for drafting text.
+- [Online Notepad](https://www.huzikit.com/texttools/online-note-pad.html): Quick browser notepad for drafting text.
 
 ## Calculators
 - [Age Calculator](https://www.huzikit.com/calculator/agecalculator.html): Calculate age from birth date.
@@ -41,7 +41,7 @@ HuziKit (`https://www.huzikit.com/`) provides browser-based utilities for text p
 
 ## Developer Tools
 - [JSON Formatter](https://www.huzikit.com/developertools/json-formatter.html): Format, validate, and inspect JSON data.
-- [Base64 Encoder/Decoder](https://www.huzikit.com/developertools/base64encoderdecoder.html): Encode and decode Base64 strings.
+- [Base64 Encoder/Decoder](https://www.huzikit.com/developertools/base64-encoder-decoder.html): Encode and decode Base64 strings.
 - [URL Encoder/Decoder](https://www.huzikit.com/developertools/urlencoderdecoder.html): Encode and decode URL-safe strings.
 - [Meta Tag Generator](https://www.huzikit.com/developertools/meta-tag-generator.html): Generate HTML meta tags.
 - [Regex Tester](https://www.huzikit.com/developertools/regextester.html): Test regular expressions against sample text.

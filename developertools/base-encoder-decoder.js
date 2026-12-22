@@ -57,7 +57,7 @@
     {
       name: "Online Notepad",
       category: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       keywords: "scratchpad notes memo browser local write",
     },
 
@@ -159,7 +159,7 @@
     {
       name: "Base64 Encoder / Decoder",
       category: "Developer Tools",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       keywords: "base64 encode decode binary utf8 text file image",
     },
     {
@@ -207,6 +207,66 @@
   /**
    * Converts a Uint8Array of bytes into standard or URL-safe Base64 string
    */
+  // =========================================================================
+  // 9. MOBILE HAMBURGER, DRAWER & ACCORDION HANDLERS
+  // =========================================================================
+  function initMobileNav() {
+    const hamburger =
+      els.hamburgerBtn || document.querySelector(".hamburger-btn");
+    const drawer = els.mobileDrawer || document.querySelector(".mobile-drawer");
+    const overlay =
+      els.mobileDrawerOverlay ||
+      document.querySelector(".mobile-drawer-overlay");
+    const closeBtn = drawer?.querySelector(
+      ".mobile-drawer-close, .close-drawer-btn, [data-close-drawer]",
+    );
+
+    if (!hamburger || !drawer) return;
+
+    const setDrawerState = (open) => {
+      drawer.classList.toggle("active", open);
+      overlay?.classList.toggle("active", open);
+      hamburger.classList.toggle("is-active", open);
+      hamburger.setAttribute("aria-expanded", String(open));
+      document.body.style.overflow = open ? "hidden" : "";
+    };
+
+    hamburger.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isOpen = drawer.classList.contains("active");
+      setDrawerState(!isOpen);
+    });
+
+    overlay?.addEventListener("click", () => setDrawerState(false));
+    closeBtn?.addEventListener("click", () => setDrawerState(false));
+
+    // Close drawer on Escape key
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && drawer.classList.contains("active")) {
+        setDrawerState(false);
+      }
+    });
+
+    // Close drawer when clicking any link inside it
+    drawer.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => setDrawerState(false));
+    });
+
+    // Mobile accordions (Text Tools, Calculators, Image & PDF, Developer)
+    drawer.querySelectorAll(".mobile-accordion-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const expanded = btn.getAttribute("aria-expanded") === "true";
+        btn.setAttribute("aria-expanded", String(!expanded));
+        btn.nextElementSibling?.classList.toggle("open", !expanded);
+      });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initMobileNav);
+  } else {
+    initMobileNav();
+  }
   function bytesToBase64(
     bytes,
     isUrlSafe = false,

@@ -76,7 +76,7 @@
       name: "Online Notepad",
       category: "text",
       categoryLabel: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       description:
         "Minimal, distraction-free browser scratchpad that stores drafts locally.",
       keywords: "notes scratchpad memo draft writing editor",
@@ -226,7 +226,7 @@
       name: "Base64 Encoder/Decoder",
       category: "dev",
       categoryLabel: "Developer",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       description:
         "Encode plain text and binary bytes to Base64 or decode back to ASCII.",
       keywords: "base64 encode decode binary string token",

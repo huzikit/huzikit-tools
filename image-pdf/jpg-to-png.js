@@ -64,7 +64,7 @@
     {
       name: "Online Notepad",
       category: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       keywords: "online notepad notes scratchpad quick memo text editor draft",
     },
 
@@ -178,7 +178,7 @@
     {
       name: "Base64 Encoder / Decoder",
       category: "Developer Tools",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       keywords: "base64 encoder decoder binary string ascii convert data",
     },
     {

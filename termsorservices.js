@@ -81,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Online Notepad",
       category: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       keywords: ["scratchpad", "notes", "browser editor", "memo", "paste"],
     },
 
@@ -211,7 +211,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Base64 Encoder/Decoder",
       category: "Developer",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       keywords: ["base64 encode", "base64 decode", "binary to text", "payload"],
     },
     {

@@ -152,7 +152,7 @@
       name: "Online Notepad",
       category: "text",
       categoryLabel: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       description:
         "Write, edit and organize quick notes directly in your browser.",
       keywords: [
@@ -492,7 +492,7 @@
       name: "Base64 Encoder/Decoder",
       category: "dev",
       categoryLabel: "Developer",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       description:
         "Encode and decode Base64 strings, files, and binary representations securely.",
       keywords: [

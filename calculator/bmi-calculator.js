@@ -60,7 +60,7 @@
       name: "Online Notepad",
       category: "Text Tools",
       description: "Store notes locally in your browser with auto-save.",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       keywords: "notepad notes scratchpad",
     },
 
@@ -176,7 +176,7 @@
       name: "Base64 Utility",
       category: "Developer",
       description: "Encode and decode Base64 data strings.",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       keywords: "base64 encode decode",
     },
     {

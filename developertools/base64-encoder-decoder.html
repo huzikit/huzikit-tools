@@ -5,33 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- SEO Primary & Meta Tags -->
-    <title>Free Base64 Encoder & Decoder Online | HuziKit</title>
-    <meta
-      name="description"
-      content="Encode and decode Base64 online with HuziKit’s free tool. Convert text to Base64 and decode Base64 strings quickly and easily for everyday development tasks."
-    />
+<title>Base64 Encode &amp; Decode Online – UTF-8 Safe | HuziKit</title>
+<meta
+  name="description"
+  content="Encode text to Base64 or decode Base64 strings back to readable UTF-8 text instantly. Fast, free, and 100% private client-side converter in your browser."
+/>
     <link
       rel="canonical"
-      href="https://www.huzikit.com/developertools/base64encoderdecoder.html"
+      href="https://www.huzikit.com/developertools/base64-encoder-decoder.html"
     />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://www.huzikit.com/developertools/base64encoderdecoder.html"
+      content="https://www.huzikit.com/developertools/base64-encoder-decoder.html"
     />
     <meta property="og:image" content="https://www.huzikit.com/assets/og-image.png">
     <meta name="twitter:image" content="https://www.huzikit.com/assets/og-image.png"> 
     <meta name="robots" content="index, follow">
     <meta
       property="og:title"
-      content="Free Base64 Encoder & Decoder Online — Text, Files & Images | Huzikit"
+      content="Base64 Encode &amp; Decode Online – UTF-8 Safe | HuziKit"
     />
     <meta name="twitter:site" content="@huzikitoffical">
     <meta
       property="og:description"
-      content="Encode and decode text, binary files, and image data with full UTF-8 Unicode, URL-safe Base64, and Data URI support directly in your browser."
+      content="Free online Base64 encoder and decoder with UTF-8 support. Zero server uploads — runs locally in your browser."
     />
     <meta property="og:site_name" content="Huzikit" />
 
@@ -61,97 +61,107 @@
       sizes="48x48"
       href="https://www.huzikit.com/images/logo.png"
     />
-    <link rel="stylesheet" href="/developertools/base64encoderdecoder.css" />
+    <link rel="stylesheet" href="/developertools/base64-encoder-decoder.css" />
 
     <!-- Structured Data: WebApplication, BreadcrumbList, FAQPage -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "WebApplication",
-            "name": "Huzikit Base64 Encoder & Decoder",
-            "url": "https://www.huzikit.com/developertools/base64encoderdecoder.html",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "All",
-            "description": "Professional browser-based Base64 utility supporting UTF-8 text, binary files, images, Data URIs, URL-safe Base64, and HEX conversion.",
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "USD"
-            }
-          },
-          {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://www.huzikit.com/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Developer Tools",
-                "item": "https://www.huzikit.com/toolpage.html"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Base64 Encoder / Decoder",
-                "item": "https://www.huzikit.com/developertools/base64encoderdecoder.html"
-              }
-            ]
-          },
-          {
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is Base64?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Base64 is a binary-to-text encoding scheme that represents binary data in an ASCII string format using an alphabet of 64 characters (A-Z, a-z, 0-9, +, and /). It is designed to safely transmit binary data through systems designed only for text."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Is Base64 encryption?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "No. Base64 is an encoding method, not encryption. It does not hide data, require a key, or provide confidentiality. Anyone can decode Base64 in milliseconds without credentials."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Does Base64 reduce or compress file size?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "No. Base64 actually increases data size by approximately 33%. Every 3 bytes of binary data (24 bits) are converted into 4 ASCII characters (32 bits), creating noticeable overhead."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What is URL-safe Base64?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "URL-safe Base64 replaces the standard characters '+' and '/' with '-' (dash) and '_' (underscore), so the encoded string can be placed inside URL query parameters, paths, or web tokens (like JWTs) without percent-encoding."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Are my files and text sent to a server?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "No. Huzikit processes 100% of your text, files, and image data locally in your browser using modern JavaScript FileReader and TypedArray APIs. No data ever leaves your device."
-                }
-              }
-            ]
-          }
-        ]
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.huzikit.com/developertools/base64encoderdecoder.html#webapp",
+      "name": "HuziKit Base64 Encoder & Decoder",
+      "url": "https://www.huzikit.com/developertools/base64encoderdecoder.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "description": "Free online Base64 encoder and decoder to convert text to Base64 or decode Base64 strings safely with full UTF-8 support — 100% client-side in your browser.",
+      "featureList": [
+        "Instant Base64 encoding and decoding",
+        "Full UTF-8 Unicode character support",
+        "One-click copy output",
+        "No data sent to external servers",
+        "100% free with no sign-up"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HuziKit",
+        "url": "https://www.huzikit.com/"
       }
-    </script>
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.huzikit.com/developertools/base64encoderdecoder.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.huzikit.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Developer Tools",
+          "item": "https://www.huzikit.com/toolpage.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Base64 Encoder & Decoder",
+          "item": "https://www.huzikit.com/developertools/base64encoderdecoder.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.huzikit.com/developertools/base64encoderdecoder.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Base64 encoding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Base64 is a binary-to-text encoding scheme that converts data into a safe set of 64 ASCII characters (A-Z, a-z, 0-9, +, and /) so it can be reliably transferred across text-based systems like JSON, HTML, and email."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Base64 encryption or security?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Base64 is only an encoding format and can be easily decoded by anyone. Do not use Base64 to protect passwords or sensitive secrets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do Base64 strings often end with '=' or '=='?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The '=' character is used for padding so that the encoded Base64 output length is always a multiple of 4 characters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data uploaded to any server when decoding Base64?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All encoding and decoding runs 100% locally in your browser memory, keeping your strings and tokens completely private."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   </head>
   <body>
     <!-- =========================================================================
@@ -215,7 +225,7 @@
                 <a href="/texttools/text-reverser.html" class="dropdown-item"
                   >Text Reverser</a
                 >
-                <a href="/texttools/onlinenotepad.html" class="dropdown-item"
+                <a href="/texttools/online-note-pad.html" class="dropdown-item"
                   >Online Notepad</a
                 >
               </div>
@@ -342,7 +352,7 @@
                   >JSON Formatter</a
                 >
                 <a
-                  href="/developertools/base64encoderdecoder.html"
+                  href="/developertools/base64-encoder-decoder.html"
                   class="dropdown-item active"
                   >Base64 Encoder / Decoder
                   <span class="dropdown-item-badge">Active</span></a
@@ -486,7 +496,7 @@
             >
             <a href="/texttools/passwordgenerator.html">Password Generator</a>
             <a href="/texttools/text-reverser.html">Text Reverser</a>
-            <a href="/texttools/onlinenotepad.html">Online Notepad</a>
+            <a href="/texttools/online-note-pad.html">Online Notepad</a>
           </div>
         </div>
 
@@ -564,7 +574,7 @@
           </button>
           <div class="mobile-accordion-list open">
             <a href="/developertools/json-formatter.html">JSON Formatter</a>
-            <a href="/developertools/base64encoderdecoder.html" class="active"
+            <a href="/developertools/base64-encoder-decoder.html" class="active"
               >Base64 Encoder / Decoder</a
             >
             <a href="/developertools/urlencoderdecoder.html"
@@ -2092,7 +2102,7 @@
                 <a href="/developertools/json-formatter.html">JSON Formatter</a>
               </li>
               <li>
-                <a href="/developertools/base64encoderdecoder.html"
+                <a href="/developertools/base64-encoder-decoder.html"
                   >Base64 Utility</a
                 >
               </li>

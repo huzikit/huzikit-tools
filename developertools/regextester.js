@@ -26,7 +26,7 @@
     },
     {
       title: "Base64 Utility",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
       category: "Developer",
       keywords: "base64 encode decode binary string",
     },
@@ -106,7 +106,7 @@
     },
     {
       title: "Online Notepad",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
       category: "Text Tools",
       keywords: "notes scratchpad write editor notepad",
     },

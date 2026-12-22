@@ -141,7 +141,7 @@
     {
       title: "Online Notepad",
       cat: "Text Tools",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
     },
     {
       title: "Age Calculator",
@@ -221,7 +221,7 @@
     {
       title: "Base64 Encoder / Decoder",
       cat: "Developer",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
     },
     {
       title: "URL Encoder / Decoder",

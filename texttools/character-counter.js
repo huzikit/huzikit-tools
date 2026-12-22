@@ -53,7 +53,7 @@
       name: "Online Notepad",
       category: "Text Tools",
       description: "A fast, secure, browser-based scratchpad for notes.",
-      url: "/texttools/onlinenotepad.html",
+      url: "/texttools/online-note-pad.html",
     },
 
     {
@@ -152,7 +152,7 @@
       name: "Base64 Utility",
       category: "Developer",
       description: "Encode and decode Base64 strings instantly.",
-      url: "/developertools/base64encoderdecoder.html",
+      url: "/developertools/base64-encoder-decoder.html",
     },
     {
       name: "URL Encoder",
