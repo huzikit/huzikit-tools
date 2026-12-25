@@ -2,2228 +2,2341 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#4F46E5" />
 
-    <!-- SEO Primary & Meta Tags -->
-<title>Base64 Encode &amp; Decode Online – UTF-8 Safe | HuziKit</title>
-<meta
-  name="description"
-  content="Encode text to Base64 or decode Base64 strings back to readable UTF-8 text instantly. Fast, free, and 100% private client-side converter in your browser."
-/>
+    <title>
+      Base64 Encoder &amp; Decoder - Free Online UTF-8 Tool | HuziKit
+    </title>
+    <meta
+      name="description"
+      content="Encode and decode Base64 instantly with our free, UTF-8-safe online tool. Convert text, images, and files to Base64 or Data URI — all in your browser."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="HuziKit" />
     <link
       rel="canonical"
       href="https://www.huzikit.com/developertools/base64-encoder-decoder.html"
     />
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Base64 Encoder &amp; Decoder - Free Online UTF-8 Tool | HuziKit"
+    />
+    <meta
+      property="og:description"
+      content="Encode and decode Base64 instantly with our free, UTF-8-safe online tool. Convert text, images, and files to Base64 or Data URI — all in your browser."
+    />
     <meta
       property="og:url"
       content="https://www.huzikit.com/developertools/base64-encoder-decoder.html"
     />
-    <meta property="og:image" content="https://www.huzikit.com/assets/og-image.png">
-    <meta name="twitter:image" content="https://www.huzikit.com/assets/og-image.png"> 
-    <meta name="robots" content="index, follow">
-    <meta
-      property="og:title"
-      content="Base64 Encode &amp; Decode Online – UTF-8 Safe | HuziKit"
-    />
-    <meta name="twitter:site" content="@huzikitoffical">
-    <meta
-      property="og:description"
-      content="Free online Base64 encoder and decoder with UTF-8 support. Zero server uploads — runs locally in your browser."
-    />
-    <meta property="og:site_name" content="Huzikit" />
+    <meta property="og:site_name" content="HuziKit" />
+    <meta property="og:locale" content="en_US" />
 
-    <!-- Twitter / X -->
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Free Base64 Encoder & Decoder Online — Text, Files & Images | Huzikit"
+      content="Base64 Encoder &amp; Decoder - Free Online UTF-8 Tool | HuziKit"
     />
     <meta
       name="twitter:description"
-      content="Free browser-based Base64 utility for developers and technical users. Supports UTF-8, binary files, images, Data URIs, and URL-safe Base64."
+      content="Encode and decode Base64 instantly with our free, UTF-8-safe online tool. Convert text, images, and files to Base64 or Data URI — all in your browser."
     />
 
-    <!-- Google Fonts: Lexend & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
 
-    <!-- External Stylesheet -->
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="48x48"
-      href="https://www.huzikit.com/images/logo.png"
-    />
     <link rel="stylesheet" href="/developertools/base64-encoder-decoder.css" />
 
-    <!-- Structured Data: WebApplication, BreadcrumbList, FAQPage -->
-   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "@id": "https://www.huzikit.com/developertools/base64encoderdecoder.html#webapp",
-      "name": "HuziKit Base64 Encoder & Decoder",
-      "url": "https://www.huzikit.com/developertools/base64encoderdecoder.html",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "All",
-      "browserRequirements": "Requires JavaScript. Requires HTML5.",
-      "inLanguage": "en",
-      "isAccessibleForFree": true,
-      "description": "Free online Base64 encoder and decoder to convert text to Base64 or decode Base64 strings safely with full UTF-8 support — 100% client-side in your browser.",
-      "featureList": [
-        "Instant Base64 encoding and decoding",
-        "Full UTF-8 Unicode character support",
-        "One-click copy output",
-        "No data sent to external servers",
-        "100% free with no sign-up"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "HuziKit",
-        "url": "https://www.huzikit.com/"
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Base64 Encoder & Decoder",
+            "url": "https://www.huzikit.com/developertools/base64-encoder-decoder.html",
+            "description": "Free online Base64 encoder and decoder that converts text, files, and images to and from Base64 or Data URI entirely in your browser with full UTF-8 safety.",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript and a modern web browser.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "isAccessibleForFree": true,
+            "featureList": [
+              "Encode text to Base64 and decode Base64 to text",
+              "Full UTF-8 and emoji safe encoding using TextEncoder",
+              "URL-safe Base64 (Base64url) conversion",
+              "Optional padding removal and MIME line wrapping",
+              "File and image to Base64 Data URI conversion",
+              "Data URI to downloadable file decoding",
+              "100% client-side processing with no uploads"
+            ],
+            "publisher": {
+              "@type": "Organization",
+              "name": "HuziKit",
+              "url": "https://www.huzikit.com"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.huzikit.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Developer Tools",
+                "item": "https://www.huzikit.com/developertools/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Base64 Encoder / Decoder",
+                "item": "https://www.huzikit.com/developertools/base64-encoder-decoder.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Base64 encoding?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Base64 encoding is a method of converting binary data into a text-safe string using only 64 printable ASCII characters: A–Z, a–z, 0–9, plus the symbols + and /. It works by reading the original data three bytes at a time and rewriting those 24 bits as four 6-bit values, each mapped to one character in the Base64 alphabet. The result can be safely stored in JSON, embedded in URLs, sent through email, or pasted into any system that only tolerates plain text."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Base64 encryption, and does it keep my data secure?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Base64 is an encoding scheme, not encryption. Anyone can reverse it instantly without a key, because no secret is involved. Its only purpose is to make binary or Unicode data survive transport through text-only channels. If you need confidentiality, use real cryptography such as AES or TLS. On top of that, this HuziKit tool runs fully inside your browser, so nothing you type is ever transmitted to a server."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why does Base64 make my text longer?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Each group of three original bytes becomes four Base64 characters, so the encoded output is roughly 33% larger, not counting any padding. For example, a 3,000-byte file typically produces about 4,000 characters. That overhead is the trade-off for representing arbitrary binary data using only safe printable text. Our live stats strip shows the exact overhead for whatever you paste in."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between standard Base64 and URL-safe Base64?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Standard Base64 uses the characters + and /, which have special meanings in URLs, query strings, and filenames. URL-safe Base64 (also called Base64url) replaces + with - and / with _, and often removes the trailing = padding. This variant is required by JSON Web Tokens (JWT), many API signatures, and any context where a slash or plus would break parsing. Toggle the URL-Safe option in the tool to switch between them."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I encode emojis or non-English text with Base64?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, and this tool handles them correctly. A naive approach using btoa() throws an error on any character outside Latin-1, so emojis, Chinese, Arabic, and accented letters all break. HuziKit instead converts your text to UTF-8 bytes with TextEncoder before encoding, so every Unicode character — including multi-byte emojis such as 😀 — is preserved exactly and decodes back to the original text."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is this Base64 tool really free and private?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes to both. The encoder and decoder are completely free with no sign-up, limits, or watermarks. All conversion happens locally in your browser using JavaScript; your text, files, and images are never uploaded, logged, or stored on any server. You can even disconnect from the internet after the page loads and continue converting."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I decode a Base64 Data URI back into an image?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open the File tab and use the reverse panel. Paste the full Data URI, such as data:image/png;base64,iVBORw0..., or paste the raw Base64 and pick the matching MIME type. The tool instantly shows a live preview and enables a real download button, so you get the original image file back without any server round trip."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why does my Base64 string end with one or two equals signs?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The = characters are padding. Base64 processes three bytes at a time, and if the input length is not a multiple of three, the final group is padded with = so the output length stays a multiple of four. One = means two leftover bytes, two = means one leftover byte. Padding is optional in many systems and can be stripped, which is exactly what the Remove Padding option does."
+                }
+              }
+            ]
+          }
+        ]
       }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.huzikit.com/developertools/base64encoderdecoder.html#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.huzikit.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Developer Tools",
-          "item": "https://www.huzikit.com/toolpage.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Base64 Encoder & Decoder",
-          "item": "https://www.huzikit.com/developertools/base64encoderdecoder.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.huzikit.com/developertools/base64encoderdecoder.html#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is Base64 encoding?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Base64 is a binary-to-text encoding scheme that converts data into a safe set of 64 ASCII characters (A-Z, a-z, 0-9, +, and /) so it can be reliably transferred across text-based systems like JSON, HTML, and email."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Base64 encryption or security?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Base64 is only an encoding format and can be easily decoded by anyone. Do not use Base64 to protect passwords or sensitive secrets."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why do Base64 strings often end with '=' or '=='?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The '=' character is used for padding so that the encoded Base64 output length is always a multiple of 4 characters."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data uploaded to any server when decoding Base64?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. All encoding and decoding runs 100% locally in your browser memory, keeping your strings and tokens completely private."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
+    </script>
   </head>
   <body>
-    <!-- =========================================================================
-       GLOBAL HUZIKIT NAVBAR
-       ========================================================================= -->
-    <header class="site-header" id="site-header">
-      <div class="container">
-        <div class="nav-wrapper">
-          <!-- Brand Logo -->
-          <a href="/" class="brand-logo" id="brand-logo">
-            <div class="brand-name">Huzikit</div>
-          </a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-          <!-- Desktop Navigation Items -->
-          <nav class="desktop-nav" aria-label="Main Navigation">
-            <!-- 1. Text Tools Dropdown -->
-            <div class="nav-item">
+    <!-- ===================== HEADER / NAVBAR ===================== -->
+    <header class="site-header" id="siteHeader">
+      <nav class="nav" aria-label="Primary">
+        <a
+          class="brand"
+          href="https://www.huzikit.com"
+          aria-label="HuziKit home"
+        >
+          <span class="brand__logo" aria-hidden="true">
+            <svg
+              viewBox="0 0 32 32"
+              width="32"
+              height="32"
+              role="img"
+              focusable="false"
+            >
+              <defs>
+                <linearGradient
+                  id="brandGrad"
+                  x1="0"
+                  y1="0"
+                  x2="32"
+                  y2="32"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop offset="0" stop-color="#4F46E5"></stop>
+                  <stop offset="1" stop-color="#7C3AED"></stop>
+                </linearGradient>
+              </defs>
+              <rect
+                x="1"
+                y="1"
+                width="30"
+                height="30"
+                rx="9"
+                fill="url(#brandGrad)"
+              ></rect>
+              <path
+                d="M11 9v14M21 9v14M11 16h10"
+                stroke="#ffffff"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              ></path>
+            </svg>
+          </span>
+          <span class="brand__name">HuziKit</span>
+        </a>
+
+        <div class="nav__menus" id="navMenus">
+          <ul class="nav__list">
+            <li class="nav__item has-dropdown">
               <button
-                class="dropdown-trigger"
-                aria-expanded="false"
+                class="nav__link nav__trigger"
+                type="button"
                 aria-haspopup="true"
+                aria-expanded="false"
+                aria-controls="dd-text"
               >
                 Text Tools
                 <svg
-                  class="dropdown-arrow"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
+                  class="nav__chev"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
                 >
-                  <polyline points="6 9 12 15 18 9"></polyline>
+                  <path
+                    d="M4 6l4 4 4-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
                 </svg>
               </button>
-              <div class="dropdown-menu">
-                <a href="/texttools/word-counter.html" class="dropdown-item"
-                  >Word Counter</a
-                >
-                <a
-                  href="/texttools/character-counter.html"
-                  class="dropdown-item"
-                  >Character Counter</a
-                >
-                <a href="/texttools/case-converter.html" class="dropdown-item"
-                  >Case Converter</a
-                >
-                <a
-                  href="/texttools/remove-duplicate-lines.html"
-                  class="dropdown-item"
-                  >Remove Duplicate Lines</a
-                >
-                <a
-                  href="/texttools/lorem-ipsum-genrator.html"
-                  class="dropdown-item"
-                  >Lorem Ipsum Generator</a
-                >
-                <a
-                  href="/texttools/passwordgenerator.html"
-                  class="dropdown-item"
-                  >Password Generator</a
-                >
-                <a href="/texttools/text-reverser.html" class="dropdown-item"
-                  >Text Reverser</a
-                >
-                <a href="/texttools/online-note-pad.html" class="dropdown-item"
-                  >Online Notepad</a
-                >
+              <div
+                class="dropdown"
+                id="dd-text"
+                role="group"
+                aria-label="Text Tools"
+              >
+                <div class="dropdown__panel">
+                  <ul class="dropdown__list">
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/texttools/wordcounter.html"
+                        >Word Counter</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/texttools/charcounter.html"
+                        >Character Counter</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/texttools/caseconverter.html"
+                        >Case Converter</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/texttools/removeduplicatelines.html"
+                        >Remove Duplicate Lines</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/texttools/loremipsumgenerator.html"
+                        >Lorem Ipsum Generator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/texttools/passwordgenerator.html"
+                        >Password Generator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/texttools/textreverser.html"
+                        >Text Reverser</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/texttools/online-note-pad.html"
+                        >Online Notepad</a
+                      >
+                    </li>
+                  </ul>
+                </div>
               </div>
-            </div>
-
-            <!-- 2. Calculators Dropdown -->
-            <div class="nav-item">
+            </li>
+            <li class="nav__item has-dropdown">
               <button
-                class="dropdown-trigger"
-                aria-expanded="false"
+                class="nav__link nav__trigger"
+                type="button"
                 aria-haspopup="true"
+                aria-expanded="false"
+                aria-controls="dd-calc"
               >
                 Calculators
                 <svg
-                  class="dropdown-arrow"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
+                  class="nav__chev"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
                 >
-                  <polyline points="6 9 12 15 18 9"></polyline>
+                  <path
+                    d="M4 6l4 4 4-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
                 </svg>
               </button>
-              <div class="dropdown-menu">
-                <a href="/calculator/agecalculator.html" class="dropdown-item"
-                  >Age Calculator</a
-                >
-                <a href="/calculator/bmi-calculator.html" class="dropdown-item"
-                  >BMI Calculator</a
-                >
-                <a
-                  href="/calculator/percentage-calculator.html"
-                  class="dropdown-item"
-                  >Percentage Calculator</a
-                >
-                <a
-                  href="/calculator/Calorie-Calculator.html"
-                  class="dropdown-item"
-                  >Calorie Calculator</a
-                >
-                <a
-                  href="/calculator/discount-calculator.html"
-                  class="dropdown-item"
-                  >Discount Calculator</a
-                >
-                <a
-                  href="/calculator/saving-goal-calculator.html"
-                  class="dropdown-item"
-                  >Saving & Goal Calculator</a
-                >
-                <a href="/calculator/tip-calculator.html" class="dropdown-item"
-                  >Tip Calculator</a
-                >
-                <a href="/calculator/gpa-calculator.html" class="dropdown-item"
-                  >GPA Calculator</a
-                >
-              </div>
-            </div>
-
-            <!-- 3. Image & PDF Dropdown -->
-            <div class="nav-item">
-              <button
-                class="dropdown-trigger"
-                aria-expanded="false"
-                aria-haspopup="true"
+              <div
+                class="dropdown"
+                id="dd-calc"
+                role="group"
+                aria-label="Calculators"
               >
-                Image & PDF
+                <div class="dropdown__panel">
+                  <ul class="dropdown__list">
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/calculators/agecalculator.html"
+                        >Age Calculator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/calculators/bmicalculator.html"
+                        >BMI Calculator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/calculators/percentagecalculator.html"
+                        >Percentage Calculator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/calculators/caloriecalculator.html"
+                        >Calorie Calculator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/calculators/discountcalculator.html"
+                        >Discount Calculator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/calculators/savingsgoalcalculator.html"
+                        >Savings &amp; Goal Calculator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/calculators/tipcalculator.html"
+                        >Tip Calculator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/calculators/gpacalculator.html"
+                        >GPA Calculator</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="nav__item has-dropdown">
+              <button
+                class="nav__link nav__trigger"
+                type="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+                aria-controls="dd-img"
+              >
+                Image &amp; PDF
                 <svg
-                  class="dropdown-arrow"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
+                  class="nav__chev"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
                 >
-                  <polyline points="6 9 12 15 18 9"></polyline>
+                  <path
+                    d="M4 6l4 4 4-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
                 </svg>
               </button>
-              <div class="dropdown-menu">
-                <a href="/image-pdf/image-compressor.html" class="dropdown-item"
-                  >Image Compressor</a
-                >
-                <a href="/image-pdf/image-resizer.html" class="dropdown-item"
-                  >Image Resizer</a
-                >
-                <a
-                  href="/image-pdf/pdftowordconverter.html"
-                  class="dropdown-item"
-                  >PDF to Word Converter</a
-                >
-                <a href="/image-pdf/jpg-to-png.html" class="dropdown-item"
-                  >JPG to PNG</a
-                >
-                <a href="/image-pdf/colorpicker.html" class="dropdown-item"
-                  >Color Picker</a
-                >
-                <a href="/image-pdf/QRGenrator.html" class="dropdown-item"
-                  >QR Code Generator</a
-                >
+              <div
+                class="dropdown"
+                id="dd-img"
+                role="group"
+                aria-label="Image and PDF Tools"
+              >
+                <div class="dropdown__panel">
+                  <ul class="dropdown__list">
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/imagepdf/imagecompressor.html"
+                        >Image Compressor</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/imagepdf/imageresizer.html"
+                        >Image Resizer</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.huzikit.com/imagepdf/pdftoword.html"
+                        >PDF to Word</a
+                      >
+                    </li>
+                    <li>
+                      <a href="https://www.huzikit.com/imagepdf/jpgtopng.html"
+                        >JPG to PNG</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/imagepdf/colorpicker.html"
+                        >Color Picker / HEX</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/imagepdf/qrcodegenerator.html"
+                        >QR Code Generator</a
+                      >
+                    </li>
+                  </ul>
+                </div>
               </div>
-            </div>
-
-            <!-- 4. Developer Tools Dropdown -->
-            <div class="nav-item">
+            </li>
+            <li class="nav__item has-dropdown">
               <button
-                class="dropdown-trigger"
-                aria-expanded="false"
+                class="nav__link nav__trigger"
+                type="button"
                 aria-haspopup="true"
+                aria-expanded="false"
+                aria-controls="dd-dev"
               >
                 Developer
                 <svg
-                  class="dropdown-arrow"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
+                  class="nav__chev"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
                 >
-                  <polyline points="6 9 12 15 18 9"></polyline>
+                  <path
+                    d="M4 6l4 4 4-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
                 </svg>
               </button>
-              <div class="dropdown-menu">
-                <a
-                  href="/developertools/json-formatter.html"
-                  class="dropdown-item"
-                  >JSON Formatter</a
-                >
-                <a
-                  href="/developertools/base64-encoder-decoder.html"
-                  class="dropdown-item active"
-                  >Base64 Encoder / Decoder
-                  <span class="dropdown-item-badge">Active</span></a
-                >
-                <a
-                  href="/developertools/urlencoderdecoder.html"
-                  class="dropdown-item"
-                  >URL Encoder / Decoder</a
-                >
-                <a
-                  href="/developertools/meta-tag-generator.html"
-                  class="dropdown-item"
-                  >Meta Tag Generator</a
-                >
-                <a href="/developertools/regextester.html" class="dropdown-item"
-                  >Regex Tester</a
-                >
-                <a
-                  href="/developertools/markdown-to-html.html"
-                  class="dropdown-item"
-                  >Markdown to HTML</a
-                >
-                <a href="/developertools/cssminifier.html" class="dropdown-item"
-                  >CSS Minifier</a
-                >
-                <a
-                  href="/developertools/unix-timestamp-converter.html"
-                  class="dropdown-item"
-                  >Unix Timestamp</a
-                >
-              </div>
-            </div>
-
-            <!-- 5. About Link -->
-            <div class="nav-item">
-              <a href="https://www.huzikit.com/about.html" class="nav-link"
-                >About</a
+              <div
+                class="dropdown"
+                id="dd-dev"
+                role="group"
+                aria-label="Developer Tools"
               >
-            </div>
-             <div class="nav-item">
-              <a href="/blog/index.html" class="nav-link"
+                <div class="dropdown__panel">
+                  <ul class="dropdown__list">
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/developertools/jsonformatter.html"
+                        >JSON Formatter</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/developertools/base64-encoder-decoder.html"
+                        class="is-active"
+                        aria-current="page"
+                        >Base64 Encoder/Decoder</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/developertools/urlencoderdecoder.html"
+                        >URL Encoder/Decoder</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/developertools/metataggenerator.html"
+                        >Meta Tag Generator</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/developertools/regextester.html"
+                        >Regex Tester</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/developertools/markdowntohtml.html"
+                        >Markdown to HTML</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/developertools/cssminifier.html"
+                        >CSS Minifier</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.huzikit.com/developertools/unix-timestamp-converter.html"
+                        >Unix Timestamp</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="https://www.huzikit.com/blog.html"
                 >Blog</a
               >
-            </div>
-          </nav>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="https://www.huzikit.com/about.html"
+                >About</a
+              >
+            </li>
+          </ul>
+        </div>
 
-          <!-- Right Header Actions (Search & Mobile Hamburger) -->
-          <div class="nav-actions">
-            <button
-              class="search-trigger-btn"
-              id="header-search-btn"
-              aria-label="Search all 30 Huzikit tools"
-            >
-              <svg
-                viewBox="0 0 24 24"
+        <div class="nav__actions">
+          <button
+            class="icon-btn search-btn"
+            id="searchBtn"
+            type="button"
+            aria-label="Search all tools"
+            aria-haspopup="dialog"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
                 fill="none"
                 stroke="currentColor"
                 stroke-width="2"
-              >
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-              <span class="search-label">Search tools...</span>
-              <kbd class="kbd-shortcut">Ctrl K</kbd>
-            </button>
-
-            <!-- Mobile Hamburger Toggle -->
-            <button
-              class="hamburger-btn"
-              id="hamburger-btn"
-              aria-label="Open mobile menu"
-              aria-expanded="false"
-            >
-              <span class="hamburger-line"></span>
-              <span class="hamburger-line"></span>
-              <span class="hamburger-line"></span>
-            </button>
-          </div>
+              ></circle>
+              <path
+                d="M16.5 16.5L21 21"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              ></path>
+            </svg>
+            <span class="search-btn__label">Search</span>
+            <kbd class="search-btn__kbd">Ctrl K</kbd>
+          </button>
+          <button
+            class="hamburger"
+            id="hamburger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span><span></span><span></span>
+          </button>
         </div>
-      </div>
+      </nav>
     </header>
 
-    <!-- Mobile Drawer Menu -->
-    <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
-    <div
-      class="mobile-drawer"
-      id="mobile-drawer"
-      aria-label="Mobile Navigation Menu"
-    >
-      <div class="mobile-drawer-header">
-        <div class="brand-logo">
-          <div class="brand-badge-icon">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
+    <!-- ===================== MOBILE DRAWER ===================== -->
+    <div class="drawer" id="mobileDrawer" aria-hidden="true">
+      <div
+        class="drawer__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Site navigation"
+      >
+        <div class="drawer__head">
+          <span class="brand__name">HuziKit Menu</span>
+          <button
+            class="icon-btn drawer__close"
+            id="drawerClose"
+            type="button"
+            aria-label="Close menu"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
               <path
-                d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
-              />
-            </svg>
-          </div>
-          <div class="brand-name">Huzi<span>kit</span></div>
-        </div>
-        <button
-          class="pane-tool-btn"
-          id="mobile-drawer-close"
-          aria-label="Close menu"
-          onclick="document.getElementById('hamburger-btn').click()"
-          style="font-size: 1.2rem"
-        >
-          ✕
-        </button>
-      </div>
-
-      <div class="mobile-drawer-content">
-        <!-- Text Tools Accordion -->
-        <div class="mobile-accordion-group">
-          <button class="mobile-accordion-btn" aria-expanded="false">
-            Text Tools
-            <svg
-              class="dropdown-arrow"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
-              <polyline points="6 9 12 15 18 9"></polyline>
+                d="M6 6l12 12M18 6L6 18"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              ></path>
             </svg>
           </button>
-          <div class="mobile-accordion-list">
-            <a href="/texttools/word-counter.html">Word Counter</a>
-            <a href="/texttools/character-counter.html">Character Counter</a>
-            <a href="/texttools/case-converter.html">Case Converter</a>
-            <a href="/texttools/remove-duplicate-lines.html"
-              >Remove Duplicate Lines</a
-            >
-            <a href="/texttools/lorem-ipsum-genrator.html"
-              >Lorem Ipsum Generator</a
-            >
-            <a href="/texttools/passwordgenerator.html">Password Generator</a>
-            <a href="/texttools/text-reverser.html">Text Reverser</a>
-            <a href="/texttools/online-note-pad.html">Online Notepad</a>
-          </div>
         </div>
-
-        <!-- Calculators Accordion -->
-        <div class="mobile-accordion-group">
-          <button class="mobile-accordion-btn" aria-expanded="false">
-            Calculators
-            <svg
-              class="dropdown-arrow"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-          <div class="mobile-accordion-list">
-            <a href="/calculator/agecalculator.html">Age Calculator</a>
-            <a href="/calculator/bmi-calculator.html">BMI Calculator</a>
-            <a href="/calculator/percentage-calculator.html"
-              >Percentage Calculator</a
-            >
-            <a href="/calculator/Calorie-Calculator.html">Calorie Calculator</a>
-            <a href="/calculator/discount-calculator.html"
-              >Discount Calculator</a
-            >
-            <a href="/calculator/saving-goal-calculator.html"
-              >Saving & Goal Calculator</a
-            >
-            <a href="/calculator/tip-calculator.html">Tip Calculator</a>
-            <a href="/calculator/gpa-calculator.html">GPA Calculator</a>
-          </div>
-        </div>
-
-        <!-- Image & PDF Accordion -->
-        <div class="mobile-accordion-group">
-          <button class="mobile-accordion-btn" aria-expanded="false">
-            Image & PDF
-            <svg
-              class="dropdown-arrow"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-          <div class="mobile-accordion-list">
-            <a href="/image-pdf/image-compressor.html">Image Compressor</a>
-            <a href="/image-pdf/image-resizer.html">Image Resizer</a>
-            <a href="/image-pdf/pdftowordconverter.html"
-              >PDF to Word Converter</a
-            >
-            <a href="/image-pdf/jpg-to-png.html">JPG to PNG</a>
-            <a href="/image-pdf/colorpicker.html">Color Picker</a>
-            <a href="/image-pdf/QRGenrator.html">QR Code Generator</a>
-          </div>
-        </div>
-
-        <!-- Developer Accordion -->
-        <div class="mobile-accordion-group">
-          <button class="mobile-accordion-btn" aria-expanded="true">
-            Developer Tools
-            <svg
-              class="dropdown-arrow"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-          <div class="mobile-accordion-list open">
-            <a href="/developertools/json-formatter.html">JSON Formatter</a>
-            <a href="/developertools/base64-encoder-decoder.html" class="active"
-              >Base64 Encoder / Decoder</a
-            >
-            <a href="/developertools/urlencoderdecoder.html"
-              >URL Encoder / Decoder</a
-            >
-            <a href="/developertools/meta-tag-generator.html"
-              >Meta Tag Generator</a
-            >
-            <a href="/developertools/regextester.html">Regex Tester</a>
-            <a href="/developertools/markdown-to-html.html">Markdown to HTML</a>
-            <a href="/developertools/cssminifier.html">CSS Minifier</a>
-            <a href="/developertools/unix-timestamp-converter.html">Unix Timestamp</a>
-          </div>
-        </div>
-
-        <!-- Direct links -->
-        <a href="https://www.huzikit.com/about.html" class="mobile-direct-link"
-          >About Huzikit</a
-        >
-        <a href="/blog/index.html" class="mobile-direct-link"
-          >Blog</a
-        >
-      </div>
-    </div>
-
-    <!-- =========================================================================
-       BREADCRUMB
-       ========================================================================= -->
-    <div class="breadcrumb-section">
-      <div class="container">
-        <ul class="breadcrumb-list" aria-label="Breadcrumb">
-          <li class="breadcrumb-item">
-            <a href="https://www.huzikit.com/">Home</a>
-          </li>
-          <li class="breadcrumb-separator">/</li>
-          <li class="breadcrumb-item">
-            <a href="/toolpage.html">Developer</a>
-          </li>
-          <li class="breadcrumb-separator">/</li>
-          <li class="breadcrumb-item current" aria-current="page">
-            Base64 Encoder / Decoder
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- =========================================================================
-       HERO SECTION & 3D LIGHTWEIGHT VISUAL
-       ========================================================================= -->
-    <section class="hero-section" id="hero-section">
-      <div class="container">
-        <div class="hero-grid">
-          <!-- Hero Text -->
-          <div>
-            <div class="hero-badge">
-              <svg
+        <div class="drawer__body">
+          <div class="acc" data-acc>
+            <button class="acc__head" type="button" aria-expanded="false">
+              Text Tools<svg
+                viewBox="0 0 16 16"
                 width="14"
                 height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
+                aria-hidden="true"
               >
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path
+                  d="M4 6l4 4 4-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
               </svg>
-              100% Client-Side • No Data Uploads
-            </div>
-            <h1 class="hero-title">Free Base64 Encoder & Decoder Online</h1>
-            <p class="hero-description">
-              Encode and decode text, files, and supported image data while
-              working with UTF-8, URL-safe Base64, and Data URLs. Built for developers, designers, and API engineers. Your data stays in your browser.
-            </p>
-
-            <div class="hero-trust-badges">
-              <div class="trust-badge">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                >
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                Full UTF-8 & Emoji Support
-              </div>
-              <div class="trust-badge">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                >
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                Binary-Safe File Reader
-              </div>
-              <div class="trust-badge">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                >
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                URL-Safe Base64 (- and _)
-              </div>
-              <div class="trust-badge">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                >
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                Data URI Generation
-              </div>
+            </button>
+            <div class="acc__panel">
+              <a href="https://www.huzikit.com/texttools/wordcounter.html"
+                >Word Counter</a
+              >
+              <a href="https://www.huzikit.com/texttools/charcounter.html"
+                >Character Counter</a
+              >
+              <a href="https://www.huzikit.com/texttools/caseconverter.html"
+                >Case Converter</a
+              >
+              <a
+                href="https://www.huzikit.com/texttools/removeduplicatelines.html"
+                >Remove Duplicate Lines</a
+              >
+              <a
+                href="https://www.huzikit.com/texttools/loremipsumgenerator.html"
+                >Lorem Ipsum Generator</a
+              >
+              <a href="https://www.huzikit.com/texttools/passwordgenerator.html"
+                >Password Generator</a
+              >
+              <a href="https://www.huzikit.com/texttools/textreverser.html"
+                >Text Reverser</a
+              >
+              <a href="https://www.huzikit.com/texttools/online-note-pad.html"
+                >Online Notepad</a
+              >
             </div>
           </div>
-
-          <!-- 3D Perspective Visual (No heavy libraries, CSS 3D Transforms) -->
-          <div class="hero-visual-container" aria-hidden="true">
-            <div class="hero-3d-stage" id="hero-3d-stage">
-              <div class="card-3d" id="card-3d-1">
-                <div class="card-3d-left">
-                  <span class="card-3d-tag">RAW</span>
-                  <span class="card-3d-content">Hello Huzikit! 👋</span>
-                </div>
-                <span class="card-3d-pill">UTF-8</span>
-              </div>
-
-              <div class="flow-connector">
-                <span>Encoding (24-bit ➔ 6-bit)</span>
-                <svg
-                  viewBox="0 0 24 24"
+          <div class="acc" data-acc>
+            <button class="acc__head" type="button" aria-expanded="false">
+              Calculators<svg
+                viewBox="0 0 16 16"
+                width="14"
+                height="14"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 6l4 4 4-4"
                   fill="none"
                   stroke="currentColor"
-                  stroke-width="2.5"
-                >
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </div>
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </button>
+            <div class="acc__panel">
+              <a href="https://www.huzikit.com/calculators/agecalculator.html"
+                >Age Calculator</a
+              >
+              <a href="https://www.huzikit.com/calculators/bmicalculator.html"
+                >BMI Calculator</a
+              >
+              <a
+                href="https://www.huzikit.com/calculators/percentagecalculator.html"
+                >Percentage Calculator</a
+              >
+              <a
+                href="https://www.huzikit.com/calculators/caloriecalculator.html"
+                >Calorie Calculator</a
+              >
+              <a
+                href="https://www.huzikit.com/calculators/discountcalculator.html"
+                >Discount Calculator</a
+              >
+              <a
+                href="https://www.huzikit.com/calculators/savingsgoalcalculator.html"
+                >Savings &amp; Goal Calculator</a
+              >
+              <a href="https://www.huzikit.com/calculators/tipcalculator.html"
+                >Tip Calculator</a
+              >
+              <a href="https://www.huzikit.com/calculators/gpacalculator.html"
+                >GPA Calculator</a
+              >
+            </div>
+          </div>
+          <div class="acc" data-acc>
+            <button class="acc__head" type="button" aria-expanded="false">
+              Image &amp; PDF<svg
+                viewBox="0 0 16 16"
+                width="14"
+                height="14"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 6l4 4 4-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </button>
+            <div class="acc__panel">
+              <a href="https://www.huzikit.com/imagepdf/imagecompressor.html"
+                >Image Compressor</a
+              >
+              <a href="https://www.huzikit.com/imagepdf/imageresizer.html"
+                >Image Resizer</a
+              >
+              <a href="https://www.huzikit.com/imagepdf/pdftoword.html"
+                >PDF to Word</a
+              >
+              <a href="https://www.huzikit.com/imagepdf/jpgtopng.html"
+                >JPG to PNG</a
+              >
+              <a href="https://www.huzikit.com/imagepdf/colorpicker.html"
+                >Color Picker / HEX</a
+              >
+              <a href="https://www.huzikit.com/imagepdf/qrcodegenerator.html"
+                >QR Code Generator</a
+              >
+            </div>
+          </div>
+          <div class="acc" data-acc>
+            <button class="acc__head" type="button" aria-expanded="false">
+              Developer<svg
+                viewBox="0 0 16 16"
+                width="14"
+                height="14"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 6l4 4 4-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </button>
+            <div class="acc__panel">
+              <a
+                href="https://www.huzikit.com/developertools/jsonformatter.html"
+                >JSON Formatter</a
+              >
+              <a
+                href="https://www.huzikit.com/developertools/base64-encoder-decoder.html"
+                class="is-active"
+                aria-current="page"
+                >Base64 Encoder/Decoder</a
+              >
+              <a
+                href="https://www.huzikit.com/developertools/urlencoderdecoder.html"
+                >URL Encoder/Decoder</a
+              >
+              <a
+                href="https://www.huzikit.com/developertools/metataggenerator.html"
+                >Meta Tag Generator</a
+              >
+              <a href="https://www.huzikit.com/developertools/regextester.html"
+                >Regex Tester</a
+              >
+              <a
+                href="https://www.huzikit.com/developertools/markdowntohtml.html"
+                >Markdown to HTML</a
+              >
+              <a href="https://www.huzikit.com/developertools/cssminifier.html"
+                >CSS Minifier</a
+              >
+              <a
+                href="https://www.huzikit.com/developertools/unix-timestamp-converter.html"
+                >Unix Timestamp</a
+              >
+            </div>
+          </div>
+          <a class="drawer__page" href="https://www.huzikit.com/blog.html"
+            >Blog</a
+          >
+          <a class="drawer__page" href="https://www.huzikit.com/about.html"
+            >About</a
+          >
+        </div>
+      </div>
+      <button
+        class="drawer__overlay"
+        id="drawerOverlay"
+        type="button"
+        aria-label="Close menu"
+        tabindex="-1"
+      ></button>
+    </div>
 
-              <div class="card-3d" id="card-3d-2">
-                <div class="card-3d-left">
-                  <span
-                    class="card-3d-tag"
-                    style="
-                      background: var(--primary-light);
-                      color: var(--primary);
-                    "
-                    >B64</span
+    <!-- ===================== SEARCH MODAL ===================== -->
+    <div class="modal" id="searchModal" aria-hidden="true">
+      <div
+        class="modal__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Search tools"
+      >
+        <div class="modal__search">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <circle
+              cx="11"
+              cy="11"
+              r="7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            ></circle>
+            <path
+              d="M16.5 16.5L21 21"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            ></path>
+          </svg>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search 30 tools by name or keyword…"
+            aria-label="Search tools"
+            autocomplete="off"
+            role="combobox"
+            aria-expanded="false"
+            aria-controls="searchResults"
+          />
+          <button
+            class="modal__esc"
+            id="searchClose"
+            type="button"
+            aria-label="Close search"
+          >
+            Esc
+          </button>
+        </div>
+        <ul
+          class="modal__results"
+          id="searchResults"
+          role="listbox"
+          aria-label="Search results"
+        ></ul>
+        <p class="modal__hint">
+          Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to open,
+          <kbd>Esc</kbd> to close.
+        </p>
+      </div>
+      <button
+        class="modal__overlay"
+        id="searchOverlay"
+        type="button"
+        aria-label="Close search"
+        tabindex="-1"
+      ></button>
+    </div>
+
+    <!-- ===================== TOASTS ===================== -->
+    <div
+      class="toast-stack"
+      id="toastStack"
+      role="status"
+      aria-live="polite"
+      aria-atomic="false"
+    ></div>
+
+    <main id="main-content">
+      <!-- ===================== HERO ===================== -->
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero__bg" aria-hidden="true">
+          <span class="hero__grid"></span>
+          <span class="blob blob--1"></span>
+          <span class="blob blob--2"></span>
+          <span class="blob blob--3"></span>
+          <span class="particles" id="particles"></span>
+        </div>
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <span class="hero__eyebrow">Developer Tools</span>
+            <h1 id="heroTitle">Base64 Encoder &amp; Decoder</h1>
+            <p class="hero__sub">
+              Instantly encode or decode Base64 in your browser — fully UTF-8
+              safe for emojis, accents, and every language. Convert text, files,
+              and images to Base64 or a Data URI with zero server uploads and
+              zero tracking.
+            </p>
+            <ul class="hero__badges">
+              <li>100% Client-Side</li>
+              <li>UTF-8 &amp; Emoji Safe</li>
+              <li>No File Uploads</li>
+              <li>Free Forever</li>
+            </ul>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#tool">Open the Tool</a>
+              <a class="btn btn--ghost" href="#learn">Read the Guide</a>
+            </div>
+          </div>
+          <div class="hero__art" aria-hidden="true">
+            <div class="hero__cube" data-parallax>
+              <svg viewBox="0 0 200 200" width="200" height="200" role="img">
+                <defs>
+                  <linearGradient
+                    id="cubeGrad"
+                    x1="0"
+                    y1="0"
+                    x2="200"
+                    y2="200"
+                    gradientUnits="userSpaceOnUse"
                   >
-                  <span class="card-3d-content"
-                    >SGVsbG8gSHV6aWtpdCEg8J+Riw==</span
-                  >
-                </div>
-                <span
-                  class="card-3d-pill"
-                  style="background: #ecfdf5; color: #065f46"
-                  >RFC 4648</span
+                    <stop offset="0" stop-color="#4F46E5"></stop>
+                    <stop offset="1" stop-color="#7C3AED"></stop>
+                  </linearGradient>
+                </defs>
+                <rect
+                  x="34"
+                  y="34"
+                  width="132"
+                  height="132"
+                  rx="28"
+                  fill="url(#cubeGrad)"
+                  opacity="0.16"
+                ></rect>
+                <rect
+                  x="48"
+                  y="48"
+                  width="104"
+                  height="104"
+                  rx="22"
+                  fill="#ffffff"
+                  stroke="#E7E4F6"
+                  stroke-width="2"
+                ></rect>
+                <text
+                  x="100"
+                  y="118"
+                  text-anchor="middle"
+                  font-family="Lexend, sans-serif"
+                  font-size="42"
+                  font-weight="700"
+                  fill="#4F46E5"
                 >
-              </div>
+                  64
+                </text>
+              </svg>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- =========================================================================
-       MAIN WORKSPACE SECTION
-       ========================================================================= -->
-    <main class="workspace-section" id="workspace-section">
-      <div class="container">
-        <div class="workspace-card" id="main-tool-card">
-          <!-- Workspace Tabs Navigation -->
-          <div class="workspace-tabs-nav" role="tablist">
-            <button
-              class="tool-tab-btn active"
-              data-tab="text"
-              role="tab"
-              id="tab-btn-text"
+      <!-- ===================== BREADCRUMB ===================== -->
+      <nav class="breadcrumb container" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="https://www.huzikit.com">Home</a></li>
+          <li>
+            <a href="https://www.huzikit.com/developertools/"
+              >Developer Tools</a
             >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <line x1="17" y1="10" x2="3" y2="10"></line>
-                <line x1="21" y1="6" x2="3" y2="6"></line>
-                <line x1="21" y1="14" x2="3" y2="14"></line>
-                <line x1="17" y1="18" x2="3" y2="18"></line>
-              </svg>
-              Text Base64
+          </li>
+          <li aria-current="page">Base64 Encoder / Decoder</li>
+        </ol>
+      </nav>
+
+      <!-- ===================== MAIN TOOL CARD ===================== -->
+      <section
+        class="tool-section container"
+        id="tool"
+        aria-labelledby="toolHeading"
+      >
+        <h2 class="sr-only" id="toolHeading">
+          Base64 Encoder and Decoder Workspace
+        </h2>
+        <div class="tool-card" data-reveal="zoom">
+          <div class="tabs" role="tablist" aria-label="Base64 conversion modes">
+            <button
+              class="tab is-active"
+              id="tab-text"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-text"
+              tabindex="0"
+              type="button"
+            >
+              Text ↔ Base64
             </button>
-
             <button
-              class="tool-tab-btn"
-              data-tab="file"
+              class="tab"
+              id="tab-file"
               role="tab"
-              id="tab-btn-file"
+              aria-selected="false"
+              aria-controls="panel-file"
+              tabindex="-1"
+              type="button"
             >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path
-                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-                ></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="12" y1="18" x2="12" y2="12"></line>
-                <line x1="9" y1="15" x2="15" y2="15"></line>
-              </svg>
-              File & Image
-            </button>
-
-            <button
-              class="tool-tab-btn"
-              data-tab="hex"
-              role="tab"
-              id="tab-btn-hex"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-              Base64 ↔ Hex & Bytes
-            </button>
-
-            <button
-              class="tool-tab-btn"
-              data-tab="batch"
-              role="tab"
-              id="tab-btn-batch"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
-                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-              </svg>
-              Batch Queue
+              File / Image ↔ Data URI
             </button>
           </div>
 
-          <!-- ===================================================================
-             TAB 1: TEXT BASE64 ENCODER & DECODER
-             =================================================================== -->
-          <div class="tab-panel active" id="tab-text" role="tabpanel">
-            <!-- Tool Controls & Action Bar -->
-            <div class="tool-controls-bar">
-              <div class="mode-toggle-group">
+          <!-- ---------- TEXT PANEL ---------- -->
+          <div
+            class="tabpanel"
+            id="panel-text"
+            role="tabpanel"
+            aria-labelledby="tab-text"
+            tabindex="0"
+          >
+            <div class="mode-row">
+              <div class="pills" role="group" aria-label="Conversion direction">
                 <button
-                  class="mode-btn active"
-                  id="btn-mode-encode"
+                  class="pill is-active"
+                  id="modeEncode"
                   type="button"
+                  aria-pressed="true"
                 >
                   Encode
                 </button>
-                <button class="mode-btn" id="btn-mode-decode" type="button">
+                <button
+                  class="pill"
+                  id="modeDecode"
+                  type="button"
+                  aria-pressed="false"
+                >
                   Decode
                 </button>
               </div>
-
-              <div class="action-buttons-group">
-                <button
-                  class="btn-secondary"
-                  id="btn-auto-detect"
-                  type="button"
-                  title="Analyze input format"
+              <div class="opt-chips" role="group" aria-label="Encoding options">
+                <label class="chip"
+                  ><input type="checkbox" id="optUrlSafe" />
+                  <span>URL-Safe</span></label
                 >
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <circle cx="12" cy="12" r="10"></circle>
-                    <polyline points="12 6 12 12 14 14"></polyline>
-                  </svg>
-                  Auto Detect
-                </button>
-
-                <button
-                  class="btn-secondary"
-                  id="btn-swap"
-                  type="button"
-                  title="Swap input and output"
+                <label class="chip"
+                  ><input type="checkbox" id="optNoPad" />
+                  <span>Remove Padding</span></label
                 >
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <polyline points="17 1 21 5 17 9"></polyline>
-                    <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
-                    <polyline points="7 23 3 19 7 15"></polyline>
-                    <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
-                  </svg>
-                  Swap
-                </button>
-
-                <button
-                  class="btn-secondary"
-                  id="btn-example"
-                  type="button"
-                  title="Load sample Unicode text"
+                <label class="chip"
+                  ><input type="checkbox" id="optWrap" />
+                  <span>MIME Wrap 76</span></label
                 >
-                  Load Example
-                </button>
-
-                <button
-                  class="btn-secondary"
-                  id="btn-clear"
-                  type="button"
-                  title="Clear text areas"
+                <label class="chip"
+                  ><input type="checkbox" id="optStrip" />
+                  <span>Strip Whitespace</span></label
                 >
-                  Clear
-                </button>
+                <label class="chip chip--switch"
+                  ><input type="checkbox" id="optLive" />
+                  <span>Live Mode</span></label
+                >
               </div>
             </div>
 
-            <!-- Dual Column Editors -->
-            <div class="editor-grid">
-              <!-- Input Editor -->
-              <div class="editor-pane">
-                <div class="pane-header">
-                  <div class="pane-title">
-                    <span id="input-pane-title">Text / Raw Input</span>
-                    <span class="pane-title-badge">UTF-8</span>
-                  </div>
-                  <div class="pane-tools">
-                    <button
-                      class="pane-tool-btn"
-                      type="button"
-                      onclick="
-                        document.getElementById('input-text').value = '';
-                        document
-                          .getElementById('input-text')
-                          .dispatchEvent(new Event('input'));
-                      "
-                    >
+            <div class="io-grid">
+              <div class="io-panel">
+                <div class="io-panel__head">
+                  <label class="io-panel__title" for="textInput">Input</label>
+                  <div class="io-panel__tools">
+                    <button class="mini-btn" id="btnPaste" type="button">
+                      Paste
+                    </button>
+                    <button class="mini-btn" id="btnSample" type="button">
+                      Sample
+                    </button>
+                    <button class="mini-btn" id="btnClearIn" type="button">
                       Clear
                     </button>
                   </div>
                 </div>
-
-                <div class="editor-box">
-                  <textarea
-                    class="code-textarea"
-                    id="input-text"
-                    placeholder="Type, paste, or drop your UTF-8 text, Unicode, emojis, or code here..."
-                    spellcheck="false"
-                  ></textarea>
-
-                  <div class="editor-footer-metrics">
-                    <div class="metrics-left">
-                      <span class="metric-item"
-                        >Chars: <span id="input-char-count">0</span></span
-                      >
-                      <span class="metric-item"
-                        >UTF-8 Bytes: <span id="input-byte-count">0</span></span
-                      >
-                    </div>
-                    <div class="metrics-right">
-                      <span>Input Ready</span>
-                    </div>
-                  </div>
-                </div>
+                <textarea
+                  id="textInput"
+                  class="code-area"
+                  spellcheck="false"
+                  autocomplete="off"
+                  placeholder="Type or paste text to encode, or paste a Base64 string to decode…"
+                  aria-label="Base64 input"
+                ></textarea>
               </div>
 
-              <!-- Output Editor -->
-              <div class="editor-pane">
-                <div class="pane-header">
-                  <div class="pane-title">
-                    <span id="output-pane-title">Base64 Output</span>
-                    <span class="pane-title-badge">RFC 4648</span>
-                  </div>
-                  <div class="pane-tools">
-                    <button
-                      class="pane-tool-btn"
-                      id="btn-copy-output"
-                      type="button"
-                    >
+              <div class="io-panel">
+                <div class="io-panel__head">
+                  <label class="io-panel__title" for="textOutput">Output</label>
+                  <div class="io-panel__tools">
+                    <button class="mini-btn" id="btnCopy" type="button">
                       Copy
                     </button>
-                    <button
-                      class="pane-tool-btn"
-                      id="btn-download-text"
-                      type="button"
-                    >
+                    <button class="mini-btn" id="btnDownload" type="button">
                       Download .txt
                     </button>
                   </div>
                 </div>
-
-                <div class="editor-box">
-                  <textarea
-                    class="code-textarea"
-                    id="output-text"
-                    placeholder="Base64 encoded string will appear here..."
-                    readonly
-                    spellcheck="false"
-                  ></textarea>
-
-                  <div class="editor-footer-metrics">
-                    <div class="metrics-left">
-                      <span class="metric-item"
-                        >Length: <span id="output-char-count">0</span></span
-                      >
-                      <span class="metric-item"
-                        >Bytes: <span id="output-byte-count">0</span></span
-                      >
-                    </div>
-                    <div class="metrics-right">
-                      <button
-                        class="btn-secondary"
-                        style="padding: 2px 8px; font-size: 0.72rem"
-                        id="btn-data-uri"
-                        type="button"
-                      >
-                        Copy as Data URI
-                      </button>
-                      <button
-                        class="btn-secondary"
-                        style="padding: 2px 8px; font-size: 0.72rem"
-                        id="btn-download-file"
-                        type="button"
-                      >
-                        Download as File
-                      </button>
-                    </div>
-                  </div>
-                </div>
+                <textarea
+                  id="textOutput"
+                  class="code-area"
+                  readonly
+                  spellcheck="false"
+                  placeholder="Result appears here…"
+                  aria-label="Base64 output"
+                ></textarea>
               </div>
             </div>
 
-            <!-- Format Options Toolbar -->
-            <div class="options-bar">
-              <div class="options-group">
-                <label class="custom-checkbox-label" for="opt-url-safe">
-                  <input
-                    class="custom-checkbox"
-                    type="checkbox"
-                    id="opt-url-safe"
-                  />
-                  <span>URL-safe Base64 (replace + / with - _)</span>
-                </label>
-
-                <label class="custom-checkbox-label" for="opt-padding">
-                  <input
-                    class="custom-checkbox"
-                    type="checkbox"
-                    id="opt-padding"
-                    checked
-                  />
-                  <span>Keep Base64 padding (=)</span>
-                </label>
-              </div>
-
-              <div class="options-group">
-                <div class="select-control-wrap">
-                  <label for="opt-wrap">Line Wrapping:</label>
-                  <select class="custom-select" id="opt-wrap">
-                    <option value="0">No wrapping (standard)</option>
-                    <option value="64">64 characters (MIME / RFC 2045)</option>
-                    <option value="76">76 characters (PEM / RFC 1421)</option>
-                  </select>
-                </div>
-              </div>
+            <div class="tool-actions">
+              <button
+                class="btn btn--primary btn--lg"
+                id="btnConvert"
+                type="button"
+              >
+                Encode to Base64
+              </button>
+              <button class="btn btn--outline" id="btnSwap" type="button">
+                Swap
+              </button>
             </div>
 
-            <!-- Status & Validation Alert Banner -->
-            <div class="status-banner status-neutral" id="status-banner">
-              <div class="status-banner-content">
-                <svg
-                  viewBox="0 0 24 24"
+            <div class="error-banner" id="errorBanner" role="alert" hidden>
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 8v5m0 3.5h.01M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"
                   fill="none"
                   stroke="currentColor"
-                  stroke-width="2"
-                >
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <line x1="12" y1="16" x2="12" y2="12"></line>
-                  <line x1="12" y1="8" x2="12.01" y2="8"></line>
-                </svg>
-                <span id="status-text"
-                  >Ready — Type or paste text above to begin</span
-                >
-              </div>
-              <span style="font-size: 0.78rem; opacity: 0.8"
-                >Local Engine Active</span
-              >
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+              <span id="errorText">Invalid Base64 input.</span>
             </div>
 
-            <!-- Live Image Preview (when decoding image Base64 or Data URI) -->
-            <div class="image-preview-card" id="image-preview-card">
-              <div class="pane-title" style="margin-bottom: 4px">
-                <span>Decoded Image Preview</span>
+            <dl class="stats-strip" aria-live="polite">
+              <div class="stat">
+                <dt>Input Characters</dt>
+                <dd id="statInChars">0</dd>
               </div>
-              <div class="image-preview-frame">
-                <img
-                  id="image-preview-img"
-                  src=""
-                  alt="Decoded Base64 Preview"
-                />
+              <div class="stat">
+                <dt>Input Bytes (UTF-8)</dt>
+                <dd id="statInBytes">0</dd>
               </div>
-              <div class="image-preview-details">
-                Dimensions:
-                <span
-                  id="image-dimensions"
-                  style="font-weight: 600; color: var(--ink)"
-                  >Detecting...</span
-                >
+              <div class="stat">
+                <dt>Output Characters</dt>
+                <dd id="statOutChars">0</dd>
               </div>
-            </div>
-
-            <!-- Size Analyzer Micro-Card -->
-            <div class="size-analyzer-card">
-              <div class="analyzer-metric">
-                <span class="analyzer-label">Original Size</span>
-                <span class="analyzer-value" id="stat-original-size">0 B</span>
-                <span class="analyzer-note">Raw unencoded bytes</span>
+              <div class="stat">
+                <dt>Size Change</dt>
+                <dd id="statOverhead">0%</dd>
               </div>
-
-              <div class="analyzer-metric">
-                <span class="analyzer-label">Base64 Size</span>
-                <span class="analyzer-value" id="stat-encoded-size">0 B</span>
-                <span class="analyzer-note">ASCII text payload</span>
-              </div>
-
-              <div class="analyzer-metric">
-                <span class="analyzer-label">Size Overhead</span>
-                <span
-                  class="analyzer-value overhead-value"
-                  id="stat-overhead-pct"
-                  >0%</span
-                >
-                <span class="analyzer-note">~33% expansion ratio</span>
-              </div>
-            </div>
-
-            <!-- Local History Snippet List -->
-            <div class="history-section">
-              <div class="history-header">
-                <div class="history-title">
-                  <svg
-                    width="18"
-                    height="18"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <circle cx="12" cy="12" r="10"></circle>
-                    <polyline points="12 6 12 12 14 14"></polyline>
-                  </svg>
-                  Recent Local Operations
-                </div>
-                <button
-                  class="pane-tool-btn"
-                  id="btn-clear-history"
-                  type="button"
-                >
-                  Clear History
-                </button>
-              </div>
-              <div class="history-list" id="history-list">
-                <!-- Rendered via JavaScript -->
-              </div>
-            </div>
+            </dl>
           </div>
 
-          <!-- ===================================================================
-             TAB 2: BINARY FILE & IMAGE ENCODER
-             =================================================================== -->
-          <div class="tab-panel" id="tab-file" role="tabpanel">
-            <div class="file-dropzone" id="file-dropzone">
-              <input type="file" id="file-input" class="hidden-file-input" />
-              <div class="dropzone-icon">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
+          <!-- ---------- FILE PANEL ---------- -->
+          <div
+            class="tabpanel"
+            id="panel-file"
+            role="tabpanel"
+            aria-labelledby="tab-file"
+            tabindex="0"
+            hidden
+          >
+            <div class="file-grid">
+              <div class="file-block">
+                <h3 class="file-block__title">File → Base64</h3>
+                <div
+                  class="dropzone"
+                  id="dropzone"
+                  tabindex="0"
+                  role="button"
+                  aria-label="Upload a file to convert to Base64"
                 >
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="17 8 12 3 7 8"></polyline>
-                  <line x1="12" y1="3" x2="12" y2="15"></line>
-                </svg>
-              </div>
-              <div class="dropzone-title">
-                Drag & Drop Any File or Image to Encode
-              </div>
-              <p class="dropzone-subtitle">
-               Supports PNG, JPEG, WebP, SVG, PDF, TXT, JSON, CSV, ZIP, and other files up to 25 MB. Processed locally in your browser's memory.
-              </p>
-            </div>
-
-            <!-- File Metadata Card -->
-            <div class="file-meta-box" id="file-meta-box">
-              <div class="file-meta-top">
-                <div class="file-name-wrap">
                   <svg
                     viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
+                    width="34"
+                    height="34"
+                    aria-hidden="true"
                   >
                     <path
-                      d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"
+                      d="M12 16V4m0 0 4 4m-4-4-4 4M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
                     ></path>
-                    <polyline points="13 2 13 9 20 9"></polyline>
                   </svg>
-                  <span class="file-name-text" id="file-name-text"
-                    >filename.ext</span
+                  <p class="dropzone__title">Drag &amp; drop a file here</p>
+                  <p class="dropzone__sub">
+                    or <span>browse your device</span>
+                  </p>
+                  <p class="dropzone__note">
+                    Images, TXT, JSON, SVG, PDF and more — processed locally,
+                    never uploaded.
+                  </p>
+                  <input type="file" id="fileInput" hidden />
+                </div>
+
+                <div class="file-out">
+                  <div class="io-panel__head">
+                    <label class="io-panel__title" for="fileRawOutput"
+                      >Raw Base64</label
+                    >
+                    <div class="io-panel__tools">
+                      <button class="mini-btn" id="btnCopyRaw" type="button">
+                        Copy
+                      </button>
+                    </div>
+                  </div>
+                  <textarea
+                    id="fileRawOutput"
+                    class="code-area code-area--sm"
+                    readonly
+                    spellcheck="false"
+                    placeholder="Raw Base64 string…"
+                    aria-label="Raw Base64 output"
+                  ></textarea>
+
+                  <div class="io-panel__head">
+                    <label class="io-panel__title" for="fileUriOutput"
+                      >Data URI</label
+                    >
+                    <div class="io-panel__tools">
+                      <button class="mini-btn" id="btnCopyUri" type="button">
+                        Copy
+                      </button>
+                    </div>
+                  </div>
+                  <textarea
+                    id="fileUriOutput"
+                    class="code-area code-area--sm"
+                    readonly
+                    spellcheck="false"
+                    placeholder="data:image/png;base64,…"
+                    aria-label="Data URI output"
+                  ></textarea>
+
+                  <div class="io-panel__head">
+                    <label class="io-panel__title" for="fileSnippetOutput"
+                      >HTML / CSS Snippet</label
+                    >
+                    <div class="io-panel__tools">
+                      <button
+                        class="mini-btn"
+                        id="btnCopySnippet"
+                        type="button"
+                      >
+                        Copy
+                      </button>
+                    </div>
+                  </div>
+                  <textarea
+                    id="fileSnippetOutput"
+                    class="code-area code-area--sm"
+                    readonly
+                    spellcheck="false"
+                    placeholder='<img src="data:…" alt="">'
+                    aria-label="HTML or CSS snippet output"
+                  ></textarea>
+
+                  <div class="file-preview" id="filePreview" hidden>
+                    <img
+                      id="filePreviewImg"
+                      alt="Preview of the converted file"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="file-block">
+                <h3 class="file-block__title">Base64 / Data URI → File</h3>
+                <label class="field-label" for="decodeInput"
+                  >Paste a Data URI or raw Base64</label
+                >
+                <textarea
+                  id="decodeInput"
+                  class="code-area code-area--sm"
+                  spellcheck="false"
+                  placeholder="data:image/png;base64,iVBORw0KGgo… or raw Base64"
+                  aria-label="Base64 or Data URI to decode"
+                ></textarea>
+
+                <div class="field-row">
+                  <label class="field-label" for="mimeSelect"
+                    >MIME type (for raw Base64)</label
                   >
+                  <select id="mimeSelect" class="select">
+                    <option value="image/png">image/png</option>
+                    <option value="image/jpeg">image/jpeg</option>
+                    <option value="image/gif">image/gif</option>
+                    <option value="image/webp">image/webp</option>
+                    <option value="image/svg+xml">image/svg+xml</option>
+                    <option value="application/pdf">application/pdf</option>
+                    <option value="application/json">application/json</option>
+                    <option value="text/plain">text/plain</option>
+                    <option value="application/octet-stream">
+                      application/octet-stream
+                    </option>
+                  </select>
                 </div>
-                <div class="file-meta-stats">
-                  <span>Size: <strong id="file-meta-size">0 B</strong></span>
-                  <span>MIME: <strong id="file-meta-mime">auto</strong></span>
-                </div>
-              </div>
 
-              <div style="display: flex; gap: 8px">
-                <button class="btn-primary" id="btn-file-encode" type="button">
-                  Encode to Base64
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- ===================================================================
-             TAB 3: BASE64 ↔ HEX & BYTE INSPECTOR
-             =================================================================== -->
-          <div class="tab-panel" id="tab-hex" role="tabpanel">
-            <div class="hex-inspector-wrap">
-              <div class="tool-controls-bar">
-                <div class="action-buttons-group">
-                  <button class="btn-primary" id="btn-b64-to-hex" type="button">
-                    Base64 ➔ Hex
-                  </button>
+                <div class="tool-actions tool-actions--start">
                   <button
-                    class="btn-secondary"
-                    id="btn-hex-to-b64"
+                    class="btn btn--primary"
+                    id="btnDecodeFile"
                     type="button"
                   >
-                    Hex ➔ Base64
+                    Decode &amp; Preview
+                  </button>
+                  <button
+                    class="btn btn--outline"
+                    id="btnDownloadFile"
+                    type="button"
+                    disabled
+                  >
+                    Download File
                   </button>
                 </div>
-                <span style="font-size: 0.82rem; color: var(--ink-faint)"
-                  >Binary Byte Breakdown</span
+
+                <div
+                  class="error-banner"
+                  id="fileErrorBanner"
+                  role="alert"
+                  hidden
                 >
-              </div>
-
-              <div class="editor-grid">
-                <div class="editor-pane">
-                  <div class="pane-header">
-                    <span class="pane-title">Input (Base64 or Hex)</span>
-                  </div>
-                  <div class="editor-box" style="min-height: 160px">
-                    <textarea
-                      class="code-textarea"
-                      id="hex-input"
-                      placeholder="Enter Base64 string or Hex bytes (e.g., 48 65 6C 6C 6F)..."
-                      style="min-height: 140px"
-                    ></textarea>
-                  </div>
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="18"
+                    height="18"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 8v5m0 3.5h.01M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                  <span id="fileErrorText"
+                    >Could not decode this Base64 input.</span
+                  >
                 </div>
 
-                <div class="editor-pane">
-                  <div class="pane-header">
-                    <span class="pane-title">Hexadecimal Output</span>
-                  </div>
-                  <div class="editor-box" style="min-height: 160px">
-                    <textarea
-                      class="code-textarea"
-                      id="hex-output"
-                      placeholder="Hex string representation..."
-                      readonly
-                      style="min-height: 140px"
-                    ></textarea>
-                  </div>
+                <div class="file-preview" id="decodePreview" hidden>
+                  <img id="decodePreviewImg" alt="Decoded image preview" />
                 </div>
-              </div>
-
-              <!-- Byte Inspector Table (First 256 bytes preview) -->
-              <div>
-                <div class="pane-title" style="margin-bottom: 8px">
-                  <span>Hex / ASCII Memory Inspector (First 256 Bytes)</span>
-                </div>
-                <div class="byte-table-container">
-                  <table class="byte-table">
-                    <thead>
-                      <tr>
-                        <th style="width: 120px">Offset</th>
-                        <th>Hexadecimal Bytes</th>
-                        <th style="width: 160px">ASCII Text</th>
-                      </tr>
-                    </thead>
-                    <tbody id="byte-table-body">
-                      <tr>
-                        <td
-                          colspan="3"
-                          style="
-                            text-align: center;
-                            color: var(--ink-faint);
-                            padding: 24px;
-                          "
-                        >
-                          Click "Base64 ➔ Hex" above to inspect decoded binary
-                          bytes.
-                        </td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- ===================================================================
-             TAB 4: BATCH QUEUE ENCODING
-             =================================================================== -->
-          <div class="tab-panel" id="tab-batch" role="tabpanel">
-            <div class="batch-controls-top">
-              <div class="action-buttons-group">
-                <button
-                  class="btn-primary"
-                  id="btn-batch-encode-all"
-                  type="button"
-                >
-                  Encode All in Queue
-                </button>
-                <button
-                  class="btn-secondary"
-                  id="btn-batch-clear"
-                  type="button"
-                >
-                  Clear Queue
-                </button>
-              </div>
-              <span style="font-size: 0.82rem; color: var(--ink-soft)"
-                >Client-side multi-file queue</span
-              >
-            </div>
-
-            <div
-              class="file-dropzone"
-              id="batch-dropzone"
-              style="padding: 24px; margin-bottom: 16px"
-            >
-              <input
-                type="file"
-                id="batch-input"
-                class="hidden-file-input"
-                multiple
-              />
-              <div class="dropzone-title" style="font-size: 1rem">
-                Click or Drag Multiple Files Here
-              </div>
-              <p class="dropzone-subtitle" style="font-size: 0.8rem">
-                Select 2 or more files to encode in batch.
-              </p>
-            </div>
-
-            <div class="batch-queue-list" id="batch-queue-list">
-              <div
-                style="
-                  text-align: center;
-                  padding: 24px;
-                  color: var(--ink-faint);
-                "
-              >
-                Batch queue is empty. Drag and drop multiple files above.
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </main>
-        <!-- Comprehensive Technical Content (1,200+ Words) -->
-        <div class="deep-content-wrap">
-          <div class="content-block">
-            <h3>
-              1. How Base64 Mathematical Encoding Operates (The 6-Bit Division)
-            </h3>
-            <p>
-              Computers store digital data in 8-bit octets (bytes), representing
-              256 unique permutations per byte. However, legacy communication
-              protocols—such as early SMTP email relays and terminal transport
-              systems—were designed to handle only 7-bit US-ASCII characters.
-              Passing raw binary bytes through these systems often led to
-              transmission failures, control character triggers (such as
-              <code>NUL</code> or <code>CRLF</code> mismatches), or byte
-              truncation.
-            </p>
-            <p>
-              Base64 solves this by taking groups of three 8-bit bytes (a total
-              of 24 bits) and dividing them evenly into four 6-bit units:
-            </p>
-            <div class="code-snippet-box">
-              Original Binary Bytes (3 x 8-bit = 24 bits): [ 01001000 ] [
-              01100101 ] [ 01101100 ] -> Letters: 'H', 'e', 'l' Regrouped into
-              6-bit units (4 x 6-bit = 24 bits): [ 010010 ] [ 000110 ] [ 010101
-              ] [ 101100 ] Index: 18 Index: 6 Index: 21 Index: 44 Alphabet: 'S'
-              Alphabet: 'G' Alphabet: 'V' Alphabet: 's' Base64 Encoded Output:
-              "SGVs"
+      </section>
+
+      <!-- ===================== FEATURES ===================== -->
+      <section class="section container" aria-labelledby="featuresHeading">
+        <header class="section__head" data-reveal>
+          <h2 id="featuresHeading">Why This Base64 Tool Stands Out</h2>
+          <p class="section__lead">
+            Everything you expect from a modern encoder, built with real
+            engineering care rather than a thin wrapper around
+            <code>btoa()</code>.
+          </p>
+        </header>
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal="up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <path
+                  d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                ></path>
+                <path
+                  d="m9 12 2 2 4-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
             </div>
+            <h3>Private by Default</h3>
             <p>
-              Each 6-bit index corresponds directly to an entry in the standard
-              Base64 index table: uppercase letters <code>A-Z</code> (indices
-              0–25), lowercase letters <code>a-z</code> (indices 26–51),
-              numerals <code>0-9</code> (indices 52–61), plus sign
-              <code>+</code> (index 62), and slash <code>/</code> (index 63).
+              Every conversion runs in JavaScript inside your browser. Your
+              text, keys, and files never touch a server, so secrets stay
+              secret.
             </p>
-          </div>
-
-          <div class="content-block">
-            <h3>2. Base64 vs. Compression vs. Encryption Comparison</h3>
-            <p>
-              One of the most persistent misconceptions among new software
-              developers is confusing encoding with compression or cryptography.
-              The table below delineates the structural differences:
-            </p>
-
-            <div class="comparison-table-wrap">
-              <table class="comparison-table">
-                <thead>
-                  <tr>
-                    <th>Concept</th>
-                    <th>Primary Purpose</th>
-                    <th>Data Size Impact</th>
-                    <th>Security Level</th>
-                    <th>Requires Key?</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><strong>Base64 Encoding</strong></td>
-                    <td>Transport binary safely over ASCII channels</td>
-                    <td><strong>Increases ~33.3%</strong></td>
-                    <td>Zero (Reversible by anyone)</td>
-                    <td>No</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Compression (Gzip, Brotli)</strong></td>
-                    <td>Eliminate redundancy and save storage</td>
-                    <td><strong>Decreases by 40–80%</strong></td>
-                    <td>Zero (Standard algorithm)</td>
-                    <td>No</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Encryption (AES-256, RSA)</strong></td>
-                    <td>Ensure confidentiality against adversaries</td>
-                    <td>Slight increase (Padding / IV)</td>
-                    <td>Cryptographically Secure</td>
-                    <td>Yes (Secret / Private Key)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>URL / Percent Encoding</strong></td>
-                    <td>Escape reserved URI octets (%20, %2F)</td>
-                    <td>Expands escaped characters (3x)</td>
-                    <td>Zero</td>
-                    <td>No</td>
-                  </tr>
-                </tbody>
-              </table>
+          </article>
+          <article class="feature-card" data-reveal="up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="9"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                ></circle>
+                <path
+                  d="M8 14c1 1.2 2.4 2 4 2s3-.8 4-2M9 9.5h.01M15 9.5h.01"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                ></path>
+              </svg>
             </div>
-          </div>
-
-          <div class="content-block">
-            <h3>
-              3. Why Naive JavaScript <code>btoa()</code> Fails on Modern
-              Unicode
-            </h3>
+            <h3>True UTF-8 Safety</h3>
             <p>
-              Many legacy browser tutorials suggest using the native JavaScript
-              <code>window.btoa()</code> function for Base64 encoding. However,
-              <code>btoa()</code> was designed in the early days of the web and
-              strictly expects strings where every character code fits within
-              the Latin-1 (ISO-8859-1) range (character codes 0 through 255).
+              Emojis, Arabic, Chinese, and accented text encode and decode
+              correctly thanks to <code>TextEncoder</code> and
+              <code>TextDecoder</code>, not fragile raw calls.
             </p>
-            <p>
-              If you attempt to execute <code>btoa("Hello 👋")</code> or pass
-              multi-byte characters in Urdu, Arabic, Chinese, Japanese, or
-              Cyrillic, JavaScript throws an unhandled exception:
-            </p>
-            <div class="code-snippet-box">
-              Uncaught DOMException: Failed to execute 'btoa' on 'Window': The
-              string to be encoded contains characters outside of the Latin1
-              range.
+          </article>
+          <article class="feature-card" data-reveal="up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <path
+                  d="M4 7h16M4 12h16M4 17h10"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                ></path>
+              </svg>
             </div>
+            <h3>MIME Wrapping</h3>
             <p>
-              <strong>The Huzikit Solution:</strong> Our encoder uses the
-              modern, standardized <code>TextEncoder</code> interface to convert
-              JavaScript's UTF-16 code units into an authentic UTF-8
-              <code>Uint8Array</code>. We then convert those discrete byte
-              octets in safe chunks of 8,192 bytes before applying Base64
-              framing. On decode, the binary stream is decoded back into text
-              using <code>TextDecoder('utf-8', { fatal: true })</code>, so multi-byte characters are handled correctly.
+              Optionally wrap output at 76 characters per line, matching the
+              classic email and RFC 2045 envelope used by mail systems.
             </p>
-          </div>
+          </article>
+          <article class="feature-card" data-reveal="up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <path
+                  d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </div>
+            <h3>URL-Safe Mode</h3>
+            <p>
+              Switch to Base64url instantly for JWTs, signed cookies, and query
+              strings where <code>+</code> and <code>/</code> would break the
+              URL.
+            </p>
+          </article>
+          <article class="feature-card" data-reveal="up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <rect
+                  x="3"
+                  y="4"
+                  width="18"
+                  height="14"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                ></rect>
+                <path
+                  d="M3 15l4-3 4 3 3-2 4 3M8 9h.01"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </div>
+            <h3>Image &amp; File Data URIs</h3>
+            <p>
+              Drop an image or file and get raw Base64, a full Data URI, and a
+              ready-to-paste HTML or CSS snippet in one step.
+            </p>
+          </article>
+          <article class="feature-card" data-reveal="up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <path
+                  d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </div>
+            <h3>Live Stats &amp; Feedback</h3>
+            <p>
+              Character counts, exact UTF-8 byte sizes, and the real percentage
+              overhead update as you type, so you always know the cost.
+            </p>
+          </article>
+        </div>
+      </section>
 
-          <div class="content-block">
-            <h3>4. Practical Developer Use Cases for Base64</h3>
-            <ul>
+      <!-- ===================== HOW TO USE ===================== -->
+      <section class="section section--soft" aria-labelledby="howHeading">
+        <div class="container">
+          <header class="section__head" data-reveal>
+            <h2 id="howHeading">How to Use the Base64 Encoder &amp; Decoder</h2>
+            <p class="section__lead">
+              No account, no setup. Four steps cover both directions of the
+              conversion.
+            </p>
+          </header>
+          <ol class="steps">
+            <li class="step" data-reveal="up">
+              <span class="step__num">1</span>
+              <h3>Choose your direction</h3>
+              <p>
+                Pick <strong>Encode</strong> to turn readable text into Base64,
+                or <strong>Decode</strong> to turn a Base64 string back into
+                plain text.
+              </p>
+            </li>
+            <li class="step" data-reveal="up">
+              <span class="step__num">2</span>
+              <h3>Enter your content</h3>
+              <p>
+                Type or paste into the input panel, or click <em>Sample</em> to
+                try a ready-made example. Files and images use the second tab.
+              </p>
+            </li>
+            <li class="step" data-reveal="up">
+              <span class="step__num">3</span>
+              <h3>Fine-tune the options</h3>
+              <p>
+                Turn on URL-Safe, Remove Padding, MIME Wrap, or Live Mode
+                depending on where the output needs to go.
+              </p>
+            </li>
+            <li class="step" data-reveal="up">
+              <span class="step__num">4</span>
+              <h3>Convert and copy</h3>
+              <p>
+                Press the convert button — or <kbd>Ctrl</kbd>+<kbd>Enter</kbd> —
+                then copy or download the result instantly.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== BENEFITS / PRIVACY ===================== -->
+      <section class="section container" aria-labelledby="benefitsHeading">
+        <div class="split">
+          <div class="split__copy" data-reveal="left">
+            <h2 id="benefitsHeading">Why Use a Client-Side Base64 Tool?</h2>
+            <p>
+              Base64 shows up everywhere in modern software, and it often
+              carries sensitive payloads: API keys, session tokens,
+              configuration blobs, and authentication headers. The moment you
+              paste that data into a random online service, you lose control of
+              it. Requests can be logged, cached, or quietly retained, and you
+              have no way to verify what happens after the response returns.
+            </p>
+            <p>
+              HuziKit takes a different approach. The encode and decode logic is
+              a small, transparent script that runs entirely in your browser.
+              There is no backend endpoint receiving your input, no queue, and
+              no storage bucket. You can confirm this yourself by opening your
+              browser's network tab: no request carries your text. If you
+              prefer, load the page once and then disconnect from the internet —
+              the tool keeps working, which is only possible because nothing
+              depends on a remote server.
+            </p>
+            <ul class="tick-list">
               <li>
-                <strong>HTTP Basic Authentication:</strong> When transmitting
-                client credentials over an HTTPS connection, the
-                <code>Authorization: Basic &lt;credentials&gt;</code> header
-                expects the username and password formatted as
-                <code>username:password</code> encoded in Base64.
+                No uploads, no logs, no third-party processing of your data
               </li>
+              <li>Works offline after the first page load</li>
               <li>
-                <strong>Inlining Small Graphic Assets (Data URIs):</strong> Web
-                performance optimization sometimes calls for eliminating HTTP
-                roundtrips on small logos, icons, or background SVG patterns by
-                embedding them directly inside CSS rules:
-                <code
-                  >background-image: url("data:image/svg+xml;base64,...");</code
-                >.
+                Safe for tokens, credentials, and internal configuration files
               </li>
-              <li>
-                <strong>HTML5 Canvas Image Exports:</strong> The
-                <code>HTMLCanvasElement.toDataURL('image/png')</code> method
-                returns a Base64-encoded Data URI representing the canvas pixel
-                data, which can then be displayed in an
-                <code>&lt;img&gt;</code> tag or saved to disk.
-              </li>
-              <li>
-                <strong>JSON Web Tokens (JWTs):</strong> The header and payload
-                of a standard JWT are serialized JSON objects encoded in
-                URL-safe Base64 without padding, separated by period delimiters
-                (<code>header.payload.signature</code>).
-              </li>
-              <li>
-                <strong>Email MIME Attachments:</strong> The Multipurpose
-                Internet Mail Extensions (MIME) standard (RFC 2045) encodes
-                email attachments (PDFs, spreadsheets, images) in Base64 with
-                64-character line breaks to prevent legacy mail gateways from
-                corrupting binary bytes.
-              </li>
+              <li>No registration, no quotas, no watermarks</li>
             </ul>
           </div>
+          <aside class="split__card" data-reveal="right">
+            <div class="privacy-badge">
+              <svg
+                viewBox="0 0 24 24"
+                width="30"
+                height="30"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                ></path>
+                <path
+                  d="m9 12 2 2 4-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+              <h3>100% Client-Side Guarantee</h3>
+            </div>
+            <p>
+              Your data is processed by your own device and never leaves it.
+              That is not a marketing line — it is how the code is written.
+            </p>
+            <dl class="privacy-list">
+              <div>
+                <dt>Data sent to server</dt>
+                <dd>0 bytes</dd>
+              </div>
+              <div>
+                <dt>Third-party trackers</dt>
+                <dd>None</dd>
+              </div>
+              <div>
+                <dt>File size limit</dt>
+                <dd>Your device's memory</dd>
+              </div>
+              <div>
+                <dt>Cost</dt>
+                <dd>Free forever</dd>
+              </div>
+            </dl>
+          </aside>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- =========================================================================
-       FREQUENTLY ASKED QUESTIONS (FAQ)
-       ========================================================================= -->
-    <section class="faq-section" id="faq-section">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-eyebrow">Common Inquiries</span>
-          <h2 class="section-h2">Frequently Asked Questions</h2>
-          <p class="section-lead">
-            Clear, honest answers about Base64 encoding, security, performance,
-            and browser-side execution.
+      <!-- ===================== EXAMPLES ===================== -->
+      <section class="section section--soft" aria-labelledby="examplesHeading">
+        <div class="container">
+          <header class="section__head" data-reveal>
+            <h2 id="examplesHeading">
+              Practical Base64 Examples You Can Reuse
+            </h2>
+            <p class="section__lead">
+              Concrete, real-world conversions — copy any pair straight into the
+              tool above to verify it.
+            </p>
+          </header>
+          <div class="example-grid">
+            <article class="example-card" data-reveal="up">
+              <h3>Plain ASCII text</h3>
+              <p class="example-card__desc">
+                The classic first test. Three letters map to four Base64
+                characters with one padding sign.
+              </p>
+              <div class="example-row">
+                <span class="example-row__label">Input</span><code>Hello</code>
+              </div>
+              <div class="example-row">
+                <span class="example-row__label">Base64</span
+                ><code>SGVsbG8=</code>
+              </div>
+            </article>
+            <article class="example-card" data-reveal="up">
+              <h3>UTF-8 emoji string</h3>
+              <p class="example-card__desc">
+                A multi-byte emoji series that a naive <code>btoa()</code> call
+                would reject outright.
+              </p>
+              <div class="example-row">
+                <span class="example-row__label">Input</span><code>Hi 😀</code>
+              </div>
+              <div class="example-row">
+                <span class="example-row__label">Base64</span
+                ><code>SGkg8J+YgA==</code>
+              </div>
+            </article>
+            <article class="example-card" data-reveal="up">
+              <h3>HTTP Basic Auth header</h3>
+              <p class="example-card__desc">
+                User and password joined by a colon, encoded for an
+                <code>Authorization: Basic</code> header.
+              </p>
+              <div class="example-row">
+                <span class="example-row__label">Input</span
+                ><code>user:pass</code>
+              </div>
+              <div class="example-row">
+                <span class="example-row__label">Base64</span
+                ><code>dXNlcjpwYXNz</code>
+              </div>
+            </article>
+            <article class="example-card" data-reveal="up">
+              <h3>Inline SVG Data URI</h3>
+              <p class="example-card__desc">
+                A tiny vector icon embedded directly in CSS. Switch on URL-Safe
+                for cleaner output.
+              </p>
+              <div class="example-row">
+                <span class="example-row__label">Prefix</span
+                ><code>data:image/svg+xml;base64,</code>
+              </div>
+              <div class="example-row">
+                <span class="example-row__label">Usage</span
+                ><code>background: url("data:…")</code>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== DEEP EDUCATIONAL CONTENT ===================== -->
+      <section
+        class="section container learn"
+        id="learn"
+        aria-labelledby="learnHeading"
+      >
+        <header class="section__head" data-reveal>
+          <h2 id="learnHeading">Understanding Base64 Encoding in Depth</h2>
+          <p class="section__lead">
+            A complete, practical explanation of what Base64 is, how the
+            alphabet works, and when to reach for it.
           </p>
-        </div>
+        </header>
 
-        <div class="faq-list">
-          <!-- FAQ 1 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-1"
-            >
-              <span>What is Base64?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-1">
-              Base64 is a binary-to-text encoding format that translates
-              arbitrary binary sequences or multi-byte text into a safe
-              64-character alphabet consisting of <code>A-Z</code>,
-              <code>a-z</code>, <code>0-9</code>, <code>+</code>, and
-              <code>/</code>, with <code>=</code> used for padding. Its primary
-              function is allowing binary files and text to traverse
-              communication channels designed solely for printable ASCII.
-            </div>
-          </div>
+        <article class="prose" data-reveal>
+          <h3>What Base64 encoding actually is</h3>
+          <p>
+            Base64 is a text-based encoding scheme that represents arbitrary
+            binary data using a fixed alphabet of 64 printable ASCII characters.
+            The name comes from the math: six bits can express 64 distinct
+            values (2<sup>6</sup> = 64), so a single Base64 character carries
+            exactly six bits of information. The alphabet is defined as the
+            uppercase letters <strong>A–Z</strong>, the lowercase letters
+            <strong>a–z</strong>, the digits <strong>0–9</strong>, and the two
+            symbols <strong>+</strong> and <strong>/</strong>, with a 65th
+            character, <strong>=</strong>, reserved purely for padding. Because
+            every character in that set is safe to transport — no control codes,
+            no quotes, no newlines — the encoded result can travel through
+            channels that only accept plain text.
+          </p>
 
-          <!-- FAQ 2 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-2"
-            >
-              <span>What does a Base64 encoder do?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-2">
-              A Base64 encoder takes binary data (or text strings converted into
-              bytes via character encodings like UTF-8), reads them in 24-bit
-              blocks (3 bytes), and partitions those 24 bits into four 6-bit
-              values. Each 6-bit value is then mapped to its corresponding
-              character in the 64-symbol Base64 index table.
-            </div>
-          </div>
+          <h3>How the 64-character alphabet and padding work</h3>
+          <p>
+            The encoder reads the input three bytes at a time. Three bytes equal
+            24 bits, and those 24 bits are split into four groups of six bits.
+            Each six-bit group is looked up in the Base64 table and replaced by
+            its character, so three input bytes always become four output
+            characters. When the input length is not divisible by three, the
+            final chunk has one or two leftover bytes. The encoder pads the
+            missing bits with zeros and appends <strong>=</strong> characters to
+            keep the output a multiple of four — one <strong>=</strong> for a
+            two-byte remainder, two <strong>=</strong> for a one-byte remainder.
+            This is why short strings like <code>Hello</code> end in a single
+            equals sign, producing <code>SGVsbG8=</code>, while a length that
+            divides evenly by three produces no padding at all.
+          </p>
 
-          <!-- FAQ 3 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-3"
-            >
-              <span>What does a Base64 decoder do?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-3">
-              A Base64 decoder performs the reverse operation: it maps each
-              6-bit character from the encoded string back into its numeric
-              index, reassembles those 6-bit numbers into 8-bit bytes (octets),
-              and outputs the exact original binary file or UTF-8 text string
-              without loss.
-            </div>
-          </div>
+          <h3>Standard Base64 versus URL-safe Base64</h3>
+          <p>
+            The standard alphabet is perfect for email and general storage, but
+            two of its characters cause trouble elsewhere. In a URL or query
+            string, a <strong>+</strong> is often interpreted as a space, and a
+            <strong>/</strong> can be confused with a path separator. To solve
+            this, engineers defined a URL-safe variant called
+            <strong>Base64url</strong>: it replaces <strong>+</strong> with
+            <strong>-</strong> and <strong>/</strong> with <strong>_</strong>,
+            and frequently drops the <strong>=</strong> padding because it too
+            can be awkward in URLs. JSON Web Tokens (JWTs), OAuth signatures,
+            and many web APIs rely on Base64url. The good news is that the two
+            variants convert into each other with a trivial character
+            substitution, which is exactly what this tool's URL-Safe toggle
+            performs.
+          </p>
 
-          <!-- FAQ 4 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-4"
-            >
-              <span>Is Base64 encryption?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-4">
-              No. Base64 is strictly an encoding format, not encryption. It
-              provides zero security, does not utilize cryptographic keys, and
-              cannot protect passwords, tokens, or private data. Anyone who
-              receives Base64 can decode it instantly.
-            </div>
-          </div>
+          <h3>Why UTF-8 safety matters — and why <code>btoa()</code> fails</h3>
+          <p>
+            The browser function <code>btoa()</code> encodes a string by
+            treating each character as a single Latin-1 byte. As long as your
+            text stays inside the first 256 code points it works, but the moment
+            you include a character such as <strong>é</strong>,
+            <strong>中</strong>, <strong>ع</strong>, or an emoji like
+            <strong>😀</strong>, that character occupies multiple bytes in
+            modern encodings and <code>btoa()</code> throws an
+            <em>InvalidCharacterError</em>. The correct fix is to convert the
+            string into UTF-8 bytes first. This tool uses
+            <code>TextEncoder</code> to produce a precise
+            <code>Uint8Array</code> of the text's real byte sequence, then
+            encodes those bytes in chunks. Decoding runs the same pipeline in
+            reverse through <code>TextDecoder</code>. The result is round-trip
+            fidelity: encode an emoji-laden sentence, decode it, and you get
+            byte-for-byte identical text back.
+          </p>
 
-          <!-- FAQ 5 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-5"
-            >
-              <span>Does Base64 reduce file size?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-5">
-              No. Base64 increases data size by roughly 33.3%. Because 3 bytes
-              (24 bits) of raw data require 4 ASCII characters (32 bits) to
-              represent, the resulting text stream is always larger than the
-              original binary input.
-            </div>
-          </div>
+          <h3>Who uses Base64, and why</h3>
+          <p>
+            <strong>Backend and API developers</strong> use Base64 to place
+            small binary assets — icons, thumbnails, fonts — directly into JSON
+            responses or source code, avoiding an extra network request.
+            <strong>DevOps and security engineers</strong> encounter it
+            constantly in Kubernetes manifests, where secrets are stored as
+            Base64 strings inside YAML, and in TLS certificate chains that are
+            Base64-encoded in PEM format. <strong>API testers</strong> build
+            <em>Authorization: Basic</em> headers by concatenating
+            <code>username:password</code> and encoding the pair.
+            <strong>Frontend designers</strong> embed images as Data URIs to
+            reduce HTTP requests and keep small critical assets available before
+            the network responds. <strong>Students</strong> studying networking
+            and file formats use Base64 to see how binary data survives a
+            text-only pipeline. Across every one of these workflows, the need is
+            the same: a fast, trustworthy, local converter.
+          </p>
 
-          <!-- FAQ 6 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-6"
-            >
-              <span>Can I encode an image or PDF to Base64?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-6">
-              Yes. By switching to the "File & Image" tab on Huzikit, you can
-              select or drag and drop any image (PNG, JPEG, WebP, SVG, GIF) or
-              document (PDF, ZIP, CSV). Huzikit reads the raw binary bytes
-              through the browser's <code>FileReader</code> API and outputs the
-              clean Base64 string.
-            </div>
-          </div>
+          <h3>Data URIs, inline assets, and the practical trade-offs</h3>
+          <p>
+            A Data URI combines a MIME type with Base64-encoded content into a
+            single string, like <code>data:image/png;base64,iVBORw0KGgo…</code>.
+            You can drop that string straight into an
+            <code>&lt;img src&gt;</code> attribute or a CSS <code>url()</code>,
+            and the browser renders it with no additional request. This shines
+            for tiny, frequently used assets such as a logo or an icon, because
+            it removes a round trip from the critical path. The trade-off is
+            size: Base64 inflates the payload by about 33%, and because it
+            cannot be cached independently, embedding large images actually
+            hurts performance. A sensible rule is to inline only assets under a
+            few kilobytes and let real files handle everything larger.
+          </p>
 
-          <!-- FAQ 7 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-7"
-            >
-              <span
-                >Can I decode Base64 back into an image or downloadable
-                file?</span
-              >
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-7">
-              Yes. When you paste Base64 image data or a Data URI into the
-              workspace, Huzikit decodes the bytes, renders an immediate visual
-              preview, and provides a "Download as File" button that
-              reconstructs an authentic binary <code>Blob</code> and downloads
-              it directly to your device.
-            </div>
-          </div>
+          <h3>Common pitfalls and how to avoid them</h3>
+          <p>
+            Three mistakes trip people up again and again. First, forgetting
+            that Base64 is reversible by anyone — it offers no secrecy, so never
+            treat it as encryption. Second, pasting a Base64 string that
+            contains line breaks or stray spaces from a wrapped email body; the
+            decoder should strip that whitespace, which is precisely what the
+            Strip Whitespace option is for. Third, mixing padding rules between
+            systems: some libraries require the trailing
+            <strong>=</strong> signs, while others reject them. Knowing whether
+            a given endpoint expects padded or unpadded input saves hours of
+            debugging. This converter gives you explicit control over all three
+            concerns so the output matches whatever the destination demands.
+          </p>
+        </article>
+      </section>
 
-          <!-- FAQ 8 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-8"
-            >
-              <span>What is URL-safe Base64?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-8">
-              Standard Base64 contains characters <code>+</code> and
-              <code>/</code>, which can cause routing and parsing errors when
-              used inside web URLs or URL query parameters. URL-safe Base64
-              substitutes <code>+</code> with <code>-</code> (dash) and
-              <code>/</code> with <code>_</code> (underscore), making the string
-              directly embeddable in URLs.
-            </div>
-          </div>
-
-          <!-- FAQ 9 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-9"
-            >
-              <span>What is a Base64 Data URI?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-9">
-              A Data URI follows the uniform format
-              <code>data:[mediatype];base64,[data]</code>. It enables inlining
-              binary assets directly into web pages, email templates, or
-              stylesheets without saving the asset as a separate file on a web
-              server.
-            </div>
-          </div>
-
-          <!-- FAQ 10 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-10"
-            >
-              <span>Does this tool support Unicode and non-English text?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-10">
-              Yes. Huzikit incorporates complete UTF-8 encoding support via the
-              native <code>TextEncoder</code> and <code>TextDecoder</code> web
-              standards. Accented characters, Urdu, Arabic, Chinese, Japanese,
-              Korean, Cyrillic, and emojis (e.g., 🚀, 👋) encode and decode correctly
-            </div>
-          </div>
-
-          <!-- FAQ 11 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-11"
-            >
-              <span>Is Huzikit Base64 Encoder / Decoder free to use?</span>
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-11">
-              Yes, completely free. There are no subscriptions, no premium feature locks, and no accounts required. All
-              advanced capabilities (URL-safe mode, batch queues, binary file
-              exports, and hex conversion) are accessible to all users.
-            </div>
-          </div>
-
-          <!-- FAQ 12 -->
-          <div class="faq-item">
-            <button
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-ans-12"
-            >
-              <span
-                >Are my files or sensitive data uploaded to your server?</span
-              >
-              <svg
-                class="faq-icon-arrow"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="faq-content" id="faq-ans-12">
-              No. Every operation—including text encoding, binary file reading,
-              image rendering, and hex conversion—runs exclusively in your
-              browser using client-side JavaScript. No data is ever transmitted
-              to an external server.
-            </div>
+      <!-- ===================== FAQ ===================== -->
+      <section class="section section--soft" aria-labelledby="faqHeading">
+        <div class="container container--narrow">
+          <header class="section__head" data-reveal>
+            <h2 id="faqHeading">Frequently Asked Questions</h2>
+            <p class="section__lead">
+              Straight answers to the questions people ask most about Base64.
+            </p>
+          </header>
+          <div class="faq" id="faq">
+            <details class="faq__item" data-reveal="up">
+              <summary><span>What is Base64 encoding?</span></summary>
+              <div class="faq__body">
+                <p>
+                  Base64 encoding is a method of converting binary data into a
+                  text-safe string using only 64 printable ASCII characters:
+                  A–Z, a–z, 0–9, plus the symbols + and /. It works by reading
+                  the original data three bytes at a time and rewriting those 24
+                  bits as four 6-bit values, each mapped to one character in the
+                  Base64 alphabet. The result can be safely stored in JSON,
+                  embedded in URLs, sent through email, or pasted into any
+                  system that only tolerates plain text.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item" data-reveal="up">
+              <summary>
+                <span
+                  >Is Base64 encryption, and does it keep my data secure?</span
+                >
+              </summary>
+              <div class="faq__body">
+                <p>
+                  No. Base64 is an encoding scheme, not encryption. Anyone can
+                  reverse it instantly without a key, because no secret is
+                  involved. Its only purpose is to make binary or Unicode data
+                  survive transport through text-only channels. If you need
+                  confidentiality, use real cryptography such as AES or TLS. On
+                  top of that, this HuziKit tool runs fully inside your browser,
+                  so nothing you type is ever transmitted to a server.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item" data-reveal="up">
+              <summary>
+                <span>Why does Base64 make my text longer?</span>
+              </summary>
+              <div class="faq__body">
+                <p>
+                  Each group of three original bytes becomes four Base64
+                  characters, so the encoded output is roughly 33% larger, not
+                  counting any padding. For example, a 3,000-byte file typically
+                  produces about 4,000 characters. That overhead is the
+                  trade-off for representing arbitrary binary data using only
+                  safe printable text. Our live stats strip shows the exact
+                  overhead for whatever you paste in.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item" data-reveal="up">
+              <summary>
+                <span
+                  >What is the difference between standard Base64 and URL-safe
+                  Base64?</span
+                >
+              </summary>
+              <div class="faq__body">
+                <p>
+                  Standard Base64 uses the characters + and /, which have
+                  special meanings in URLs, query strings, and filenames.
+                  URL-safe Base64 (also called Base64url) replaces + with - and
+                  / with _, and often removes the trailing = padding. This
+                  variant is required by JSON Web Tokens (JWT), many API
+                  signatures, and any context where a slash or plus would break
+                  parsing. Toggle the URL-Safe option in the tool to switch
+                  between them.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item" data-reveal="up">
+              <summary>
+                <span
+                  >Can I encode emojis or non-English text with Base64?</span
+                >
+              </summary>
+              <div class="faq__body">
+                <p>
+                  Yes, and this tool handles them correctly. A naive approach
+                  using btoa() throws an error on any character outside Latin-1,
+                  so emojis, Chinese, Arabic, and accented letters all break.
+                  HuziKit instead converts your text to UTF-8 bytes with
+                  TextEncoder before encoding, so every Unicode character —
+                  including multi-byte emojis such as 😀 — is preserved exactly
+                  and decodes back to the original text.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item" data-reveal="up">
+              <summary>
+                <span>Is this Base64 tool really free and private?</span>
+              </summary>
+              <div class="faq__body">
+                <p>
+                  Yes to both. The encoder and decoder are completely free with
+                  no sign-up, limits, or watermarks. All conversion happens
+                  locally in your browser using JavaScript; your text, files,
+                  and images are never uploaded, logged, or stored on any
+                  server. You can even disconnect from the internet after the
+                  page loads and continue converting.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item" data-reveal="up">
+              <summary>
+                <span
+                  >How do I decode a Base64 Data URI back into an image?</span
+                >
+              </summary>
+              <div class="faq__body">
+                <p>
+                  Open the File tab and use the reverse panel. Paste the full
+                  Data URI, such as data:image/png;base64,iVBORw0..., or paste
+                  the raw Base64 and pick the matching MIME type. The tool
+                  instantly shows a live preview and enables a real download
+                  button, so you get the original image file back without any
+                  server round trip.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item" data-reveal="up">
+              <summary>
+                <span
+                  >Why does my Base64 string end with one or two equals
+                  signs?</span
+                >
+              </summary>
+              <div class="faq__body">
+                <p>
+                  The = characters are padding. Base64 processes three bytes at
+                  a time, and if the input length is not a multiple of three,
+                  the final group is padded with = so the output length stays a
+                  multiple of four. One = means two leftover bytes, two = means
+                  one leftover byte. Padding is optional in many systems and can
+                  be stripped, which is exactly what the Remove Padding option
+                  does.
+                </p>
+              </div>
+            </details>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- =========================================================================
-       RELATED TOOLS SECTION
-       ========================================================================= -->
-    <section class="related-tools-section" id="related-tools-section">
-      <div class="container">
-        <div class="section-head" style="margin-bottom: 24px">
-          <span class="section-eyebrow">Explore Huzikit</span>
-          <h2 class="section-h2" style="font-size: 1.5rem">
-            Related Developer & Utility Tools
-          </h2>
-        </div>
-
+      <!-- ===================== RELATED TOOLS ===================== -->
+      <section class="section container" aria-labelledby="relatedHeading">
+        <header class="section__head" data-reveal>
+          <h2 id="relatedHeading">Related Developer Tools</h2>
+          <p class="section__lead">
+            Keep the momentum going with these complementary HuziKit utilities.
+          </p>
+        </header>
         <div class="related-grid">
           <a
-            href="/developertools/json-formatter.html"
-            class="related-tool-card"
+            class="related-card"
+            href="https://www.huzikit.com/developertools/jsonformatter.html"
+            data-reveal="up"
           >
-            <div class="related-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-            </div>
-            <div class="related-info">
-              <span class="related-name">JSON Formatter</span>
-              <span class="related-cat">Developer Tools</span>
-            </div>
+            <h3>JSON Formatter</h3>
+            <p>Beautify, validate, and minify JSON in one click.</p>
           </a>
-
           <a
-            href="/developertools/urlencoderdecoder.html"
-            class="related-tool-card"
+            class="related-card"
+            href="https://www.huzikit.com/developertools/urlencoderdecoder.html"
+            data-reveal="up"
           >
-            <div class="related-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path
-                  d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
-                ></path>
-                <path
-                  d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
-                ></path>
-              </svg>
-            </div>
-            <div class="related-info">
-              <span class="related-name">URL Encoder / Decoder</span>
-              <span class="related-cat">Developer Tools</span>
-            </div>
+            <h3>URL Encoder/Decoder</h3>
+            <p>Percent-encode query strings and path segments safely.</p>
           </a>
-
-          <a href="/developertools/regextester.html" class="related-tool-card">
-            <div class="related-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="12" y1="8" x2="12" y2="12"></line>
-                <line x1="12" y1="16" x2="12.01" y2="16"></line>
-              </svg>
-            </div>
-            <div class="related-info">
-              <span class="related-name">Regex Tester</span>
-              <span class="related-cat">Developer Tools</span>
-            </div>
+          <a
+            class="related-card"
+            href="https://www.huzikit.com/developertools/metataggenerator.html"
+            data-reveal="up"
+          >
+            <h3>Meta Tag Generator</h3>
+            <p>Build SEO and social meta tags without memorising syntax.</p>
           </a>
-
-          <a href="/developertools/markdown-to-html.html" class="related-tool-card">
-            <div class="related-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path
-                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-                ></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-              </svg>
-            </div>
-            <div class="related-info">
-              <span class="related-name">Markdown to HTML</span>
-              <span class="related-cat">Developer Tools</span>
-            </div>
+          <a
+            class="related-card"
+            href="https://www.huzikit.com/developertools/regextester.html"
+            data-reveal="up"
+          >
+            <h3>Regex Tester</h3>
+            <p>
+              Test JavaScript regular expressions with live match highlighting.
+            </p>
           </a>
-
-          <a href="/developertools/cssminifier.html" class="related-tool-card">
-            <div class="related-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <line x1="4" y1="21" x2="4" y2="14"></line>
-                <line x1="4" y1="10" x2="4" y2="3"></line>
-                <line x1="12" y1="21" x2="12" y2="12"></line>
-                <line x1="12" y1="8" x2="12" y2="3"></line>
-                <line x1="20" y1="21" x2="20" y2="16"></line>
-                <line x1="20" y1="12" x2="20" y2="3"></line>
-              </svg>
-            </div>
-            <div class="related-info">
-              <span class="related-name">CSS Minifier</span>
-              <span class="related-cat">Developer Tools</span>
-            </div>
+          <a
+            class="related-card"
+            href="https://www.huzikit.com/developertools/cssminifier.html"
+            data-reveal="up"
+          >
+            <h3>CSS Minifier</h3>
+            <p>Shrink stylesheets for faster page loads.</p>
           </a>
-
-          <a href="/image-pdf/colorpicker.html" class="related-tool-card">
-            <div class="related-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
-              </svg>
-            </div>
-            <div class="related-info">
-              <span class="related-name">Color Picker</span>
-              <span class="related-cat">Image & PDF</span>
-            </div>
-          </a>
-
-          <a href="/image-pdf/image-compressor.html" class="related-tool-card">
-            <div class="related-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <polyline points="4 14 10 14 10 20"></polyline>
-                <polyline points="20 10 14 10 14 4"></polyline>
-              </svg>
-            </div>
-            <div class="related-info">
-              <span class="related-name">Image Compressor</span>
-              <span class="related-cat">Image & PDF</span>
-            </div>
-          </a>
-
-          <a href="/image-pdf/jpg-to-png.html" class="related-tool-card">
-            <div class="related-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                <circle cx="8.5" cy="8.5" r="1.5"></circle>
-              </svg>
-            </div>
-            <div class="related-info">
-              <span class="related-name">JPG to PNG</span>
-              <span class="related-cat">Image & PDF</span>
-            </div>
+          <a
+            class="related-card"
+            href="https://www.huzikit.com/developertools/unix-timestamp-converter.html"
+            data-reveal="up"
+          >
+            <h3>Unix Timestamp</h3>
+            <p>Convert epoch time to human dates and back.</p>
           </a>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- =========================================================================
-       GLOBAL HUZIKIT DARK FOOTER
-       ========================================================================= -->
-    <footer class="site-footer" id="site-footer">
-      <div class="container">
-        <div class="footer-grid">
-          <!-- Brand Bio Column -->
-          <div class="footer-brand">
-            <a href="/" class="footer-logo">
-              <span>Huzikit</span>
-            </a>
-            <p class="footer-bio">
-              The ultimate modern suite of lightning-fast, secure online web
-              utilities, calculators, and developer tools.
-            </p>
-            <div class="footer-social-links">
+      <!-- ===================== FINAL CTA ===================== -->
+      <section class="cta container" aria-labelledby="ctaHeading">
+        <div class="cta__inner" data-reveal="zoom">
+          <h2 id="ctaHeading">Ready to encode or decode?</h2>
+          <p>
+            Jump back to the workspace and convert your text, files, or images
+            in seconds — privately, on your own device.
+          </p>
+          <a class="btn btn--primary btn--lg" href="#tool"
+            >Use the Base64 Tool</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer__top">
+        <div class="footer__brand">
+          <a
+            class="brand brand--footer"
+            href="https://www.huzikit.com"
+            aria-label="HuziKit home"
+          >
+            <span class="brand__logo" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" focusable="false">
+                <rect
+                  x="1"
+                  y="1"
+                  width="30"
+                  height="30"
+                  rx="9"
+                  fill="url(#brandGrad)"
+                ></rect>
+                <path
+                  d="M11 9v14M21 9v14M11 16h10"
+                  stroke="#ffffff"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                ></path>
+              </svg>
+            </span>
+            <span class="brand__name">HuziKit</span>
+          </a>
+          <p class="footer__tagline">
+            Fast, private, browser-based tools for developers, designers, and
+            everyday creators.
+          </p>
+          <ul class="social" aria-label="HuziKit social links">
+            <li>
               <a
-                href="https://x.com/huzikitoffical"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-btn"
-                aria-label="Huzikit on X/Twitter"
-              >
-                <svg viewBox="0 0 24 24" fill="currentColor">
+                href="https://www.huzikit.com/blog.html"
+                aria-label="HuziKit blog"
+                ><svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  aria-hidden="true"
+                >
                   <path
-                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
+                    d="M4 5h16v14H4zM7 9h10M7 13h6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  ></path></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="https://www.huzikit.com/about.html"
+                aria-label="HuziKit about"
+                ><svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  aria-hidden="true"
+                >
+                  <circle
+                    cx="12"
+                    cy="8"
+                    r="3.4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  ></circle>
+                  <path
+                    d="M5 20c1.4-3.4 4-5 7-5s5.6 1.6 7 5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  ></path></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="https://www.huzikit.com/contact.html"
+                aria-label="Contact HuziKit"
+                ><svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3"
+                    y="5"
+                    width="18"
+                    height="14"
+                    rx="2"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  ></rect>
+                  <path
+                    d="m3 7 9 6 9-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
 
-          <!-- Column 1: Text & Dev Tools -->
-          <div>
-            <h4 class="footer-column-title">Text & Dev Tools</h4>
-            <ul class="footer-links-list">
+        <nav class="footer__cols" aria-label="Footer">
+          <div class="footer__col">
+            <h3>Tools</h3>
+            <ul>
               <li>
-                <a href="/texttools/word-counter.html">Word Counter</a>
-              </li>
-              <li>
-                <a href="/texttools/case-converter.html">Case Converter</a>
-              </li>
-              <li>
-                <a href="/developertools/json-formatter.html">JSON Formatter</a>
-              </li>
-              <li>
-                <a href="/developertools/base64-encoder-decoder.html"
-                  >Base64 Utility</a
+                <a
+                  href="https://www.huzikit.com/developertools/jsonformatter.html"
+                  >JSON Formatter</a
                 >
               </li>
               <li>
-                <a href="/developertools/regextester.html">Regex Tester</a>
+                <a
+                  href="https://www.huzikit.com/developertools/base64-encoder-decoder.html"
+                  >Base64 Encoder/Decoder</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.huzikit.com/developertools/urlencoderdecoder.html"
+                  >URL Encoder/Decoder</a
+                >
+              </li>
+              <li>
+                <a href="https://www.huzikit.com/texttools/wordcounter.html"
+                  >Word Counter</a
+                >
+              </li>
+              <li>
+                <a href="https://www.huzikit.com/imagepdf/imagecompressor.html"
+                  >Image Compressor</a
+                >
+              </li>
+              <li>
+                <a href="https://www.huzikit.com/imagepdf/qrcodegenerator.html"
+                  >QR Code Generator</a
+                >
               </li>
             </ul>
           </div>
-
-          <!-- Column 2: Calculators & Image -->
-          <div>
-            <h4 class="footer-column-title">Calculators & Image</h4>
-            <ul class="footer-links-list">
+          <div class="footer__col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="https://www.huzikit.com/about.html">About</a></li>
+              <li><a href="https://www.huzikit.com/blog.html">Blog</a></li>
               <li>
-                <a href="/calculator/agecalculator.html">Age Calculator</a>
+                <a href="https://www.huzikit.com/contact.html">Contact</a>
+              </li>
+              <li><a href="https://www.huzikit.com/sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3>Legal</h3>
+            <ul>
+              <li>
+                <a href="https://www.huzikit.com/privacy.html"
+                  >Privacy Policy</a
+                >
               </li>
               <li>
-                <a href="/calculator/bmi-calculator.html">BMI Calculator</a>
+                <a href="https://www.huzikit.com/terms.html"
+                  >Terms of Service</a
+                >
               </li>
               <li>
-                <a href="/image-pdf/image-compressor.html">Image Compressor</a>
+                <a href="https://www.huzikit.com/cookies.html">Cookie Policy</a>
               </li>
               <li>
-                <a href="/image-pdf/QRGenrator.html">QR Code Generator</a>
-              </li>
-              <li>
-                <a href="/image-pdf/colorpicker.html">Color Picker</a>
+                <a href="https://www.huzikit.com/disclaimer.html">Disclaimer</a>
               </li>
             </ul>
           </div>
-
-          <!-- Column 3: Company & Legal -->
-          <div>
-            <h4 class="footer-column-title">Company & Legal</h4>
-            <ul class="footer-links-list">
-              <li><a href="/about.html">About Huzikit</a></li>
-              <li><a href="/disclamier.html">Disclaimer</a></li>
-              <li>
-                <a href="/privacy-policies.html">Privacy Policy</a>
-              </li>
-              <li>
-                <a href="/Termsofservices.html">Terms of Service</a>
-              </li>
-              <li>
-                <a href="/contact-us.html">Contact Support</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Footer Bottom Bar -->
-        <div class="footer-bottom">
-          <div>&copy; 2026 Huzikit.com. All rights reserved.</div>
-          <div class="footer-tagline">
-            Built with speed, security, and precision.
-          </div>
-        </div>
+        </nav>
+      </div>
+      <div class="container footer__bottom">
+        <p>&copy; <span id="year">2026</span> HuziKit. All rights reserved.</p>
+        <p class="footer__note">
+          All tools run entirely in your browser. Your data never leaves your
+          device.
+        </p>
       </div>
     </footer>
 
-    <!-- =========================================================================
-       GLOBAL SEARCH MODAL (All 30 Tools)
-       ========================================================================= -->
-    <div
-      class="search-modal-backdrop"
-      id="search-modal-backdrop"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Search all tools"
-    >
-      <div class="search-modal-dialog">
-        <div class="search-input-wrap">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <input
-            type="text"
-            class="search-input-field"
-            id="search-input-field"
-            placeholder="Search by tool name, keyword, or category..."
-            autocomplete="off"
-          />
-          <button class="search-close-btn" id="search-close-btn" type="button">
-            ESC
-          </button>
-        </div>
-
-        <div class="search-results-list" id="search-results-list">
-          <!-- Filtered items dynamically rendered by base64encoderdecoder.js -->
-        </div>
-
-        <div class="search-modal-footer">
-          <span
-            >Navigation: <kbd class="kbd-shortcut">↑</kbd>
-            <kbd class="kbd-shortcut">↓</kbd> to cycle</span
-          >
-          <span>Press <kbd class="kbd-shortcut">ESC</kbd> to close</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Toast Notification Alert -->
-    <div class="toast-notice" id="toast-notice" role="alert" aria-live="polite">
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.5"
-      >
-        <polyline points="20 6 9 17 4 12"></polyline>
-      </svg>
-      <span id="toast-message">Copied to clipboard</span>
-    </div>
-
-    <!-- External Vanilla JavaScript -->
-    <script src="/developertools/baseencoderdecoder.js"></script>
+    <script src="/developertools/base-encoder-decoder.js" defer></script>
   </body>
 </html>

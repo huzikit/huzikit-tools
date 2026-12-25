@@ -32,12 +32,12 @@
       "permanent": true
     },
     {
-      "source": "/developertools/unixtimestamp.html",
+      "source": "/developertools/unix-timestamp-converter.html",
       "destination": "/developertools/unix-timestamp-converter.html",
       "permanent": true
     },
     {
-      "source": "/developertools/unixtimestamp",
+      "source": "/developertools/unix-timestamp-converter",
       "destination": "/developertools/unix-timestamp-converter.html",
       "permanent": true
     },
