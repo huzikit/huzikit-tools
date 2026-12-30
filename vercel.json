@@ -22,32 +22,27 @@
       "permanent": true
     },
     {
-      "source": "/texttools/loremipsumgenerator.html",
-      "destination": "/texttools/lorem-ipsum-genrator.html",
-      "permanent": true
-    },
-    {
       "source": "/texttools/loremipsumgenerator",
       "destination": "/texttools/lorem-ipsum-genrator.html",
       "permanent": true
     },
     {
-      "source": "/developertools/unix-timestamp-converter.html",
-      "destination": "/developertools/unix-timestamp-converter.html",
+      "source": "/texttools/loremipsumgenerator.html",
+      "destination": "/texttools/lorem-ipsum-genrator.html",
       "permanent": true
     },
     {
-      "source": "/developertools/unix-timestamp-converter",
+      "source": "/developertools/unixtimestampconverter",
       "destination": "/developertools/unix-timestamp-converter.html",
-      "permanent": true
-    },
-    {
-      "source": "/developertools/markdownhtml.html",
-      "destination": "/developertools/markdown-to-html.html",
       "permanent": true
     },
     {
       "source": "/developertools/markdownhtml",
+      "destination": "/developertools/markdown-to-html.html",
+      "permanent": true
+    },
+    {
+      "source": "/developertools/markdownhtml.html",
       "destination": "/developertools/markdown-to-html.html",
       "permanent": true
     },
@@ -77,27 +72,12 @@
       "permanent": true
     },
     {
-      "source": "/privacy-policy/",
-      "destination": "/privacy-policies.html",
-      "permanent": true
-    },
-    {
       "source": "/contact",
       "destination": "/contact-us.html",
       "permanent": true
     },
     {
-      "source": "/contact/",
-      "destination": "/contact-us.html",
-      "permanent": true
-    },
-    {
       "source": "/about",
-      "destination": "/about.html",
-      "permanent": true
-    },
-    {
-      "source": "/about/",
       "destination": "/about.html",
       "permanent": true
     },
